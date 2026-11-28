@@ -57,7 +57,7 @@ var MX_GA_ID='';
     });
   });
   if(scrim)scrim.addEventListener('click',closeAll);
-  hd.querySelectorAll('.mx-panel a').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem('mxMenuNav','1')}catch(e){}})});
+  hd.querySelectorAll('.mx-panel a').forEach(function(a){a.addEventListener('click',function(){if(a.classList.contains('mx-fab')||a.classList.contains('mx-post')||/\/(fabrics|made-to-order)\/|blog\/[^\/#]+\.html/.test(a.getAttribute('href')||''))return;try{sessionStorage.setItem('mxMenuNav','1')}catch(e){}})});
   /* arriving from another page of the site: keep the section's dropdown open until the mouse leaves it */
   (function(){
     if(!hoverable.matches||!desk.matches)return;
