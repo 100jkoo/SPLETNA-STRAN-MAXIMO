@@ -789,3 +789,9 @@ a.cx-lk:hover{color:#b0511c}a.cx-lk:hover svg{transform:translateX(3px)}
 /* CORDURA original-fibre badge */
 .orig{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:10px 14px;border:1px solid var(--mx-line,#e3e6ea);border-radius:14px;background:#fff;font-size:14px;line-height:1.35}
 .orig img{height:26px;width:auto;flex:none}
+.mnq details{border-bottom:1px solid #d1d7e0}
+.mnq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;font-size:15px;font-weight:500}
+.mnq summary::-webkit-details-marker{display:none}
+.mnq summary::after{content:"+";flex:none;width:24px;height:24px;border-radius:50%;border:1px solid #d1d7e0;display:flex;align-items:center;justify-content:center;font-size:15px;transition:transform .2s}
+.mnq details[open] summary::after{transform:rotate(45deg)}
+.mnq p{margin:0 0 14px;font-size:14.5px;line-height:1.5;color:#4b5563;max-width:62ch}
