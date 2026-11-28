@@ -57,10 +57,13 @@ var MX_GA_ID='';
     });
   });
   if(scrim)scrim.addEventListener('click',closeAll);
+  hd.querySelectorAll('.mx-panel a').forEach(function(a){a.addEventListener('click',function(){try{sessionStorage.setItem('mxMenuNav','1')}catch(e){}})});
   /* arriving from another page of the site: keep the section's dropdown open until the mouse leaves it */
   (function(){
     if(!hoverable.matches||!desk.matches)return;
     var ref=document.referrer;if(!ref||ref.indexOf(location.origin)!==0)return;
+    var viaMenu=false;try{viaMenu=sessionStorage.getItem('mxMenuNav')==='1';sessionStorage.removeItem('mxMenuNav')}catch(e){}
+    if(!viaMenu)return;
     var cur=hd.querySelector('.mx-item.mx-has>.mx-trig[aria-current="true"]');if(!cur)return;
     var it=cur.parentNode;
     setOpen(it,true);openItem=it;hd.classList.add('is-open');
