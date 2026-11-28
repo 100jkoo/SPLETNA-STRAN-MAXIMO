@@ -1,0 +1,891 @@
+{
+ "2201": [
+  "Prodajna enota",
+  "Prodajna jedinica",
+  "Értékesítési egység",
+  "Venduto a",
+  "Verkauf pro"
+ ],
+ "2202": [
+  "Specifikacije",
+  "Specifikacije",
+  "Műszaki adatok",
+  "Specifiche",
+  "Spezifikationen"
+ ],
+ "2203": [
+  "Standard 100 · št. 26.HSI.{N} · velja do 31. 8. {N}",
+  "Standard 100 · br. 26.HSI.{N} · vrijedi do 31. 8. {N}.",
+  "Standard 100 · 26.HSI.{N} sz. · érvényes {N}. 8. 31-ig",
+  "Standard 100 · n. 26.HSI.{N} · valido fino al 31. 8. {N}",
+  "Standard 100 · Nr. 26.HSI.{N} · gültig bis 31. 8. {N}"
+ ],
+ "2204": [
+  "Tehnični list",
+  "Tehnički list",
+  "Műszaki adatlap",
+  "Scheda tecnica",
+  "Technisches Datenblatt"
+ ],
+ "2205": [
+  "Barva, ki smo jo izdelali.<1/>Druge barve na zahtevo.",
+  "Boja koju smo proizveli.<1/>Ostale boje na upit.",
+  "A legyártott színváltozat.<1/>Más színek kérésre.",
+  "La colorazione che abbiamo prodotto.<1/>Altre colorazioni su richiesta.",
+  "Die von uns gefertigte Farbstellung.<1/>Weitere Farben auf Anfrage."
+ ],
+ "2206": [
+  "Uporaba",
+  "Primjena",
+  "Felhasználás",
+  "Utilizzo",
+  "Verwendung"
+ ],
+ "2207": [
+  "Za kaj je namenjena",
+  "Za što služi",
+  "Mire való",
+  "A cosa serve",
+  "Wofür sie gedacht ist"
+ ],
+ "2208": [
+  "Stkano in dodelano po vašem naročilu",
+  "Tkano i dovršeno prema vašoj narudžbi",
+  "Megrendelésére szőve és kikészítve",
+  "Tessuto e finito per il vostro ordine",
+  "Für Ihren Auftrag gewebt und veredelt"
+ ],
+ "2209": [
+  "Da. Zahtevajte vzorec in poslali vam bomo kos tkanine, da preverite otip, barvo in težo.",
+  "Da. Zatražite uzorak i poslat ćemo vam komad tkanine da provjerite opip, boju i težinu.",
+  "Igen. Kérjen mintát, és elküldünk egy darabot az anyagból, hogy ellenőrizhesse a fogást, a színt és a tömeget.",
+  "Sì. Richiedete un campione e vi invieremo un ritaglio del tessuto per verificare mano, colore e peso.",
+  "Ja. Fordern Sie ein Muster an, und wir senden Ihnen einen Stoffabschnitt, damit Sie Griff, Farbe und Gewicht prüfen können."
+ ],
+ "2210": [
+  "na meter",
+  "po metru",
+  "méterenként",
+  "al metro",
+  "pro Meter"
+ ],
+ "2211": [
+  "3 barve na zalogi.",
+  "3 boje na skladištu.",
+  "3 szín raktáron.",
+  "3 colori in magazzino.",
+  "3 Farben auf Lager."
+ ],
+ "2212": [
+  "<1>Teža</1>185 g/m²",
+  "<1>Težina</1>185 g/m²",
+  "<1>Tömeg</1>185 g/m²",
+  "<1>Peso</1>185 g/m²",
+  "<1>Gewicht</1>185 g/m²"
+ ],
+ "2213": [
+  "<1>Širina</1>160 cm",
+  "<1>Širina</1>160 cm",
+  "<1>Szélesség</1>160 cm",
+  "<1>Larghezza</1>160 cm",
+  "<1>Breite</1>160 cm"
+ ],
+ "2214": [
+  "4 barve na zalogi.",
+  "4 boje na skladištu.",
+  "4 szín raktáron.",
+  "4 colori in magazzino.",
+  "4 Farben auf Lager."
+ ],
+ "2215": [
+  "<1>Širina</1>Na zahtevo",
+  "<1>Širina</1>Na upit",
+  "<1>Szélesség</1>Kérésre",
+  "<1>Larghezza</1>Su richiesta",
+  "<1>Breite</1>Auf Anfrage"
+ ],
+ "2216": [
+  "34 % bombaž / 63 % poliester / 3 % EOL",
+  "34 % pamuk / 63 % poliester / 3 % EOL",
+  "34% pamut / 63% poliészter / 3% EOL",
+  "34% cotone / 63% poliestere / 3% EOL",
+  "34 % Baumwolle / 63 % Polyester / 3 % EOL"
+ ],
+ "2217": [
+  "1 barva na zalogi.",
+  "1 boja na skladištu.",
+  "1 szín raktáron.",
+  "1 colore in magazzino.",
+  "1 Farbe auf Lager."
+ ],
+ "2218": [
+  "35 % bombaž / 65 % poliester",
+  "35 % pamuk / 65 % poliester",
+  "35% pamut / 65% poliészter",
+  "35% cotone / 65% poliestere",
+  "35 % Baumwolle / 65 % Polyester"
+ ],
+ "2219": [
+  "2 barvi na zalogi.",
+  "2 boje na skladištu.",
+  "2 szín raktáron.",
+  "2 colori in magazzino.",
+  "2 Farben auf Lager."
+ ],
+ "2220": [
+  "50 % bombaž / 50 % poliester",
+  "50 % pamuk / 50 % poliester",
+  "50% pamut / 50% poliészter",
+  "50% cotone / 50% poliestere",
+  "50 % Baumwolle / 50 % Polyester"
+ ],
+ "2221": [
+  "Storitve",
+  "Usluge",
+  "Szolgáltatások",
+  "Servizi",
+  "Dienstleistungen"
+ ],
+ "2222": [
+  "Avtomobilska industrija",
+  "Automobilska industrija",
+  "Autóipar",
+  "Automotive",
+  "Automobilindustrie"
+ ],
+ "2223": [
+  "<1>Teža</1>310 g/m²",
+  "<1>Težina</1>310 g/m²",
+  "<1>Tömeg</1>310 g/m²",
+  "<1>Peso</1>310 g/m²",
+  "<1>Gewicht</1>310 g/m²"
+ ],
+ "2224": [
+  "WhatsApp",
+  "WhatsApp",
+  "WhatsApp",
+  "WhatsApp",
+  "WhatsApp"
+ ],
+ "2225": [
+  "Kako jo prati?",
+  "Kako je prati?",
+  "Hogyan kell mosni?",
+  "Come si lava?",
+  "Wie wird er gewaschen?"
+ ],
+ "2226": [
+  "Pasovi predpasniki",
+  "Pregače oko struka",
+  "Derékkötények",
+  "Grembiuli da vita",
+  "Hüftschürzen"
+ ],
+ "2227": [
+  "Barvano v preji",
+  "Bojeno u pređi",
+  "Fonalfestett",
+  "Tinto in filo",
+  "Garngefärbt"
+ ],
+ "2228": [
+  "Fotografija 3, padanje",
+  "Fotografija 3, pad tkanine",
+  "3. fotó, esés",
+  "Foto 3, drappeggio",
+  "Foto 3, Fall"
+ ],
+ "2229": [
+  "Gradbeništvo in obrt",
+  "Građevinarstvo i obrt",
+  "Építőipar és szakipar",
+  "Edilizia e artigianato",
+  "Bau und Gewerbe"
+ ],
+ "2230": [
+  "Upravljanje objektov",
+  "Upravljanje objektima",
+  "Létesítménykezelés",
+  "Facility services",
+  "Facility-Services"
+ ],
+ "2231": [
+  "Uniformne hlače",
+  "Uniformne hlače",
+  "Egyenruhanadrágok",
+  "Pantaloni per divise",
+  "Uniformhosen"
+ ],
+ "2232": [
+  "Kmetijstvo",
+  "Poljoprivreda",
+  "Mezőgazdaság",
+  "Agricoltura",
+  "Landwirtschaft"
+ ],
+ "2233": [
+  "Težke delovne hlače",
+  "Teške radne hlače",
+  "Strapabíró munkanadrágok",
+  "Pantaloni da lavoro pesanti",
+  "Schwere Arbeitshosen"
+ ],
+ "2234": [
+  "<1>Vezava</1>Canvas",
+  "<1>Vez</1>Canvas",
+  "<1>Szövés</1>Vászon",
+  "<1>Armatura</1>Canvas",
+  "<1>Bindung</1>Canvas"
+ ],
+ "2235": [
+  "5 barv na zalogi.",
+  "5 boja na skladištu.",
+  "5 szín raktáron.",
+  "5 colori in magazzino.",
+  "5 Farben auf Lager."
+ ],
+ "2236": [
+  "<1>Teža</1>315 g/m²",
+  "<1>Težina</1>315 g/m²",
+  "<1>Tömeg</1>315 g/m²",
+  "<1>Peso</1>315 g/m²",
+  "<1>Gewicht</1>315 g/m²"
+ ],
+ "2237": [
+  "<1>Teža</1>170 g/m²",
+  "<1>Težina</1>170 g/m²",
+  "<1>Tömeg</1>170 g/m²",
+  "<1>Peso</1>170 g/m²",
+  "<1>Gewicht</1>170 g/m²"
+ ],
+ "2238": [
+  "Kombinezoni",
+  "Kombinezoni",
+  "Overallok",
+  "Tute intere",
+  "Overalls"
+ ],
+ "2239": [
+  "Domovi za starejše",
+  "Domovi za starije",
+  "Idősotthonok",
+  "Case di riposo",
+  "Pflegeheime"
+ ],
+ "2240": [
+  "Raztegljive delovne hlače",
+  "Elastične radne hlače",
+  "Sztreccs munkanadrágok",
+  "Pantaloni da lavoro elasticizzati",
+  "Stretch-Arbeitshosen"
+ ],
+ "2241": [
+  "500D in 1000D najlon CORDURA®: osnovni, PU premazan, svetlobno odbojni, aramidni in vojaški. Licenčni proizvajalec.",
+  "500D i 1000D najlon CORDURA®: osnovni, PU premaz, visoke vidljivosti, aramidni i vojni. Licencirani proizvođač.",
+  "500D és 1000D nejlon CORDURA®: alap, PU bevonatú, jól láthatósági, aramid és katonai. Licencelt gyártó.",
+  "Nylon CORDURA® 500D e 1000D: base, spalmato PU, alta visibilità, aramidico e militare. Produttore su licenza.",
+  "500D und 1000D Nylon CORDURA®: Basis, PU-beschichtet, Warnschutz, Aramid und Militär. Lizenzierter Hersteller."
+ ],
+ "2242": [
+  "Tkanina za delovna oblačila, ki preživi vsako delo.",
+  "Tkanina za radnu odjeću koja nadživi svaki posao.",
+  "Munkaruha-anyag, amely túléli a munkát.",
+  "Tessuto per abbigliamento da lavoro che dura più del lavoro stesso.",
+  "Arbeitskleidungsstoff, der jeden Einsatz überdauert."
+ ],
+ "2243": [
+  "34 % bombaž / 63 % poliester / 3 % XLA · 250 g/m² · Twill 2/1",
+  "34 % pamuk / 63 % poliester / 3 % XLA · 250 g/m² · Twill 2/1",
+  "34% pamut / 63% poliészter / 3% XLA · 250 g/m² · Twill 2/1",
+  "34% cotone / 63% poliestere / 3% XLA · 250 g/m² · Twill 2/1",
+  "34 % Baumwolle / 63 % Polyester / 3 % XLA · 250 g/m² · Twill 2/1"
+ ],
+ "2244": [
+  "50 % bombaž / 50 % poliester · 170 g/m² · Twill 2/1",
+  "50 % pamuk / 50 % poliester · 170 g/m² · Twill 2/1",
+  "50% pamut / 50% poliészter · 170 g/m² · Twill 2/1",
+  "50% cotone / 50% poliestere · 170 g/m² · Twill 2/1",
+  "50 % Baumwolle / 50 % Polyester · 170 g/m² · Twill 2/1"
+ ],
+ "2245": [
+  "Pranje pri 60 °C",
+  "Pranje na 60 °C",
+  "60 °C-os mosás",
+  "Lavaggio a 60 °C",
+  "60 °C Wäsche"
+ ],
+ "2246": [
+  "Črna / bela",
+  "Crna / bijela",
+  "Fekete / fehér",
+  "Nero / bianco",
+  "Schwarz / Weiß"
+ ],
+ "2247": [
+  "Udoben raztezek",
+  "Ugodna elastičnost",
+  "Kényelmes nyúlás",
+  "Stretch confortevole",
+  "Komfort-Stretch"
+ ],
+ "2248": [
+  "Enostavno pranje",
+  "Jednostavno pranje",
+  "Könnyen mosható",
+  "Facile da lavare",
+  "Pflegeleicht"
+ ],
+ "2249": [
+  "Stopnja 4",
+  "Razred 4",
+  "4-es fokozat",
+  "Grado 4",
+  "Stufe 4"
+ ],
+ "2250": [
+  "Lahke delovne jakne",
+  "Lagane radne jakne",
+  "Könnyű munkakabátok",
+  "Giacche da lavoro leggere",
+  "Leichte Arbeitsjacken"
+ ],
+ "2251": [
+  "Servisni brezrokavniki",
+  "Servisni prsluci",
+  "Szolgálati mellények",
+  "Gilet di servizio",
+  "Servicewesten"
+ ],
+ "2252": [
+  "Odpornost proti umazaniji (soil release)",
+  "Otpuštanje prljavštine (soil release)",
+  "Szennyeződés-leválasztó (soil release)",
+  "Antimacchia (soil release)",
+  "Schmutzabweisend (Soil Release)"
+ ],
+ "2253": [
+  "Madeži se sperejo",
+  "Mrlje se peru",
+  "A foltok kimosódnak",
+  "Le macchie vanno via in lavaggio",
+  "Flecken lassen sich auswaschen"
+ ],
+ "2254": [
+  "Sušenje v sušilnem stroju, srednja temperatura",
+  "Sušenje u sušilici, srednja temperatura",
+  "Szárítógépben szárítható, közepes hőfokon",
+  "Asciugatura in asciugatrice, calore medio",
+  "Trocknergeeignet, mittlere Hitze"
+ ],
+ "2255": [
+  "Twill 2/1 S",
+  "Twill 2/1 S",
+  "Twill 2/1 S",
+  "Twill 2/1 S",
+  "Twill 2/1 S"
+ ],
+ "2256": [
+  "Barvano v preji, kadna barvila",
+  "Bojeno u pređi, kadna bojila",
+  "Fonalfestett, kádfestékkel",
+  "Tinto in filo, coloranti al tino",
+  "Garngefärbt, Küpenfarbstoffe"
+ ],
+ "2257": [
+  "34 % bombaž / 62 % poliester / 4 % XLA · 250 g/m² · Twill 2/1",
+  "34 % pamuk / 62 % poliester / 4 % XLA · 250 g/m² · Twill 2/1",
+  "34% pamut / 62% poliészter / 4% XLA · 250 g/m² · Twill 2/1",
+  "34% cotone / 62% poliestere / 4% XLA · 250 g/m² · Twill 2/1",
+  "34 % Baumwolle / 62 % Polyester / 4 % XLA · 250 g/m² · Twill 2/1"
+ ],
+ "2258": [
+  "Predpasniki s prsnim delom",
+  "Pregače s oprsjem",
+  "Előkötények",
+  "Grembiuli con pettorina",
+  "Latzschürzen"
+ ],
+ "2259": [
+  "Kuharske hlače",
+  "Kuharske hlače",
+  "Szakácsnadrágok",
+  "Pantaloni da cuoco",
+  "Kochhosen"
+ ],
+ "2260": [
+  "Fotografija 2, dva kroja, sprednja stran",
+  "Fotografija 2, dva kroja, prednja strana",
+  "2. fotó, két szabás, elölnézet",
+  "Foto 2, due tagli, fronte",
+  "Foto 2, zwei Schnitte, Vorderseite"
+ ],
+ "2261": [
+  "Močan keper",
+  "Čvrsti kepera",
+  "Erős sávolykötés",
+  "Twill resistente",
+  "Kräftiger Twill"
+ ],
+ "2262": [
+  "Sušenje v sušilnem stroju, nizka temperatura",
+  "Sušenje u sušilici, niska temperatura",
+  "Szárítógépben szárítható, alacsony hőfokon",
+  "Asciugatura in asciugatrice, calore basso",
+  "Trocknergeeignet, niedrige Hitze"
+ ],
+ "2263": [
+  "Mornarsko modra",
+  "Mornarsko plava",
+  "Tengerészkék",
+  "Blu navy",
+  "Marineblau"
+ ],
+ "2264": [
+  "Živilska industrija",
+  "Prehrambena industrija",
+  "Élelmiszeripar",
+  "Industria alimentare",
+  "Lebensmittelindustrie"
+ ],
+ "2265": [
+  "Lekarne",
+  "Ljekarne",
+  "Gyógyszertárak",
+  "Farmacia",
+  "Apotheken"
+ ],
+ "2266": [
+  "Komunalna podjetja",
+  "Komunalne službe",
+  "Közművek",
+  "Servizi di pubblica utilità",
+  "Versorgungsbetriebe"
+ ],
+ "2267": [
+  "27 barv na zalogi.",
+  "27 boja na skladištu.",
+  "27 szín raktáron.",
+  "27 colori in magazzino.",
+  "27 Farben auf Lager."
+ ],
+ "2268": [
+  "Medicinske tunike in uniforme",
+  "Medicinske tunike i uniforme",
+  "Orvosi tunikák és egyenruhák",
+  "Casacche e divise mediche",
+  "Medizinische Kasacks und Berufsbekleidung"
+ ],
+ "2269": [
+  "Tkano v širini 142 cm, zato porabo tkanine načrtujte glede na ožjo širino.",
+  "Tkano u širini od 142 cm, stoga potrošnju tkanine planirajte prema užoj širini.",
+  "142 cm széles szövés, ezért az anyagfelhasználást a szűkebb szélességre tervezze.",
+  "Tessuto in larghezza 142 cm: pianificate il consumo di tessuto sulla larghezza inferiore.",
+  "In 142 cm Breite gewebt, planen Sie den Stoffverbrauch daher mit der schmaleren Breite."
+ ],
+ "2270": [
+  "50 % bombaž / 50 % CORDURA®",
+  "50 % pamuk / 50 % CORDURA®",
+  "50% pamut / 50% CORDURA®",
+  "50% cotone / 50% CORDURA®",
+  "50 % Baumwolle / 50 % CORDURA®"
+ ],
+ "2271": [
+  "Vojska in policija",
+  "Vojska i policija",
+  "Katonaság és rendőrség",
+  "Militare e polizia",
+  "Militär und Polizei"
+ ],
+ "2272": [
+  "Outdoor",
+  "Outdoor",
+  "Outdoor",
+  "Outdoor",
+  "Outdoor"
+ ],
+ "2273": [
+  "Obrt",
+  "Obrt",
+  "Szakipar",
+  "Artigianato",
+  "Gewerbe"
+ ],
+ "2274": [
+  "11 barv na zalogi.",
+  "11 boja na skladištu.",
+  "11 szín raktáron.",
+  "11 colori in magazzino.",
+  "11 Farben auf Lager."
+ ],
+ "2275": [
+  "<1>Teža</1>300 g/m²",
+  "<1>Težina</1>300 g/m²",
+  "<1>Tömeg</1>300 g/m²",
+  "<1>Peso</1>300 g/m²",
+  "<1>Gewicht</1>300 g/m²"
+ ],
+ "2276": [
+  "Trgovina",
+  "Trgovina",
+  "Kereskedelem",
+  "Commercio al dettaglio",
+  "Einzelhandel"
+ ],
+ "2277": [
+  "<1>Teža</1>240 g/m²",
+  "<1>Težina</1>240 g/m²",
+  "<1>Tömeg</1>240 g/m²",
+  "<1>Peso</1>240 g/m²",
+  "<1>Gewicht</1>240 g/m²"
+ ],
+ "2278": [
+  "Varovanje",
+  "Zaštitarstvo",
+  "Biztonsági szolgálat",
+  "Sicurezza",
+  "Sicherheitsdienste"
+ ],
+ "2279": [
+  "Transport",
+  "Transport",
+  "Közlekedés és szállítás",
+  "Trasporti",
+  "Transport"
+ ],
+ "2280": [
+  "100 % bombaž · <1>Proban® FR</1>",
+  "100 % pamuk · <1>Proban® FR</1>",
+  "100% pamut · <1>Proban® FR</1>",
+  "100% cotone · <1>Proban® FR</1>",
+  "100 % Baumwolle · <1>Proban® FR</1>"
+ ],
+ "2281": [
+  "Energetika",
+  "Energetika",
+  "Energetika",
+  "Energia",
+  "Energiewirtschaft"
+ ],
+ "2282": [
+  "Proban® FR",
+  "Proban® FR",
+  "Proban® FR",
+  "Proban® FR",
+  "Proban® FR"
+ ],
+ "2283": [
+  "Delo na prostem",
+  "Rad na otvorenom",
+  "Szabadtéri munka",
+  "Lavoro all'aperto",
+  "Arbeit im Freien"
+ ],
+ "2284": [
+  "Delovne jakne in telovniki",
+  "Radne jakne i prsluci",
+  "Munkakabátok és munkamellények",
+  "Giacche e gilet da lavoro",
+  "Arbeitsjacken und Arbeitswesten"
+ ],
+ "2285": [
+  "Hlače z naprsnikom in kombinezoni",
+  "Radne hlače s naprsnikom i kombinezoni",
+  "Kantáros nadrágok és overallok",
+  "Salopette e tute intere",
+  "Latzhosen und Overalls"
+ ],
+ "2286": [
+  "Lepota",
+  "Ljepota",
+  "Szépségipar",
+  "Bellezza",
+  "Beauty"
+ ],
+ "2287": [
+  "6 barv na zalogi",
+  "6 boja na skladištu",
+  "6 szín raktáron",
+  "6 colori in magazzino",
+  "6 Farben auf Lager"
+ ],
+ "2288": [
+  "9 barv na zalogi.",
+  "9 boja na skladištu.",
+  "9 szín raktáron.",
+  "9 colori in magazzino.",
+  "9 Farben auf Lager."
+ ],
+ "2289": [
+  "Delovne jakne in telovniki",
+  "Radne jakne i prsluci",
+  "Munkakabátok és mellények",
+  "Giacche e gilet da lavoro",
+  "Arbeitsjacken und -westen"
+ ],
+ "2290": [
+  "Komunalne storitve",
+  "Komunalne usluge",
+  "Önkormányzati szolgáltatások",
+  "Servizi municipali",
+  "Kommunale Dienste"
+ ],
+ "2291": [
+  "145–148 cm",
+  "145–148 cm",
+  "145–148 cm",
+  "145–148 cm",
+  "145–148 cm"
+ ],
+ "2292": [
+  "Raztegljivost v 4 smeri",
+  "Elastičnost u 4 smjera",
+  "4 irányú nyúlás",
+  "Stretch a 4 vie",
+  "4-Wege-Stretch"
+ ],
+ "2293": [
+  "1<1>milijon m</1>",
+  "1<1>milijun m</1>",
+  "1<1>millió m</1>",
+  "1<1>milione di m</1>",
+  "1<1>Million m</1>"
+ ],
+ "2294": [
+  "Toliko tkanine okoli dobavimo na leto",
+  "Otprilike toliko tkanine isporučimo godišnje",
+  "Nagyjából ennyi anyagot szállítunk évente",
+  "Questa è circa la quantità di tessuto che consegniamo ogni anno",
+  "So viel Stoff liefern wir etwa pro Jahr"
+ ],
+ "2295": [
+  "O nas: tkanine za delovna oblačila od {N} | Maximo Tekstil",
+  "O nama: tkanine za radnu odjeću od {N}. | Maximo Tekstil",
+  "Rólunk: munkaruha-anyagok {N} óta | Maximo Tekstil",
+  "Chi siamo: tessuti per abbigliamento da lavoro dal {N} | Maximo Tekstil",
+  "Über uns: Stoffe für Arbeitskleidung seit {N} | Maximo Tekstil"
+ ],
+ "2296": [
+  "Avstrija",
+  "Austrija",
+  "Ausztria",
+  "Austria",
+  "Österreich"
+ ],
+ "2297": [
+  "Bosna in Hercegovina",
+  "Bosna i Hercegovina",
+  "Bosznia-Hercegovina",
+  "Bosnia-Erzegovina",
+  "Bosnien und Herzegowina"
+ ],
+ "2298": [
+  "Hrvaška",
+  "Hrvatska",
+  "Horvátország",
+  "Croazia",
+  "Kroatien"
+ ],
+ "2299": [
+  "Iz našega skladišča v Trzinu do izdelovalcev oblačil v desetih državah.",
+  "Iz našeg skladišta u Trzinu do proizvođača odjeće u deset zemalja.",
+  "Trzini raktárunkból tíz ország ruhagyártóihoz.",
+  "Dal nostro magazzino di Trzin ai confezionisti di dieci paesi.",
+  "Von unserem Lager in Trzin zu Bekleidungsherstellern in zehn Ländern."
+ ],
+ "2300": [
+  "Nemčija",
+  "Njemačka",
+  "Németország",
+  "Germania",
+  "Deutschland"
+ ],
+ "2301": [
+  "Madžarska",
+  "Mađarska",
+  "Magyarország",
+  "Ungheria",
+  "Ungarn"
+ ],
+ "2302": [
+  "V 100 barvah, na zalogi",
+  "U 100 boja, na skladištu",
+  "100 színben, raktáron",
+  "In 100 colori, in magazzino",
+  "In 100 Farben, auf Lager"
+ ],
+ "2303": [
+  "Italija",
+  "Italija",
+  "Olaszország",
+  "Italia",
+  "Italien"
+ ],
+ "2304": [
+  "Zemljevid desetih držav, v katere dobavlja Maximo Tekstil: Slovenija, Hrvaška, Avstrija, Nemčija, Italija, Madžarska, Srbija, Bosna in Hercegovina, Črna gora in Severna Makedonija",
+  "Karta deset zemalja u koje Maximo Tekstil isporučuje: Slovenija, Hrvatska, Austrija, Njemačka, Italija, Mađarska, Srbija, Bosna i Hercegovina, Crna Gora i Sjeverna Makedonija",
+  "Azon tíz ország térképe, ahová a Maximo Tekstil szállít: Szlovénia, Horvátország, Ausztria, Németország, Olaszország, Magyarország, Szerbia, Bosznia-Hercegovina, Montenegró és Észak-Macedónia",
+  "Mappa dei dieci paesi in cui consegna Maximo Tekstil: Slovenia, Croazia, Austria, Germania, Italia, Ungheria, Serbia, Bosnia-Erzegovina, Montenegro e Macedonia del Nord",
+  "Karte der zehn Länder, in die Maximo Tekstil liefert: Slowenien, Kroatien, Österreich, Deutschland, Italien, Ungarn, Serbien, Bosnien und Herzegowina, Montenegro und Nordmazedonien"
+ ],
+ "2305": [
+  "Maximo Tekstil razvija, izdeluje in skladišči tkanine za delovna oblačila, zaščitna oblačila in medicinsko obleko. Iz Trzina v Sloveniji že od {N} oskrbujemo izdelovalce delovnih oblačil po vsej regiji.",
+  "Maximo Tekstil razvija, proizvodi i skladišti tkanine za radnu odjeću, zaštitnu odjeću i medicinsku odjeću. Iz Trzina u Sloveniji od {N}. opskrbljujemo proizvođače radne odjeće diljem regije.",
+  "A Maximo Tekstil munkaruházathoz, védőruházathoz és orvosi ruházathoz fejleszt, gyárt és raktároz anyagokat. A szlovéniai Trzinből {N} óta szolgáljuk ki a régió munkaruha-gyártóit.",
+  "Maximo Tekstil sviluppa, produce e tiene a magazzino tessuti per abbigliamento da lavoro, indumenti di protezione e abbigliamento medicale. Da Trzin, in Slovenia, serviamo dal {N} i produttori di abbigliamento da lavoro di tutta la regione.",
+  "Maximo Tekstil entwickelt, produziert und lagert Stoffe für Arbeitskleidung, Schutzkleidung und medizinische Bekleidung. Von Trzin in Slowenien aus beliefern wir seit {N} Hersteller von Arbeitskleidung in der gesamten Region."
+ ],
+ "2306": [
+  "Maximo Tekstil razvija, izdeluje in skladišči tkanine za delovna oblačila, zaščitna oblačila in medicinsko obleko. Naše stranke so podjetja, ki jih krojijo in šivajo. S tem se ukvarjamo iz Trzina pri Ljubljani že od {N}.",
+  "Maximo Tekstil razvija, proizvodi i skladišti tkanine za radnu odjeću, zaštitnu odjeću i medicinsku odjeću. Naši kupci su tvrtke koje ih kroje i šivaju. Time se bavimo iz Trzina kraj Ljubljane od {N}.",
+  "A Maximo Tekstil munkaruházathoz, védőruházathoz és orvosi ruházathoz fejleszt, gyárt és raktároz anyagokat. Vásárlóink azok a cégek, amelyek szabják és varrják őket. Ezzel a Ljubljana melletti Trzinből foglalkozunk {N} óta.",
+  "Maximo Tekstil sviluppa, produce e tiene a magazzino tessuti per abbigliamento da lavoro, indumenti di protezione e abbigliamento medicale. I nostri clienti sono le aziende che li tagliano e li confezionano. Lo facciamo da Trzin, vicino a Lubiana, dal {N}.",
+  "Maximo Tekstil entwickelt, produziert und lagert Stoffe für Arbeitskleidung, Schutzkleidung und medizinische Bekleidung. Unsere Kunden sind die Unternehmen, die sie zuschneiden und nähen. Das tun wir von Trzin bei Ljubljana aus seit {N}."
+ ],
+ "2307": [
+  "Črna gora",
+  "Crna Gora",
+  "Montenegró",
+  "Montenegro",
+  "Montenegro"
+ ],
+ "2308": [
+  "Severna Makedonija",
+  "Sjeverna Makedonija",
+  "Észak-Macedónia",
+  "Macedonia del Nord",
+  "Nordmazedonien"
+ ],
+ "2309": [
+  "Ena tema od {N}: tkanine za oblačila, v katerih ljudje delajo.",
+  "Jedna tema od {N}.: tkanine za odjeću u kojoj ljudi rade.",
+  "Egyetlen téma {N} óta: anyagok olyan ruhákhoz, amelyekben az emberek dolgoznak.",
+  "Un solo tema dal {N}: tessuti per gli abiti in cui si lavora.",
+  "Ein Thema seit {N}: Stoffe für Kleidung, in der Menschen arbeiten."
+ ],
+ "2310": [
+  "Srbija",
+  "Srbija",
+  "Szerbia",
+  "Serbia",
+  "Serbien"
+ ],
+ "2311": [
+  "Slovenija",
+  "Slovenija",
+  "Szlovénia",
+  "Slovenia",
+  "Slowenien"
+ ],
+ "2312": [
+  "S tem se ukvarjamo vsak dan. Vemo, katera mešanica ohrani barvo skozi industrijsko pranje, katera vezava zdrži na kolenih in kateremu standardu mora ustrezati zaščitno oblačilo. Najpogosteje uporabljene kakovosti imamo na zalogi, nove izdelamo po vaši specifikaciji, kadar pa potrebujete gotova oblačila, jih tudi sešijemo.",
+  "Time se bavimo svaki dan. Znamo koja mješavina zadržava boju kroz industrijsko pranje, koja vez izdržava na koljenima i kojem standardu mora udovoljavati zaštitna odjeća. Najčešće korištene kvalitete držimo na skladištu, nove izrađujemo prema vašoj specifikaciji, a kada trebate gotovu odjeću, i šijemo je.",
+  "Ezzel foglalkozunk nap mint nap. Tudjuk, melyik keverék őrzi meg a színét az ipari mosás során, melyik szövés bírja a térdnél, és milyen szabványnak kell megfelelnie egy védőruhának. A leggyakrabban használt minőségeket raktáron tartjuk, az újakat az Ön specifikációja szerint gyártjuk, és ha kész ruházatra van szüksége, azt is megvarrjuk.",
+  "È ciò di cui ci occupiamo ogni giorno. Sappiamo quale mescola mantiene il colore attraverso il lavaggio industriale, quale armatura regge sulle ginocchia e quale norma deve soddisfare un indumento di protezione. Teniamo a magazzino le qualità più utilizzate, produciamo le nuove secondo le vostre specifiche e, quando servono capi finiti, li confezioniamo anche.",
+  "Damit beschäftigen wir uns jeden Tag. Wir wissen, welche Mischung die Farbe durch die Industriewäsche behält, welche Bindung am Knie standhält und welche Norm ein Schutzkleidungsstück erfüllen muss. Die am häufigsten verwendeten Qualitäten halten wir auf Lager, neue fertigen wir nach Ihrer Spezifikation, und wenn Sie fertige Kleidung brauchen, nähen wir sie ebenfalls."
+ ],
+ "2313": [
+  "Za barvanje tkanine v vaši barvi",
+  "Za bojenje tkanine u vašoj boji",
+  "Anyag festéséhez az Ön színében",
+  "Per tingere un tessuto nel vostro colore",
+  "Zum Färben eines Stoffs in Ihrer Farbe"
+ ],
+ "2314": [
+  "Hlače, ki ves dan klečijo na betonu. Plašči, oprani pri 90 °C vsak teden. Jakne ob varilnem obloku. Vsak od njih od tkanine zahteva nekaj drugega, izbira prave konstrukcije pa je večina dela.",
+  "Hlače koje cijeli dan kleče na betonu. Kaputi koji se svaki tjedan peru na 90 °C. Jakne uz zavarivački luk. Svaki od njih traži nešto drugo od tkanine, a odabir prave konstrukcije većina je posla.",
+  "Nadrág, amely egész nap betonon térdel. Köpeny, amelyet hetente 90 °C-on mosnak. Kabát hegesztőív mellett. Mindegyik mást vár az anyagtól, és a megfelelő szerkezet kiválasztása a munka nagyobbik része.",
+  "Pantaloni che stanno inginocchiati sul cemento tutto il giorno. Camici lavati ogni settimana a 90 °C. Giacche indossate accanto a un arco di saldatura. Ognuno chiede qualcosa di diverso al tessuto, e scegliere la costruzione giusta è gran parte del lavoro.",
+  "Hosen, die den ganzen Tag auf Beton knien. Kittel, die jede Woche bei 90 °C gewaschen werden. Jacken, die neben einem Schweißlichtbogen getragen werden. Jedes dieser Teile verlangt dem Stoff etwas anderes ab, und die Wahl der richtigen Konstruktion ist der größte Teil der Arbeit."
+ ],
+ "2315": [
+  "Mi izdelamo tkanino.<1/><2>Vi izdelate delovna oblačila.</2>",
+  "Mi izrađujemo tkaninu.<1/><2>Vi izrađujete radnu odjeću.</2>",
+  "Mi készítjük az anyagot.<1/><2>Ön készíti a munkaruhát.</2>",
+  "Noi facciamo il tessuto.<1/><2>Voi fate l'abbigliamento da lavoro.</2>",
+  "Wir machen den Stoff.<1/><2>Sie machen die Arbeitskleidung.</2>"
+ ],
+ "2316": [
+  "Kam gre naša tkanina",
+  "Kamo ide naša tkanina",
+  "Hová kerül az anyagunk",
+  "Dove va il nostro tessuto",
+  "Wohin unser Stoff geht"
+ ],
+ "2317": [
+  "Nosijo jo po vsej regiji.",
+  "Nosi se diljem regije.",
+  "A régió egészében viselik.",
+  "Indossata in tutta la regione.",
+  "In der ganzen Region getragen."
+ ],
+ "2318": [
+  "tkanin",
+  "tkanina",
+  "anyag",
+  "tessuti",
+  "Stoffe"
+ ],
+ "2319": [
+  "50 % CORDURA®, 50 % bombaž · 260 g/m²",
+  "50 % CORDURA®, 50 % pamuk · 260 g/m²",
+  "50% CORDURA®, 50% pamut · 260 g/m²",
+  "50% CORDURA®, 50% cotone · 260 g/m²",
+  "50 % CORDURA®, 50 % Baumwolle · 260 g/m²"
+ ],
+ "2320": [
+  "50 % bombaž, 50 % poliester · 170 g/m²",
+  "50 % pamuk, 50 % poliester · 170 g/m²",
+  "50% pamut, 50% poliészter · 170 g/m²",
+  "50% cotone, 50% poliestere · 170 g/m²",
+  "50 % Baumwolle, 50 % Polyester · 170 g/m²"
+ ],
+ "2321": [
+  "6 tkanin iz skladišča v Trzinu, že od 1,99 € na tekoči meter. Pokličite ali pišite, kaj potrebujete. Potrdimo zalogo in pošljemo predračun.",
+  "6 tkanina iz skladišta u Trzinu, već od 1,99 € po metru. Nazovite ili pišite što trebate. Potvrdimo zalihu i pošaljemo predračun.",
+  "6 anyag a trzini raktárból, már 1,99 €/méteres áron. Hívjon vagy írjon, mire van szüksége. Visszaigazoljuk a készletet, és díjbekérőt küldünk.",
+  "6 tessuti dal magazzino di Trzin, già da 1,99 € al metro. Chiamateci o scriveteci di cosa avete bisogno. Confermiamo la disponibilità e inviamo un'offerta.",
+  "6 Stoffe aus dem Lager in Trzin, ab 1,99 € pro Meter. Rufen Sie an oder schreiben Sie uns, was Sie brauchen. Wir bestätigen den Lagerbestand und senden ein Angebot."
+ ],
+ "2322": [
+  "60 % bombaž, 40 % poliester · 240 g/m²",
+  "60 % pamuk, 40 % poliester · 240 g/m²",
+  "60% pamut, 40% poliészter · 240 g/m²",
+  "60% cotone, 40% poliestere · 240 g/m²",
+  "60 % Baumwolle, 40 % Polyester · 240 g/m²"
+ ],
+ "2323": [
+  "62 % poliester, 34 % bombaž, 4 % XLA · 250 g/m²",
+  "62 % poliester, 34 % pamuk, 4 % XLA · 250 g/m²",
+  "62% poliészter, 34% pamut, 4% XLA · 250 g/m²",
+  "62% poliestere, 34% cotone, 4% XLA · 250 g/m²",
+  "62 % Polyester, 34 % Baumwolle, 4 % XLA · 250 g/m²"
+ ],
+ "2324": [
+  "63 % poliester, 34 % bombaž, 3 % XLA · 285 g/m²",
+  "63 % poliester, 34 % pamuk, 3 % XLA · 285 g/m²",
+  "63% poliészter, 34% pamut, 3% XLA · 285 g/m²",
+  "63% poliestere, 34% cotone, 3% XLA · 285 g/m²",
+  "63 % Polyester, 34 % Baumwolle, 3 % XLA · 285 g/m²"
+ ],
+ "2325": [
+  "65 % poliester, 35 % bombaž · 300 g/m²",
+  "65 % poliester, 35 % pamuk · 300 g/m²",
+  "65% poliészter, 35% pamut · 300 g/m²",
+  "65% poliestere, 35% cotone · 300 g/m²",
+  "65 % Polyester, 35 % Baumwolle · 300 g/m²"
+ ],
+ "2326": [
+  "<1>01</1><2>Pokličite ali pišite</2>Na <3>+386 1 562 {N}</3> ali <4>narocila@maximo-tekstil.com</4>. Povejte tkanino, barvo in količino.",
+  "<1>01</1><2>Nazovite ili pišite</2>Na <3>+386 1 562 {N}</3> ili <4>narocila@maximo-tekstil.com</4>. Recite nam tkaninu, boju i količinu.",
+  "<1>01</1><2>Hívjon vagy írjon</2>A <3>+386 1 562 {N}</3> számon vagy a <4>narocila@maximo-tekstil.com</4> címen. Adja meg az anyagot, a színt és a mennyiséget.",
+  "<1>01</1><2>Chiamateci o scriveteci</2>Al <3>+386 1 562 {N}</3> o a <4>narocila@maximo-tekstil.com</4>. Indicate tessuto, colore e quantità.",
+  "<1>01</1><2>Rufen Sie an oder schreiben Sie uns</2>Unter <3>+386 1 562 {N}</3> oder <4>narocila@maximo-tekstil.com</4>. Nennen Sie uns Stoff, Farbe und Menge."
+ ],
+ "2327": [
+  "<1>02</1><2>Potrdimo zalogo</2>Pošljemo predračun, praviloma isti ali naslednji delovni dan.",
+  "<1>02</1><2>Potvrdimo zalihu</2>Šaljemo predračun, u pravilu isti ili sljedeći radni dan.",
+  "<1>02</1><2>Visszaigazoljuk a készletet</2>Díjbekérőt küldünk, általában még aznap vagy a következő munkanapon.",
+  "<1>02</1><2>Confermiamo la disponibilità</2>Inviamo l'offerta, di norma lo stesso giorno lavorativo o il successivo.",
+  "<1>02</1><2>Wir bestätigen den Lagerbestand</2>Wir senden ein Angebot, in der Regel am selben oder am nächsten Werktag."
+ ]
+}

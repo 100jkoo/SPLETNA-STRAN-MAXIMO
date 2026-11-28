@@ -376,11 +376,52 @@ a.cc:hover{border-color:var(--ink)}
 .c-sor .tags span{font:400 11.5px/1 var(--mono);letter-spacing:.06em;border:1.5px solid var(--ink);border-radius:999px;padding:6px 10px}
 .c-sor .tags span:first-child{background:var(--ink);border-color:var(--ink);color:#fff}
 
-/* wordmark used until the official SORONA logo file is added */
+.cols5{grid-template-columns:1.15fr 1fr 1fr;grid-auto-rows:minmax(300px,auto)}
+.cols5 .c-mto{grid-row:span 2}
+.cols4.cols5 .ccard{min-height:300px}
+@media (max-width:1100px){.cols5{grid-template-columns:1fr 1fr}.cols5 .c-mto{grid-row:auto;grid-column:1/-1}}
+@media (max-width:620px){.cols5{grid-template-columns:1fr}}
+.c-cdr{background:#0f1220;color:#fff}
+.c-cdr img{border-radius:6px;width:128px;height:auto}
+.c-cdr p{color:rgba(255,255,255,.72)}
+.c-cdr .arrow{background:#f5b800;color:#0f1220}
 
-.ccard img.pb{height:28px;margin:9px 0}
-.ccard img.sr{height:28px;margin:9px 0}
-.cert img[alt^="CORDURA"]{max-height:30px}
-.cert img[alt^="PROBAN"]{max-height:24px}
-.cert .lg{justify-content:center}
-body[data-mx-section="home"] .cert,body[data-mx-section="about"] .cert{align-items:center;text-align:center}
+/* drawn pictures of the stock (home, about, contact) */
+.img-band{margin:0;position:relative;background:#1d2340}
+.img-band img{display:block;width:100%;height:clamp(240px,32vw,500px);object-fit:cover}
+.img-band figcaption{position:absolute;left:clamp(16px,4vw,48px);bottom:0;background:#fff;color:var(--ink,#252b4b);padding:12px 18px;font:600 clamp(14px,1.4vw,18px)/1.3 Inter,system-ui,sans-serif}
+.cut-fig{margin:32px 0 0;background:#f3eee6;border-radius:18px;padding:24px;display:flex;align-items:center;gap:20px}
+.cut-fig img{width:min(46%,220px);height:auto;transform:rotate(-4deg)}
+.cut-fig figcaption{font-size:15px;line-height:1.5;color:var(--ink,#252b4b);font-weight:500}
+@media (max-width:520px){.cut-fig{flex-direction:column;align-items:flex-start}.cut-fig img{width:70%}}
+
+/* ===== Specialty fabrics overview ===== */
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sp-grid .ccard{min-height:380px}
+@media (max-width:720px){.sp-grid{grid-template-columns:1fr}.sp-grid .ccard{min-height:320px}}
+.sp-cmp-w{overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:#fff}
+.sp-cmp{width:100%;border-collapse:collapse;font-size:15px;min-width:720px}
+.sp-cmp th,.sp-cmp td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line)}
+.sp-cmp thead th{font:500 11px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--soft)}
+.sp-cmp tbody tr:last-child>*{border-bottom:0}
+.sp-cmp tbody th a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--acc)}
+.sp-cmp td:nth-child(3),.sp-cmp td:nth-child(4){font-family:var(--mono);font-size:13.5px;white-space:nowrap}
+.ccard img.lg-sor{height:58px}
+.ccard .lg-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-right:56px}
+.ccard .lg-row img{height:34px}
+.ccard .lg-pill{font:400 11.5px/1 var(--mono);letter-spacing:.06em;border:1.5px solid var(--ink);border-radius:999px;padding:6px 10px}
+
+/* ---------- home hero: centred, colour strip underneath ---------- */
+.hero-c{text-align:center}
+.hc{display:flex;flex-direction:column;align-items:center}
+.hc h1{max-width:1000px;margin-left:auto;margin-right:auto}
+.hc .lead{max-width:none;margin-left:auto;margin-right:auto}
+.hc .btns{justify-content:center}
+.hc-strip{max-width:none;margin-top:clamp(56px,8vw,112px)}
+.hero-c .wall{display:flex;gap:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none;height:clamp(110px,12vw,170px)}
+.hero-c .wall a{flex:1 1 0;min-width:0;aspect-ratio:auto;border-radius:0;box-shadow:none;transform-origin:50% 100%}
+.hero-c .wall a:hover,.hero-c #wall a.is-lit{transform:scaleY(1.14);z-index:2;box-shadow:0 -8px 18px -10px rgba(0,0,0,.45)}
+.hero-c .wall-tip{bottom:auto;top:-22px}
+@media (prefers-reduced-motion:no-preference){.hero-c #wall a{animation-name:mxStripeIn}}
+@keyframes mxStripeIn{from{opacity:0;transform:scaleY(0)}}
+@media (max-width:520px){.hero-c .wall{gap:0;padding:0;border-radius:0}.hc-strip{margin-top:48px}}

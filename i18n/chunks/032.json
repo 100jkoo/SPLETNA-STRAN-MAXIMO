@@ -1,0 +1,891 @@
+{
+ "2709": [
+  "211 artiklov. Izberite enega, izdelamo ga ali prilagodimo.",
+  "211 artikala. Odaberite jedan, izradit ćemo ga ili prilagoditi.",
+  "211 cikk. Válasszon egyet, legyártjuk vagy az igényeihez igazítjuk.",
+  "211 articoli. Sceglietene uno: lo produciamo o lo adattiamo.",
+  "211 Artikel. Wählen Sie einen aus, wir fertigen oder passen ihn an."
+ ],
+ "2710": [
+  "Počisti vse",
+  "Očisti sve",
+  "Összes törlése",
+  "Cancella tutto",
+  "Alle löschen"
+ ],
+ "2711": [
+  "Zapri filtre",
+  "Zatvori filtre",
+  "Szűrők bezárása",
+  "Chiudi i filtri",
+  "Filter schließen"
+ ],
+ "2712": [
+  "Kompaktno",
+  "Kompaktno",
+  "Kompakt",
+  "Compatta",
+  "Kompakt"
+ ],
+ "2713": [
+  "Katalog tkanin",
+  "Katalog tkanina",
+  "Anyagkatalógus",
+  "Catalogo tessuti",
+  "Stoffkatalog"
+ ],
+ "2714": [
+  "Tkanine, ki smo jih izdelali<1/><2>za svoje kupce.</2>",
+  "Tkanine koje smo izradili<1/><2>za naše kupce.</2>",
+  "Anyagok, amelyeket<1/><2>vásárlóinknak gyártottunk.</2>",
+  "Tessuti che abbiamo realizzato<1/><2>per i nostri clienti.</2>",
+  "Stoffe, die wir<1/><2>für unsere Kunden gefertigt haben.</2>"
+ ],
+ "2715": [
+  "Izpostavljeno",
+  "Izdvojeno",
+  "Kiemelt",
+  "In evidenza",
+  "Empfohlen"
+ ],
+ "2716": [
+  "Filtri",
+  "Filtri",
+  "Szűrők",
+  "Filtri",
+  "Filter"
+ ],
+ "2717": [
+  "Filtri <1></1>",
+  "Filtri <1></1>",
+  "Szűrők <1></1>",
+  "Filtri <1></1>",
+  "Filter <1></1>"
+ ],
+ "2718": [
+  "Mreža",
+  "Mreža",
+  "Rács",
+  "Griglia",
+  "Raster"
+ ],
+ "2719": [
+  "Seznam",
+  "Popis",
+  "Lista",
+  "Elenco",
+  "Liste"
+ ],
+ "2720": [
+  "Ime A–Z",
+  "Naziv A–Z",
+  "Név A–Z",
+  "Nome A–Z",
+  "Name A–Z"
+ ],
+ "2721": [
+  "Noben rezultat ne ustreza tem filtrom. Počistite filter ali <1>nam pošljite svojo zahtevo</1>: tkanino lahko razvijemo za vas.",
+  "Nijedan rezultat ne odgovara ovim filtrima. Očistite filtar ili <1>pošaljite nam svoj zahtjev</1>: tkaninu možemo razviti za vas.",
+  "Egyetlen találat sem felel meg a szűrőknek. Törölje a szűrőt, vagy <1>küldje el nekünk igényét</1>: az anyagot kifejleszthetjük Önnek.",
+  "Nessun risultato corrisponde a questi filtri. Cancellate un filtro oppure <1>inviateci la vostra richiesta</1>: possiamo sviluppare il tessuto per voi.",
+  "Keine Treffer für diese Filter. Entfernen Sie einen Filter oder <1>senden Sie uns Ihre Anforderung</1>: Wir können den Stoff für Sie entwickeln."
+ ],
+ "2722": [
+  "Referenčni seznam 211 tkanin, ki jih je Maximo Tekstil izdelal za kupce: poliester-bombaž, bombaž, elastične, ognjevarne, odsevne, antistatične, CORDURA®, kamuflažne in trajnostne mešanice, izdelane po naročilu.",
+  "Referentni popis 211 tkanina koje je Maximo Tekstil izradio za kupce: poliester-pamuk, pamuk, rastezljive, vatrootporne, signalne, antistatičke, CORDURA®, kamuflažne i održive mješavine, izrađene po narudžbi.",
+  "Referencialista a Maximo Tekstil által vásárlóinak gyártott 211 anyagról: poliészter-pamut, pamut, sztreccs, lángálló, jól láthatósági, antisztatikus, CORDURA®, terepmintás és fenntartható keverékek, egyedi gyártásban.",
+  "Elenco di riferimento di 211 tessuti prodotti da Maximo Tekstil per i clienti: poliestere-cotone, cotone, elasticizzati, ignifughi, alta visibilità, antistatici, CORDURA®, mimetici e miscele sostenibili, su ordinazione.",
+  "Referenzliste von 211 Stoffen, die Maximo Tekstil für Kunden gefertigt hat: Polyester-Baumwolle, Baumwolle, Stretch, flammhemmend, Warnschutz, antistatisch, CORDURA®, Tarn- und nachhaltige Mischungen, auf Bestellung gefertigt."
+ ],
+ "2723": [
+  "Iskanje tkanin",
+  "Pretraži tkanine",
+  "Anyagok keresése",
+  "Cerca tessuti",
+  "Stoffe suchen"
+ ],
+ "2724": [
+  "Iskanje tkanin: PACIFIK, 245, {N}…",
+  "Pretraži tkanine: PACIFIK, 245, {N}…",
+  "Anyagok keresése: PACIFIK, 245, {N}…",
+  "Cerca tessuti: PACIFIK, 245, {N}…",
+  "Stoffe suchen: PACIFIK, 245, {N}…"
+ ],
+ "2725": [
+  "Pokaži več tkanin",
+  "Prikaži više tkanina",
+  "További anyagok megjelenítése",
+  "Mostra altri tessuti",
+  "Weitere Stoffe anzeigen"
+ ],
+ "2726": [
+  "Razvrsti po",
+  "Sortiraj po",
+  "Rendezés",
+  "Ordina per",
+  "Sortieren nach"
+ ],
+ "2727": [
+  "Teža: najprej težje",
+  "Težina: najprije teže",
+  "Tömeg: nehezebb elöl",
+  "Peso: prima i più pesanti",
+  "Gewicht: schwere zuerst"
+ ],
+ "2728": [
+  "Teža: najprej lažje",
+  "Težina: najprije lakše",
+  "Tömeg: könnyebb elöl",
+  "Peso: prima i più leggeri",
+  "Gewicht: leichte zuerst"
+ ],
+ "2729": [
+  "Prevodna mreža odvaja statični naboj, EN {N}.",
+  "Vodljiva mreža odvodi statički naboj, EN {N}.",
+  "A vezetőrács elvezeti a sztatikus töltést, EN {N}.",
+  "La griglia conduttiva disperde la carica statica, EN {N}.",
+  "Das leitfähige Gitter leitet statische Aufladung ab, EN {N}."
+ ],
+ "2730": [
+  "Plin in energetika",
+  "Plin i energetika",
+  "Gáz- és energiaipar",
+  "Gas ed energia",
+  "Gas und Energie"
+ ],
+ "2731": [
+  "Visoko opazna rumena in oranžna za opozorilna oblačila, EN ISO {N}.",
+  "Visokovidljiva žuta i narančasta za signalnu odjeću, EN ISO {N}.",
+  "Jól láthatósági sárga és narancs figyelmeztető ruházathoz, EN ISO {N}.",
+  "Giallo e arancione ad alta visibilità per indumenti di segnalazione, EN ISO {N}.",
+  "Warngelb und Warnorange für Warnschutzkleidung, EN ISO {N}."
+ ],
+ "2732": [
+  "Ena obleka za vse<1/>nevarnosti na delovišču.",
+  "Jedno odijelo za sve<1/>opasnosti na gradilištu.",
+  "Egyetlen öltözet a munkaterület<1/>minden veszélyére.",
+  "Un solo completo per ogni<1/>rischio in cantiere.",
+  "Ein Anzug für alle<1/>Gefahren auf der Baustelle."
+ ],
+ "2733": [
+  "Ena obleka za plamen, statiko in vremenske vplive na delovišču.",
+  "Jedno odijelo za plamen, statiku i vremenske uvjete na terenu.",
+  "Egyetlen öltözet lánggal, sztatikus feltöltődéssel és időjárással szemben a munkaterületen.",
+  "Un solo completo per fiamma, statica e intemperie in cantiere.",
+  "Ein Anzug gegen Flammen, statische Aufladung und Witterung vor Ort."
+ ],
+ "2734": [
+  "Rafinerije in kemija",
+  "Rafinerije i kemija",
+  "Finomítók és vegyipar",
+  "Raffinerie e chimica",
+  "Raffinerien und Chemie"
+ ],
+ "2735": [
+  "Odbija kisline in luge, EN {N}.",
+  "Odbija kiseline i lužine, EN {N}.",
+  "Taszítja a savakat és lúgokat, EN {N}.",
+  "Respinge acidi e basi, EN {N}.",
+  "Weist Säuren und Laugen ab, EN {N}."
+ ],
+ "2736": [
+  "Opazen ponoči",
+  "Uočljiv noću",
+  "Éjjel is látható",
+  "Visibile di notte",
+  "Nachts gut sichtbar"
+ ],
+ "2737": [
+  "Iskre in brizgi",
+  "Iskre i prskanje",
+  "Szikrák és fröccsenések",
+  "Scintille e spruzzi",
+  "Funken und Spritzer"
+ ],
+ "2738": [
+  "Iskre odskočijo, tekočine pa se na tkanini zbirajo v kapljice.",
+  "Iskre otpadaju, a tekućine se na tkanini skupljaju u kapljice.",
+  "A szikrák lepattannak, a folyadékok pedig gyöngyöznek az anyagon.",
+  "Le scintille cadono e i liquidi formano gocce sul tessuto.",
+  "Funken fallen ab, Flüssigkeiten perlen am Stoff ab."
+ ],
+ "2739": [
+  "Kjer deluje večnormna zaščita",
+  "Gdje djeluje multinorm zaštita",
+  "Ahol a többnormás védelem működik",
+  "Dove funziona la multinorma",
+  "Wo Multinorm zum Einsatz kommt"
+ ],
+ "2740": [
+  "<1>Šivamo tudi iz {F}:</1> Tunike za medicinske sestre in zdravnike, Laboratorijski in lekarniški plašči, Predpasniki",
+  "<1>Šivamo i od {F}:</1> Tunike za medicinske sestre i liječnike, Laboratorijske i ljekarničke kute, Pregače",
+  "<1>{F} anyagból varrunk még:</1> Ápolói és orvosi tunikák, Laborköpenyek és gyógyszertári köpenyek, Kötények",
+  "<1>Confezioniamo anche in {F}:</1> Casacche per infermieri e medici, Camici da laboratorio e da farmacia, Grembiuli",
+  "<1>Auch genäht aus {F}:</1> Kasacks für Pflegekräfte und Ärzte, Labor- und Apothekenkittel, Schürzen"
+ ],
+ "2741": [
+  "Lahek, mehak bombažni kepr za oblačila, ki jih nosijo ves dan v notranjih prostorih, kjer sta pomembnejša udobje in urejen videz kot visoka vzdržljivost. Čisti bombaž dobro diha v toplih kuhinjah in na dolgih izmenah na oddelkih.",
+  "Lagani, mekani pamučni keper za odjeću koja se nosi cijeli dan u zatvorenom, gdje su udobnost i uredan izgled važniji od visoke izdržljivosti. Čisti pamuk dobro diše u toplim kuhinjama i tijekom dugih smjena na odjelima.",
+  "Könnyű, puha pamut twill egész nap beltérben viselt ruházathoz, ahol a kényelem és az ápolt megjelenés fontosabb a nagy igénybevételnél. A tiszta pamut jól szellőzik meleg konyhákban és hosszú osztályos műszakokban.",
+  "Un twill di cotone leggero e morbido per capi indossati tutto il giorno al chiuso, dove contano più comfort e aspetto curato che la robustezza estrema. Il cotone puro traspira bene nelle cucine calde e nei lunghi turni di reparto.",
+  "Ein leichter, weicher Baumwollköper für Kleidung, die den ganzen Tag in Innenräumen getragen wird, wo Komfort und gepflegtes Aussehen wichtiger sind als hohe Strapazierfähigkeit. Reine Baumwolle atmet gut in warmen Küchen und bei langen Schichten auf der Station."
+ ],
+ "2742": [
+  "Pri 200 g/m² je primerna za zgornje dele, plašče in lahke hlače. Za trpežne delovne hlače izberite {F} ali {F}.",
+  "Pri 200 g/m² prikladna je za gornje dijelove, kute i lagane hlače. Za izdržljive radne hlače odaberite {F} ili {F}.",
+  "200 g/m²-en felsőrészekhez, köpenyekhez és könnyű nadrágokhoz alkalmas. Strapabíró munkanadrághoz válassza a {F} vagy a {F} anyagot.",
+  "Con 200 g/m² è adatto a casacche, camici e pantaloni leggeri. Per pantaloni da lavoro resistenti scegliete {F} o {F}.",
+  "Mit 200 g/m² eignet er sich für Oberteile, Kittel und leichte Hosen. Für strapazierfähige Arbeitshosen wählen Sie {F} oder {F}."
+ ],
+ "2743": [
+  "Kuharske bluze in kuharske hlače",
+  "Kuharske jakne i kuharske hlače",
+  "Szakácskabátok és konyhai nadrágok",
+  "Giacche da cuoco e pantaloni da cucina",
+  "Kochjacken und Küchenhosen"
+ ],
+ "2744": [
+  "{F}: 100 % bombaž, 200 g/m², kepr 3/1. 3 barve na zalogi za takojšnjo dobavo iz podjetja Maximo Tekstil, Slovenija.",
+  "{F}: 100 % pamuk, 200 g/m², keper 3/1. 3 boje na skladištu za trenutačnu isporuku iz tvrtke Maximo Tekstil, Slovenija.",
+  "{F}: 100% pamut, 200 g/m², 3/1 twill. 3 szín raktáron, azonnali szállítással a szlovéniai Maximo Tekstiltől.",
+  "{F}: 100% cotone, 200 g/m², twill 3/1. 3 colori in magazzino per consegna immediata da Maximo Tekstil, Slovenia.",
+  "{F}: 100 % Baumwolle, 200 g/m², Köper 3/1. 3 Farben auf Lager, sofort lieferbar von Maximo Tekstil, Slowenien."
+ ],
+ "2745": [
+  "<1>Šivamo tudi iz {F}:</1> Izolirane zimske jakne, Delovna oblačila",
+  "<1>Šivamo i od {F}:</1> Izolirane zimske jakne, Radna odjeća",
+  "<1>{F} anyagból varrunk még:</1> Bélelt téli dzsekik, Általános munkaruházat",
+  "<1>Confezioniamo anche in {F}:</1> Giacche invernali imbottite, Indumenti da lavoro",
+  "<1>Auch genäht aus {F}:</1> Gefütterte Winterjacken, Arbeitskleidung"
+ ],
+ "2746": [
+  "Težak keper iz poliestra in bombaža 60/40: trdnost težke tkanine z mehkim občutkom mešanice z več bombaža.",
+  "Teški keper od poliestera i pamuka 60/40: čvrstoća teške tkanine uz mekan dojam mješavine s više pamuka.",
+  "Nehéz 60/40 poliészter-pamut twill: a nehéz anyag erőssége a pamutban gazdag keverék puha tapintásával.",
+  "Un pesante twill in poliestere-cotone 60/40: la robustezza di un tessuto pesante con la morbidezza di una miscela ricca di cotone.",
+  "Ein schwerer Polyester-Baumwoll-Köper 60/40: die Festigkeit eines schweren Stoffes mit dem weichen Griff einer baumwollreichen Mischung."
+ ],
+ "2747": [
+  "Združite jo z našo prešito podlogo za tople, izolirane zimske jakne.",
+  "Kombinirajte je s našom steppanom podstavom za tople, izolirane zimske jakne.",
+  "Párosítsa steppelt bélésünkkel meleg, hőszigetelt téli dzsekikhez.",
+  "Abbinatela alla nostra fodera trapuntata per giacche invernali calde e imbottite.",
+  "Kombinieren Sie ihn mit unserem Steppfutter für warme, gefütterte Winterjacken."
+ ],
+ "2748": [
+  "<1>Šivamo tudi iz {F}:</1> Medicinske hlače, Srajce in bluze, Uniforme za hotelsko čiščenje, Storitvene uniforme",
+  "<1>Šivamo i od {F}:</1> Medicinske hlače, Košulje i bluze, Uniforme za održavanje hotela, Uniforme za usluge",
+  "<1>{F} anyagból varrunk még:</1> Orvosi nadrágok, Ingek és blúzok, Szobaasszonyi egyenruhák, Szolgáltatói egyenruhák",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni medicali, Camicie e bluse, Divise per il servizio ai piani, Divise per servizi",
+  "<1>Auch genäht aus {F}:</1> Medizinische Hosen, Hemden und Blusen, Housekeeping-Uniformen, Dienstleistungsuniformen"
+ ],
+ "2749": [
+  "Hoteli in čiščenje",
+  "Hoteli i čišćenje",
+  "Szállodák és takarítás",
+  "Hotel e pulizie",
+  "Hotels und Reinigung"
+ ],
+ "2750": [
+  "Naša najširša barvna paleta: 27 barv mehkega kepra iz poliestra in bombaža 60/40. Več bombaža za udobje, poliester za trdnost in barvo, ki zdrži pranje.",
+  "Naša najšira paleta boja: 27 boja mekanog kepera od poliestera i pamuka 60/40. Više pamuka za udobnost, poliester za čvrstoću i boju koja izdrži pranje.",
+  "Legszélesebb színválasztékunk: a puha 60/40 poliészter-pamut twill 27 színben. Több pamut a kényelemért, poliészter az erősségért és a mosásálló színért.",
+  "La nostra gamma colori più ampia: 27 colori di un morbido twill in poliestere-cotone 60/40. Più cotone per il comfort, poliestere per la resistenza e per un colore che dura al lavaggio.",
+  "Unser größtes Farbsortiment: 27 Farben eines weichen Polyester-Baumwoll-Köpers 60/40. Mehr Baumwolle für den Komfort, Polyester für Festigkeit und eine Farbe, die die Wäsche übersteht."
+ ],
+ "2751": [
+  "Javni sektor",
+  "Javni sektor",
+  "Közszféra",
+  "Settore pubblico",
+  "Öffentlicher Sektor"
+ ],
+ "2752": [
+  "Trgovina in storitve",
+  "Trgovina i usluge",
+  "Kereskedelem és szolgáltatások",
+  "Commercio e servizi",
+  "Handel und Dienstleistungen"
+ ],
+ "2753": [
+  "S 27 barvami je idealna za barvno označevanje po oddelkih ali vlogah. Potrebujete elastičnost? Vzemite {F}.",
+  "S 27 boja idealna je za označavanje bojama po odjelima ili ulogama. Trebate rastezljivost? Odaberite {F}.",
+  "27 színével ideális osztályok vagy beosztások szerinti színkódoláshoz. Sztreccs kell? Válassza a {F} anyagot.",
+  "Con 27 colori è ideale per la codifica cromatica per reparto o ruolo. Serve elasticità? Scegliete {F}.",
+  "Mit 27 Farben ist er ideal für die farbliche Kennzeichnung nach Abteilung oder Funktion. Sie brauchen Stretch? Nehmen Sie {F}."
+ ],
+ "2754": [
+  "<1>Šivamo tudi iz {F}:</1> Uniforme za zdravnike in zobozdravnike, Lekarniške jopiče, Veterinarske uniforme, Uniforme za oskrbo na domu",
+  "<1>Šivamo i od {F}:</1> Uniforme za liječnike i stomatologe, Ljekarničke jakne, Veterinarske uniforme, Uniforme za njegu u kući",
+  "<1>{F} anyagból varrunk még:</1> Orvosi és fogorvosi egyenruhák, Gyógyszertári kabátok, Állatorvosi egyenruhák, Otthoni ápolási egyenruhák",
+  "<1>Confezioniamo anche in {F}:</1> Divise per medici e dentisti, Giacche da farmacia, Divise veterinarie, Divise per assistenza domiciliare",
+  "<1>Auch genäht aus {F}:</1> Arzt- und Zahnarztuniformen, Apothekerjacken, Tierarztuniformen, Uniformen für die häusliche Pflege"
+ ],
+ "2755": [
+  "BRAVO z okoli 10–14 % elastičnosti iz vlakna XLA. Sledi gibanju nosilca in ohranja obliko oblačila.",
+  "BRAVO s oko 10–14 % rastezljivosti iz vlakna XLA. Prati pokrete korisnika i zadržava oblik odjeće.",
+  "BRAVO körülbelül 10–14% rugalmassággal, XLA szálból. Követi viselője mozgását, és megtartja a ruha formáját.",
+  "BRAVO con circa il 10–14% di elasticità dalla fibra XLA. Segue i movimenti di chi lo indossa e mantiene la forma del capo.",
+  "BRAVO mit etwa 10–14 % Stretch aus XLA-Faser. Er bewegt sich mit dem Träger und behält die Form des Kleidungsstücks."
+ ],
+ "2756": [
+  "Oskrbovalne storitve",
+  "Usluge njege",
+  "Gondozási szolgáltatások",
+  "Servizi di assistenza",
+  "Pflegedienste"
+ ],
+ "2757": [
+  "Zobozdravstvo",
+  "Stomatologija",
+  "Fogászat",
+  "Odontoiatria",
+  "Zahnmedizin"
+ ],
+ "2758": [
+  "Laboratorijski plašči in medicinske hlače",
+  "Laboratorijske kute i medicinske hlače",
+  "Laborköpenyek és orvosi nadrágok",
+  "Camici da laboratorio e pantaloni medicali",
+  "Laborkittel und medizinische Hosen"
+ ],
+ "2759": [
+  "Veterina",
+  "Veterina",
+  "Állatorvoslás",
+  "Veterinaria",
+  "Veterinärmedizin"
+ ],
+ "2760": [
+  "<1>Šivamo tudi iz {F}:</1> Hlače z orodnimi žepi, Delovna oblačila za na prosto, Taktične hlače",
+  "<1>Šivamo i od {F}:</1> Hlače s džepovima za alat, Radna odjeća za vanjske radove, Taktičke hlače",
+  "<1>{F} anyagból varrunk még:</1> Szerszámzsebes nadrágok, Kültéri munkaruházat, Taktikai nadrágok",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni con tasche porta-attrezzi, Abbigliamento da lavoro per esterni, Pantaloni tattici",
+  "<1>Auch genäht aus {F}:</1> Werkzeugtaschenhosen, Arbeitskleidung für draußen, Taktische Hosen"
+ ],
+ "2761": [
+  "<1>V novembrski akciji:</1> Pebble Grey za 4,50 €/tm brez DDV, do 30. 11. {N}. <2>Na akcijo →</2>",
+  "<1>U studenoj akciji:</1> Pebble Grey po 4,50 €/tm bez PDV-a, do 30. 11. {N}. <2>Na akciju →</2>",
+  "<1>A novemberi akcióban:</1> Pebble Grey 4,50 €/fm áron, ÁFA nélkül, {N}. 11. 30-ig. <2>Az akcióhoz →</2>",
+  "<1>Nell'offerta di novembre:</1> Pebble Grey a 4,50 €/m lineare, IVA esclusa, fino al 30. 11. {N}. <2>Vai all'offerta →</2>",
+  "<1>Im Novemberangebot:</1> Pebble Grey um 4,50 €/lfm ohne MwSt., bis 30. 11. {N}. <2>Zum Angebot →</2>"
+ ],
+ "2762": [
+  "Občutek kot pri bombažni delovni tkanini, a veliko dlje zdrži na kolenih, zadnjici in žepih.",
+  "Dojam kao kod pamučne radne tkanine, ali puno dulje traje na koljenima, stražnjici i džepovima.",
+  "Pamut munkaruha-anyagnak érződik, de a térdeknél, az ülepnél és a zsebeknél sokkal tovább bírja.",
+  "Ha il tocco di un tessuto da lavoro in cotone, ma dura molto più a lungo su ginocchia, fondoschiena e tasche.",
+  "Fühlt sich an wie ein Baumwoll-Arbeitsstoff, hält aber an Knien, Gesäß und Taschen deutlich länger."
+ ],
+ "2763": [
+  "Pol bombaža, pol CORDURA® najlon: udobje bombaža z bistveno večjo odpornostjo proti obrabi kot običajna delovna tkanina.",
+  "Pola pamuk, pola CORDURA® najlon: udobnost pamuka s znatno većom otpornošću na abraziju od standardne radne tkanine.",
+  "Fél pamut, fél CORDURA® nejlon: a pamut kényelme, a hagyományos munkaruha-anyagnál jóval nagyobb kopásállósággal.",
+  "Metà cotone, metà nylon CORDURA®: il comfort del cotone con una resistenza all'abrasione molto superiore a quella di un normale tessuto da lavoro.",
+  "Zur Hälfte Baumwolle, zur Hälfte CORDURA® Nylon: der Komfort von Baumwolle mit deutlich höherer Abriebfestigkeit als ein Standard-Arbeitsstoff."
+ ],
+ "2764": [
+  "Ojačani kombinezoni",
+  "Ojačani kombinezoni",
+  "Megerősített overallok",
+  "Tute rinforzate",
+  "Verstärkte Overalls"
+ ],
+ "2765": [
+  "100 % CORDURA® najlon z zelo visoko odpornostjo proti obrabi in trganju pri nizki teži. Uporablja se tam, kjer se oblačilo ali izdelek obrabi prvi.",
+  "100 % CORDURA® najlon s vrlo visokom otpornošću na abraziju i kidanje uz malu težinu. Koristi se tamo gdje se odjevni predmet ili proizvod prvi istroši.",
+  "100% CORDURA® nejlon, kiemelkedő kopás- és szakítószilárdsággal, kis tömeg mellett. Ott használják, ahol a ruha vagy termék először kopik el.",
+  "100% nylon CORDURA® con altissima resistenza all'abrasione e allo strappo a basso peso. Si usa dove un capo o un prodotto si consuma per primo.",
+  "100 % CORDURA® Nylon mit sehr hoher Abrieb- und Reißfestigkeit bei geringem Gewicht. Eingesetzt dort, wo ein Kleidungsstück oder Produkt zuerst verschleißt."
+ ],
+ "2766": [
+  "Torbe in oprema",
+  "Torbe i oprema",
+  "Táskák és felszerelés",
+  "Borse e attrezzature",
+  "Taschen und Ausrüstung"
+ ],
+ "2767": [
+  "Torbe in torbe za orodje",
+  "Torbe i torbe za alat",
+  "Táskák és szerszámtáskák",
+  "Borse e borse porta-attrezzi",
+  "Taschen und Werkzeugtaschen"
+ ],
+ "2768": [
+  "Pasovi in trakovi",
+  "Remeni i trake",
+  "Övek és szíjak",
+  "Cinture e cinghie",
+  "Gürtel und Gurte"
+ ],
+ "2769": [
+  "Ojačitve za kolena in žepe",
+  "Ojačanja za koljena i džepove",
+  "Térd- és zsebmegerősítések",
+  "Rinforzi per ginocchia e tasche",
+  "Knie- und Taschenverstärkungen"
+ ],
+ "2770": [
+  "Všijte jo kot ojačitev na bombažne ali poliester-bombažne hlače, da kolena in žepi zdržijo veliko dlje.",
+  "Našijte je kao ojačanje na pamučne ili poliester-pamučne hlače da koljena i džepovi traju mnogo dulje.",
+  "Varrja fel megerősítésként pamut vagy poliészter-pamut nadrágra, hogy a térdek és a zsebek sokkal tovább bírják.",
+  "Applicatela come rinforzo su pantaloni in cotone o poliestere-cotone: ginocchia e tasche dureranno molto più a lungo.",
+  "Als Verstärkung auf Hosen aus Baumwolle oder Polyester-Baumwolle aufgenäht, halten Knie und Taschen deutlich länger."
+ ],
+ "2771": [
+  "Taktična oprema in oprema za na prosto",
+  "Taktička i outdoor oprema",
+  "Taktikai és kültéri felszerelés",
+  "Equipaggiamento tattico e outdoor",
+  "Taktische und Outdoor-Ausrüstung"
+ ],
+ "2772": [
+  "Žepi za orodje in tulce",
+  "Džepovi za alat i futrole",
+  "Szerszám- és tokzsebek",
+  "Tasche per attrezzi e fondine",
+  "Werkzeug- und Holstertaschen"
+ ],
+ "2773": [
+  "Izdelovalci delovnih oblačil",
+  "Proizvođači radne odjeće",
+  "Munkaruha-gyártók",
+  "Produttori di abbigliamento da lavoro",
+  "Hersteller von Arbeitskleidung"
+ ],
+ "2774": [
+  "<1>Šivamo tudi iz {F}:</1> Delovne srajce, Bluze, Vrhnji deli storitvenih uniform, Poletne uniforme",
+  "<1>Šivamo i od {F}:</1> Radne košulje, Bluze, Gornji dijelovi uniformi za usluge, Ljetne uniforme",
+  "<1>{F} anyagból varrunk még:</1> Munkainget, Blúzokat, Szolgáltatói egyenruha felsőrészeket, Nyári egyenruhákat",
+  "<1>Confezioniamo anche in {F}:</1> Camicie da lavoro, Bluse, Parti superiori di divise per servizi, Divise estive",
+  "<1>Auch genäht aus {F}:</1> Arbeitshemden, Blusen, Oberteile für Dienstleistungsuniformen, Sommeruniformen"
+ ],
+ "2775": [
+  "<1>V novembrski akciji:</1> Sand, Yankee Blue, Indigo Blue za 1,99 €/tm brez DDV, do 30. 11. {N}. <2>Na akcijo →</2>",
+  "<1>U studenoj akciji:</1> Sand, Yankee Blue, Indigo Blue po 1,99 €/tm bez PDV-a, do 30. 11. {N}. <2>Na akciju →</2>",
+  "<1>A novemberi akcióban:</1> Sand, Yankee Blue, Indigo Blue 1,99 €/fm áron, ÁFA nélkül, {N}. 11. 30-ig. <2>Az akcióhoz →</2>",
+  "<1>Nell'offerta di novembre:</1> Sand, Yankee Blue, Indigo Blue a 1,99 €/m lineare, IVA esclusa, fino al 30. 11. {N}. <2>Vai all'offerta →</2>",
+  "<1>Im Novemberangebot:</1> Sand, Yankee Blue, Indigo Blue um 1,99 €/lfm ohne MwSt., bis 30. 11. {N}. <2>Zum Angebot →</2>"
+ ],
+ "2776": [
+  "Lahek poliester-bombaž 50/50 za srajce in tunike. Dovolj lahek za tople dni, z lahko vzdrževanim poliestrskim deležem, ki se hitro suši.",
+  "Lagani poliester-pamuk 50/50 za košulje i tunike. Dovoljno lagan za tople dane, s lako održivim udjelom poliestera koji se brzo suši.",
+  "Könnyű 50/50 poliészter-pamut ingekhez és tunikákhoz. Meleg napokra is elég könnyű, a könnyen kezelhető poliészter pedig gyorsan szárad.",
+  "Un leggero poliestere-cotone 50/50 per camicie e casacche. Abbastanza leggero per le giornate calde, con una quota di poliestere facile da curare che asciuga rapidamente.",
+  "Ein leichter Polyester-Baumwoll-Mix 50/50 für Hemden und Kasacks. Leicht genug für warme Tage, mit pflegeleichtem Polyesteranteil, der schnell trocknet."
+ ],
+ "2777": [
+  "Za ujemajoče hlače iz težje tkanine nas vprašajte, katera od naših kakovosti je na voljo v isti barvi.",
+  "Za odgovarajuće hlače od teže tkanine pitajte nas koja je od naših kvaliteta dostupna u istoj boji.",
+  "Azonos színű, nehezebb anyagból készült nadrághoz kérdezze meg tőlünk, mely minőségeink kaphatók ugyanabban a színben.",
+  "Per pantaloni coordinati in un tessuto più pesante, chiedeteci quale delle nostre qualità è disponibile nello stesso colore.",
+  "Für passende Hosen aus schwererem Stoff fragen Sie uns, welche unserer Qualitäten in derselben Farbe erhältlich ist."
+ ],
+ "2778": [
+  "Lahki plašči",
+  "Laki kuti",
+  "Könnyű köpenyek",
+  "Camici leggeri",
+  "Leichte Kittel"
+ ],
+ "2779": [
+  "<1>Šivamo tudi iz {F}:</1> Medicinske hlače, Laboratorijski plašči, Uniforme za zobozdravstvo in kozmetiko, Lekarniška oblačila",
+  "<1>Šivamo i od {F}:</1> Medicinske hlače, Laboratorijske kute, Uniforme za stomatologiju i kozmetiku, Ljekarnička odjeća",
+  "<1>{F} anyagból varrunk még:</1> Orvosi nadrágok, Laborköpenyek, Fogászati és kozmetikai egyenruhák, Gyógyszertári ruházat",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni medicali, Camici da laboratorio, Divise per dentisti ed estetiste, Abbigliamento da farmacia",
+  "<1>Auch genäht aus {F}:</1> Medizinische Hosen, Laborkittel, Zahnarzt- und Kosmetikuniformen, Apothekenbekleidung"
+ ],
+ "2780": [
+  "Saten iz poliestra in bombaža 60/40 z gladko, rahlo sijočo površino. Je bolj urejen kot kepr in mehek na koži, zato je priljubljen za medicinska oblačila.",
+  "Saten od poliestera i pamuka 60/40 s glatkom, blago sjajnom površinom. Izgleda urednije od kepera i mekan je na koži, pa je omiljen za medicinsku odjeću.",
+  "60/40 poliészter-pamut szatén sima, enyhén fényes felülettel. Ápoltabbnak hat a twillnél, és puha a bőrön, ezért az orvosi ruházat kedvence.",
+  "Un raso in poliestere-cotone 60/40 con superficie liscia e leggermente lucida. Ha un aspetto più curato del twill e un tocco morbido sulla pelle: per questo è tra i preferiti per l'abbigliamento medicale.",
+  "Ein Polyester-Baumwoll-Atlas 60/40 mit glatter, leicht glänzender Oberfläche. Er wirkt gepflegter als Köper und fühlt sich weich auf der Haut an, weshalb er in der medizinischen Bekleidung sehr beliebt ist."
+ ],
+ "2781": [
+  "Atlasna vezava je gladka in elegantna. Namenjena je medicinskim in storitvenim oblačilom, ne pa oblačilom z veliko obrabe.",
+  "Atlas vez je gladak i elegantan. Namijenjen je medicinskoj odjeći i odjeći za usluge, a ne odjeći izloženoj jakoj abraziji.",
+  "A szatén kötés sima és elegáns. Orvosi és szolgáltatói ruházatra való, nem erős kopásnak kitett darabokhoz.",
+  "L'armatura raso è liscia ed elegante. È pensata per l'abbigliamento medicale e di servizio, non per capi soggetti a forte abrasione.",
+  "Die Atlasbindung ist glatt und elegant. Sie ist für medizinische und Dienstleistungsbekleidung gedacht, nicht für Kleidung mit starkem Abrieb."
+ ],
+ "2782": [
+  "Zobozdravstvo in kozmetika",
+  "Stomatologija i kozmetika",
+  "Fogászat és kozmetika",
+  "Odontoiatria ed estetica",
+  "Zahnmedizin und Kosmetik"
+ ],
+ "2783": [
+  "Bolnišnice in klinike",
+  "Bolnice i klinike",
+  "Kórházak és klinikák",
+  "Ospedali e cliniche",
+  "Krankenhäuser und Kliniken"
+ ],
+ "2784": [
+  "Laboratoriji",
+  "Laboratoriji",
+  "Laboratóriumok",
+  "Laboratori",
+  "Labore"
+ ],
+ "2785": [
+  "Medicinske tunike in zdravniški plašči",
+  "Medicinske tunike i liječnički kaputi",
+  "Orvosi tunikák és orvosi köpenyek",
+  "Casacche mediche e camici da medico",
+  "Medizinische Kasacks und Arztkittel"
+ ],
+ "2786": [
+  "6 barv na zalogi.",
+  "6 boja na skladištu.",
+  "6 szín raktáron.",
+  "6 colori in magazzino.",
+  "6 Farben auf Lager."
+ ],
+ "2787": [
+  "<1>Šivamo tudi iz {F}:</1> Delovna oblačila za mehanike, Delovna oblačila za skladišča",
+  "<1>Šivamo i od {F}:</1> Radna odjeća za mehaničare, Radna odjeća za skladišta",
+  "<1>{F} anyagból varrunk még:</1> Szerelői munkaruházat, Raktári munkaruházat",
+  "<1>Confezioniamo anche in {F}:</1> Abbigliamento per meccanici, Abbigliamento per magazzino",
+  "<1>Auch genäht aus {F}:</1> Mechanikerkleidung, Lagerkleidung"
+ ],
+ "2788": [
+  "<1>V novembrski akciji:</1> Bianco za 2,20 €/tm brez DDV, do 30. 11. {N}. <2>Na akcijo →</2>",
+  "<1>U studenoj akciji:</1> Bianco po 2,20 €/tm bez PDV-a, do 30. 11. {N}. <2>Na akciju →</2>",
+  "<1>A novemberi akcióban:</1> Bianco 2,20 €/fm áron, ÁFA nélkül, {N}. 11. 30-ig. <2>Az akcióhoz →</2>",
+  "<1>Nell'offerta di novembre:</1> Bianco a 2,20 €/m lineare, IVA esclusa, fino al 30. 11. {N}. <2>Vai all'offerta →</2>",
+  "<1>Im Novemberangebot:</1> Bianco um 2,20 €/lfm ohne MwSt., bis 30. 11. {N}. <2>Zum Angebot →</2>"
+ ],
+ "2789": [
+  "Težak keper iz poliestra in bombaža 35/65 za hlače, jakne in kombinezone, ki prenesejo težko vsakodnevno uporabo.",
+  "Teški keper od poliestera i pamuka 35/65 za hlače, jakne i kombinezone koji podnose tešku svakodnevnu uporabu.",
+  "Nehéz 35/65 poliészter-pamut twill nadrágokhoz, dzsekikhez és overallokhoz, amelyek mindennapos nagy igénybevételt viselnek.",
+  "Un pesante twill in poliestere-cotone 35/65 per pantaloni, giacche e tute che sopportano un uso quotidiano intenso.",
+  "Ein schwerer Polyester-Baumwoll-Köper 35/65 für Hosen, Jacken und Overalls, die täglich stark beansprucht werden."
+ ],
+ "2790": [
+  "Najtežji med našimi kepri z visokim deležem poliestra, za najzahtevnejša dela.",
+  "Najteži među našim keperima s visokim udjelom poliestera, za najzahtjevnije poslove.",
+  "Poliészterben gazdag twilljeink közül a legnehezebb, a legkeményebb munkákhoz.",
+  "Il più pesante tra i nostri twill ricchi di poliestere, per i lavori più impegnativi.",
+  "Der schwerste unserer polyesterreichen Köper, für die härtesten Einsätze."
+ ],
+ "2791": [
+  "<1>Šivamo tudi iz {F}:</1> Uniforme za varovanje, Brezrokavnike",
+  "<1>Šivamo i od {F}:</1> Uniforme za zaštitare, Prsluke",
+  "<1>{F} anyagból varrunk még:</1> Biztonsági őr egyenruhák, Mellények",
+  "<1>Confezioniamo anche in {F}:</1> Divise per la sicurezza, Gilet",
+  "<1>Auch genäht aus {F}:</1> Sicherheitsuniformen, Westen"
+ ],
+ "2792": [
+  "Keper 2/2 iz poliestra in bombaža 50/50 z gladkim, vrhunskim otipom. Dovolj težak za jakne in hlače ter enostaven za vzdrževanje.",
+  "Keper 2/2 od poliestera i pamuka 50/50 s glatkim, vrhunskim opipom. Dovoljno težak za jakne i hlače te jednostavan za održavanje.",
+  "50/50 poliészter-pamut 2/2 twill sima, prémium tapintással. Dzsekikhez és nadrágokhoz elég nehéz, és könnyen kezelhető.",
+  "Un twill 2/2 in poliestere-cotone 50/50 con tocco liscio e di pregio. Abbastanza pesante per giacche e pantaloni e facile da curare.",
+  "Ein Polyester-Baumwoll-Köper 2/2 50/50 mit glattem, hochwertigem Griff. Schwer genug für Jacken und Hosen und pflegeleicht."
+ ],
+ "2793": [
+  "Za gladek satenski videz v isti mešanici glejte {F}.",
+  "Za uglađen satenski izgled u istoj mješavini pogledajte {F}.",
+  "Ugyanebben a keverékben csiszolt szatén megjelenésért lásd: {F}.",
+  "Per un elegante aspetto raso nella stessa miscela, vedi {F}.",
+  "Für eine edle Atlasoptik in derselben Mischung siehe {F}."
+ ],
+ "2794": [
+  "Javne službe",
+  "Javne službe",
+  "Közszolgáltatások",
+  "Servizi pubblici",
+  "Öffentliche Dienste"
+ ],
+ "2795": [
+  "Uniformne in delovne jakne",
+  "Uniformne i radne jakne",
+  "Egyenruha- és munkakabátok",
+  "Giacche da divisa e da lavoro",
+  "Uniform- und Arbeitsjacken"
+ ],
+ "2796": [
+  "<1>Šivamo tudi iz {F}:</1> Ognjevarne hlače, Ognjevarni kombinezoni, Jakne za varjenje, Zaščitne uniforme",
+  "<1>Šivamo i od {F}:</1> Vatrootporne hlače, Vatrootporni kombinezoni, Jakne za zavarivanje, Zaštitne uniforme",
+  "<1>{F} anyagból varrunk még:</1> Lángálló nadrágok, Lángálló overallok, Hegesztődzsekik, Védőegyenruhák",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni ignifughi, Tute ignifughe, Giacche per saldatura, Divise protettive",
+  "<1>Auch genäht aus {F}:</1> Flammhemmende Hosen, Flammhemmende Overalls, Schweißerjacken, Schutzuniformen"
+ ],
+ "2797": [
+  "Bombažni keper z ognjevarno zaščito Proban® za ljudi, ki delajo ob vročini, ognju ali staljeni kovini. Zaščita traja vso življenjsko dobo oblačila, če ga perete po navodilih.",
+  "Pamučni keper s vatrootpornom zaštitom Proban® za ljude koji rade u blizini topline, plamena ili rastaljenog metala. Zaštita traje cijeli vijek odjevnog predmeta ako se pere prema uputama.",
+  "Proban® lángálló kikészítésű pamut twill azoknak, akik hő, láng vagy olvadt fém közelében dolgoznak. A kikészítés a ruha teljes élettartama alatt megmarad, ha az előírás szerint mossák.",
+  "Twill di cotone con finissaggio ignifugo Proban® per chi lavora vicino a calore, fiamme o metallo fuso. Il finissaggio dura quanto il capo se lavato secondo le istruzioni.",
+  "Baumwollköper mit flammhemmender Proban® Ausrüstung für Menschen, die in der Nähe von Hitze, Flammen oder geschmolzenem Metall arbeiten. Die Ausrüstung hält ein Kleidungsstückleben lang, wenn es gemäß Anleitung gewaschen wird."
+ ],
+ "2798": [
+  "Ognjevarne delovne jakne",
+  "Vatrootporne radne jakne",
+  "Lángálló munkakabátok",
+  "Giacche da lavoro ignifughe",
+  "Flammhemmende Arbeitsjacken"
+ ],
+ "2799": [
+  "Povejte nam, kateremu standardu mora oblačilo ustrezati, mi pa pred naročilom potrdimo, kaj ta tkanina pokriva.",
+  "Recite nam kojoj normi odjevni predmet mora udovoljavati, a mi ćemo prije narudžbe potvrditi što ova tkanina pokriva.",
+  "Mondja meg, milyen szabványnak kell megfelelnie a ruhának, és rendelés előtt megerősítjük, mit fed le ez az anyag.",
+  "Indicateci quale norma il capo deve soddisfare e prima dell'ordine vi confermiamo che cosa copre questo tessuto.",
+  "Teilen Sie uns mit, welche Norm das Kleidungsstück erfüllen muss, und wir bestätigen vor der Bestellung, was dieser Stoff abdeckt."
+ ],
+ "2800": [
+  "Varjenje in kovinarstvo",
+  "Zavarivanje i metalna industrija",
+  "Hegesztés és fémmegmunkálás",
+  "Saldatura e lavorazione dei metalli",
+  "Schweißen und Metallbau"
+ ],
+ "2801": [
+  "<1>Šivamo tudi iz FR-10 360:</1> Ognjevarne hlače, Jakne in predpasniki za varjenje, Oblačila za livarne",
+  "<1>Šivamo i od FR-10 360:</1> Vatrootporne hlače, Jakne i pregače za zavarivanje, Odjeća za ljevaonice",
+  "<1>FR-10 360 anyagból varrunk még:</1> Lángálló nadrágok, Hegesztődzsekik és -kötények, Öntödei munkaruházat",
+  "<1>Confezioniamo anche in FR-10 360:</1> Pantaloni ignifughi, Giacche e grembiuli per saldatura, Abbigliamento per fonderie",
+  "<1>Auch genäht aus FR-10 360:</1> Flammhemmende Hosen, Schweißerjacken und -schürzen, Gießereikleidung"
+ ],
+ "2802": [
+  "FR-10 je ognjevarna, ni pa antistatična. Za delo v conah ATEX nas vprašajte o naših večnormnih tkaninah.",
+  "FR-10 je vatrootporna, ali nije antistatička. Za rad u ATEX zonama pitajte nas o našim multinorm tkaninama.",
+  "Az FR-10 lángálló, de nem antisztatikus. ATEX zónákban végzett munkához kérdezze meg tőlünk többnormás anyagainkat.",
+  "FR-10 è ignifugo ma non antistatico. Per il lavoro in zone ATEX chiedeteci dei nostri tessuti multinorma.",
+  "FR-10 ist flammhemmend, aber nicht antistatisch. Für Arbeiten in ATEX-Zonen fragen Sie uns nach unseren Multinorm-Stoffen."
+ ],
+ "2803": [
+  "Ognjevarni kombinezoni",
+  "Vatrootporni kombinezoni",
+  "Lángálló overallok",
+  "Tute ignifughe",
+  "Flammhemmende Overalls"
+ ],
+ "2804": [
+  "Livarne in jeklarne",
+  "Ljevaonice i čeličane",
+  "Öntödék és acélművek",
+  "Fonderie e acciaierie",
+  "Gießereien und Stahlwerke"
+ ],
+ "2805": [
+  "Težak bombaž z ognjevarno zaščito Proban® za zaščitna oblačila pri vročih in zahtevnih delih, kjer mora oblačilo zdržati dolgo.",
+  "Teški pamuk s vatrootpornom zaštitom Proban® za zaštitnu odjeću u vrućim i zahtjevnim poslovima gdje odjevni predmet mora dugo trajati.",
+  "Nehéz pamut Proban® lángálló kikészítéssel védőruházathoz forró és igényes munkákban, ahol a ruhának tartósnak kell lennie.",
+  "Cotone pesante con finissaggio ignifugo Proban® per indumenti protettivi in lavori caldi e impegnativi, dove il capo deve durare.",
+  "Schwere Baumwolle mit flammhemmender Proban® Ausrüstung für Schutzkleidung bei heißen, anspruchsvollen Tätigkeiten, wo ein Kleidungsstück lange halten muss."
+ ],
+ "2806": [
+  "Težke zaščitne jakne",
+  "Teške zaštitne jakne",
+  "Nehéz védődzsekik",
+  "Giacche protettive pesanti",
+  "Schwere Schutzjacken"
+ ],
+ "2807": [
+  "Petrokemija",
+  "Petrokemija",
+  "Petrolkémia",
+  "Petrolchimico",
+  "Petrochemie"
+ ],
+ "2808": [
+  "Kaj lahko izdelate iz <1>FR-10 360</1>",
+  "Što možete izraditi od <1>FR-10 360</1>",
+  "Mit készíthet <1>FR-10 360</1> anyagból",
+  "Cosa realizzare con <1>FR-10 360</1>",
+  "Was sich aus <1>FR-10 360</1> fertigen lässt"
+ ],
+ "2809": [
+  "<1>Šivamo tudi iz {F}:</1> Hlače z žepi za orodje, Delovna oblačila za na prosto, Oblačila za urejanje okolice",
+  "<1>Šivamo i od {F}:</1> Hlače s džepovima za alat, Radna odjeća za vanjske radove, Odjeća za uređenje okoliša",
+  "<1>{F} anyagból varrunk még:</1> Szerszámzsebes nadrágok, Kültéri munkaruházat, Kertészeti munkaruházat",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni con tasche porta-attrezzi, Abbigliamento da lavoro per esterni, Abbigliamento per giardinaggio",
+  "<1>Auch genäht aus {F}:</1> Werkzeugtaschenhosen, Arbeitskleidung für draußen, Landschaftsbaukleidung"
+ ],
+ "2810": [
+  "Platnena vezava s srednjo elastičnostjo iz 3 % EOL. Čvrsta in močna kot platno, a popusti pri gibanju.",
+  "Platnena vez sa srednjom rastezljivošću od 3 % EOL-a. Čvrsta i jaka poput platna, ali popušta pri kretanju.",
+  "Vászonkötésű anyag közepes rugalmassággal, 3% EOL-ból. Szilárd és erős, mint a vászon, de mozgáskor enged.",
+  "Un tessuto tipo canvas con elasticità media grazie al 3% di EOL. Compatto e robusto come la tela, ma cede al movimento.",
+  "Ein Canvas-Gewebe mit mittlerer Elastizität durch 3 % EOL. Fest und stark wie Segeltuch, gibt aber bei Bewegung nach."
+ ],
+ "2811": [
+  "Urejanje okolice",
+  "Uređenje okoliša",
+  "Tájépítészet",
+  "Giardinaggio e paesaggistica",
+  "Landschaftsbau"
+ ],
+ "2812": [
+  "Nizko krčenje ohranja prileganje oblačila po pranju.",
+  "Malo skupljanje zadržava kroj odjeće nakon pranja.",
+  "Az alacsony zsugorodás a mosás után is megtartja a ruha illeszkedését.",
+  "Il basso restringimento mantiene la vestibilità del capo dopo il lavaggio.",
+  "Geringer Einlauf erhält die Passform des Kleidungsstücks nach dem Waschen."
+ ],
+ "2813": [
+  "<1>Šivamo tudi iz {F}:</1> Oblačila za mizarje in zidarje",
+  "<1>Šivamo i od {F}:</1> Odjeća za stolare i zidare",
+  "<1>{F} anyagból varrunk még:</1> Asztalos- és kőművesruházat",
+  "<1>Confezioniamo anche in {F}:</1> Abbigliamento per falegnami e muratori",
+  "<1>Auch genäht aus {F}:</1> Tischler- und Maurerkleidung"
+ ],
+ "2814": [
+  "<1>Teža</1>360 g/m²",
+  "<1>Težina</1>360 g/m²",
+  "<1>Tömeg</1>360 g/m²",
+  "<1>Peso</1>360 g/m²",
+  "<1>Gewicht</1>360 g/m²"
+ ],
+ "2815": [
+  "Dodajte ojačitve za kolena in žepe {F} za hlače, ki zdržijo še dlje.",
+  "Dodajte ojačanja za koljena i džepove {F} za hlače koje traju još dulje.",
+  "Adja hozzá a {F} térd- és zsebmegerősítéseket még tartósabb nadrágokhoz.",
+  "Aggiungete i rinforzi {F} per ginocchia e tasche per pantaloni ancora più duraturi.",
+  "Ergänzen Sie {F} Knie- und Taschenverstärkungen für Hosen, die noch länger halten."
+ ],
+ "2816": [
+  "Težki predpasniki",
+  "Teške pregače",
+  "Nehéz kötények",
+  "Grembiuli pesanti",
+  "Schwere Schürzen"
+ ],
+ "2817": [
+  "Težka industrija",
+  "Teška industrija",
+  "Nehézipar",
+  "Industria pesante",
+  "Schwerindustrie"
+ ],
+ "2818": [
+  "Najtežji bombaž v našem standardnem programu. Namenjen oblačilom, ki so močno obremenjena na kolenih, zadnjici in žepih.",
+  "Najteži pamuk u našem standardnom programu. Izrađen za odjeću koja je jako opterećena na koljenima, stražnjici i džepovima.",
+  "Standard kínálatunk legnehezebb pamutja. Olyan ruházathoz készült, amely a térdeknél, az ülepnél és a zsebeknél komoly kopásnak van kitéve.",
+  "Il cotone più pesante della nostra gamma standard. Pensato per capi che subiscono vera usura su ginocchia, fondoschiena e tasche.",
+  "Die schwerste Baumwolle in unserem Standardsortiment. Gemacht für Kleidung, die an Knien, Gesäß und Taschen echten Verschleiß erfährt."
+ ],
+ "2819": [
+  "Obdelava lesa",
+  "Obrada drva",
+  "Famegmunkálás",
+  "Lavorazione del legno",
+  "Holzverarbeitung"
+ ],
+ "2820": [
+  "<1>Šivamo tudi iz {F}:</1> Gozdarska in vrtna oblačila",
+  "<1>Šivamo i od {F}:</1> Šumarska i vrtna odjeća",
+  "<1>{F} anyagból varrunk még:</1> Erdészeti és kertészeti ruházat",
+  "<1>Confezioniamo anche in {F}:</1> Abbigliamento forestale e da giardino",
+  "<1>Auch genäht aus {F}:</1> Forst- und Gartenkleidung"
+ ],
+ "2821": [
+  "Težak bombažni keper za delovna oblačila, ki jih močno obremenjujejo in pogosto perejo. Poleti zračen, pozimi dovolj trpežen.",
+  "Teški pamučni keper za radnu odjeću koja se jako opterećuje i često pere. Ljeti prozračan, a zimi dovoljno čvrst.",
+  "Nehéz pamut twill munkaruházathoz, amelyet erősen igénybe vesznek és gyakran mosnak. Nyáron légáteresztő, télen elég strapabíró.",
+  "Un pesante twill di cotone per abbigliamento da lavoro usato intensamente e lavato spesso. Traspirante d'estate e abbastanza robusto per l'inverno.",
+  "Ein schwerer Baumwollköper für Arbeitskleidung, die stark beansprucht und oft gewaschen wird. Im Sommer atmungsaktiv, im Winter robust genug."
+ ],
+ "2822": [
+  "Kmetijstvo in gozdarstvo",
+  "Poljoprivreda i šumarstvo",
+  "Mezőgazdaság és erdészet",
+  "Agricoltura e silvicoltura",
+  "Land- und Forstwirtschaft"
+ ],
+ "2823": [
+  "Težja od {F} in zato bolj odporna proti obrabi. Za najtežji bombaž v našem programu izberite {F}.",
+  "Teža od {F} i stoga otpornija na abraziju. Za najteži pamuk u našem programu odaberite {F}.",
+  "Nehezebb, mint a {F}, így kopásállóbb. Kínálatunk legnehezebb pamutjáért válassza a {F} anyagot.",
+  "Più pesante di {F}, quindi più resistente all'abrasione. Per il cotone più pesante della nostra gamma scegliete {F}.",
+  "Schwerer als {F} und damit abriebfester. Für die schwerste Baumwolle in unserem Sortiment wählen Sie {F}."
+ ],
+ "2824": [
+  "Delovne jakne in delavniški plašči",
+  "Radne jakne i radionički kaputi",
+  "Munkakabátok és műhelyköpenyek",
+  "Giacche da lavoro e camici da officina",
+  "Arbeitsjacken und Werkstattmäntel"
+ ],
+ "2825": [
+  "Delavnice in industrija",
+  "Radionice i industrija",
+  "Műhelyek és ipar",
+  "Officine e industria",
+  "Werkstätten und Industrie"
+ ],
+ "2826": [
+  "<1>Šivamo tudi iz {F}:</1> Medicinske hlače, Uniforme za domove za ostarele, Storitvene uniforme, Oblačila za kozmetiko in wellness",
+  "<1>Šivamo i od {F}:</1> Medicinske hlače, Uniforme za domove za starije, Uniforme za usluge, Odjeća za kozmetiku i wellness",
+  "<1>{F} anyagból varrunk még:</1> Orvosi nadrágok, Idősotthoni egyenruhák, Szolgáltatói egyenruhák, Kozmetikai és wellness ruházat",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni medicali, Divise per case di riposo, Divise per servizi, Abbigliamento per estetica e spa",
+  "<1>Auch genäht aus {F}:</1> Medizinische Hosen, Pflegeheimuniformen, Dienstleistungsuniformen, Kosmetik- und Wellnessbekleidung"
+ ],
+ "2827": [
+  "Lahek elastičen poliester-bombaž z elastolefinom (EOL) za dobro vračanje oblike, tako da oblačila ohranijo obliko skozi dolge izmene in številna pranja.",
+  "Lagani rastezljivi poliester-pamuk s elastolefinom (EOL) za dobar povrat oblika, tako da odjeća zadržava oblik tijekom dugih smjena i mnogih pranja.",
+  "Könnyű, rugalmas poliészter-pamut elasztolefinnel (EOL) a jó visszaalakulásért, így a ruha hosszú műszakok és sok mosás után is megtartja formáját.",
+  "Un leggero poliestere-cotone elasticizzato con elastolefina (EOL) per un buon recupero, così i capi mantengono la forma durante lunghi turni e molti lavaggi.",
+  "Ein leichter Stretch-Polyester-Baumwoll-Mix mit Elastolefin (EOL) für gutes Rückstellvermögen, damit die Kleidung über lange Schichten und viele Wäschen ihre Form behält."
+ ],
+ "2828": [
+  "Elastolefin bolje prenaša vročino in klor kot elastan, kar ustreza pogostemu pranju pri visoki temperaturi.",
+  "Elastolefin bolje podnosi toplinu i klor od elastana, što odgovara čestom pranju na visokoj temperaturi.",
+  "Az elasztolefin jobban bírja a hőt és a klórt, mint az elasztán, ami a gyakori magas hőfokú mosáshoz illik.",
+  "L'elastolefina resiste al calore e al cloro meglio dell'elastan, il che è ideale per frequenti lavaggi ad alta temperatura.",
+  "Elastolefin verträgt Hitze und Chlor besser als Elasthan, was zu häufigen Heißwäschen passt."
+ ],
+ "2829": [
+  "<1>Šivamo tudi iz {F}:</1> Vrhunske kuharske bluze, Poslovna delovna oblačila, Hotelske uniforme",
+  "<1>Šivamo i od {F}:</1> Vrhunske kuharske jakne, Poslovna radna odjeća, Hotelske uniforme",
+  "<1>{F} anyagból varrunk még:</1> Prémium szakácskabátok, Céges munkaruházat, Szállodai egyenruhák",
+  "<1>Confezioniamo anche in {F}:</1> Giacche da cuoco di pregio, Abbigliamento aziendale, Divise per hotel",
+  "<1>Auch genäht aus {F}:</1> Hochwertige Kochjacken, Business-Arbeitskleidung, Hoteluniformen"
+ ],
+ "2830": [
+  "Težak saten iz poliestra in bombaža 50/50 z elegantno površino. Je lep na pogled in prenese vsakodnevno nošenje.",
+  "Teški saten od poliestera i pamuka 50/50 s elegantnom površinom. Izgleda uredno i podnosi svakodnevno nošenje.",
+  "Nehéz 50/50 poliészter-pamut szatén elegáns felülettel. Ápoltan mutat, és bírja a mindennapi viseletet.",
+  "Un pesante raso in poliestere-cotone 50/50 con superficie elegante. Ha un bell aspetto e resiste all'uso quotidiano.",
+  "Ein schwerer Polyester-Baumwoll-Atlas 50/50 mit edler Oberfläche. Er sieht gepflegt aus und hält täglichem Tragen stand."
+ ],
+ "2831": [
+  "Podjetja",
+  "Tvrtke",
+  "Vállalati",
+  "Aziendale",
+  "Unternehmen"
+ ],
+ "2832": [
+  "Satenska površina najlepše prikaže barvo, kar je dobra izbira, ko oblačilo predstavlja vašo blagovno znamko.",
+  "Satenska površina najbolje ističe boju, što je dobar izbor kad odjevni predmet predstavlja vaš brend.",
+  "A szatén felület a legszebben mutatja a színt, jó választás, ha a ruha a márkáját képviseli.",
+  "La superficie in raso valorizza al meglio il colore: una buona scelta quando il capo rappresenta il vostro marchio.",
+  "Die Atlasoberfläche bringt Farbe am besten zur Geltung, eine gute Wahl, wenn das Kleidungsstück Ihre Marke repräsentiert."
+ ],
+ "2833": [
+  "Uniformne jakne",
+  "Uniformne jakne",
+  "Egyenruha-kabátok",
+  "Giacche da divisa",
+  "Uniformjacken"
+ ],
+ "2834": [
+  "Telovniki",
+  "Prsluci",
+  "Mellények",
+  "Gilet",
+  "Westen"
+ ],
+ "2835": [
+  "<1>Šivamo tudi iz {F}:</1> Cargo hlače, Uniforme za objekte, Oblačila za monterje",
+  "<1>Šivamo i od {F}:</1> Cargo hlače, Uniforme za objekte, Odjeća za montere",
+  "<1>{F} anyagból varrunk még:</1> Cargo nadrágok, Létesítményi egyenruhák, Szerelői munkaruházat",
+  "<1>Confezioniamo anche in {F}:</1> Pantaloni cargo, Divise per facility, Abbigliamento per installatori",
+  "<1>Auch genäht aus {F}:</1> Cargohosen, Facility-Uniformen, Installateurkleidung"
+ ]
+}

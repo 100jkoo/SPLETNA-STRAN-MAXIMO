@@ -1,0 +1,863 @@
+{
+"2963": [
+"Prašno modra 18, {F}",
+"Prašnjavo plava 18, {F}",
+"Porkék 18, {F}",
+"Blu polvere 18, {F}",
+"Taubenblau 18, {F}"
+],
+"2964": [
+"Vse tkanine, ki jih imamo na zalogi, v eni tabeli. Tapnite tkanino za ogled barv, tapnite barvo za njeno kodo ali iščite po imenu ali kodi.",
+"Sve tkanine koje imamo na skladištu u jednoj tablici. Dodirnite tkaninu za prikaz boja, dodirnite boju za njezinu šifru ili pretražujte po nazivu ili šifri.",
+"Minden raktáron lévő szövetünk egyetlen táblázatban. Koppintson egy szövetre a színek megtekintéséhez, egy színre a kódjáért, vagy keressen név vagy kód alapján.",
+"Tutti i tessuti che teniamo in magazzino in un’unica tabella. Tocchi un tessuto per vedere i colori, tocchi un colore per il suo codice, oppure cerchi per nome o codice.",
+"Alle Stoffe, die wir auf Lager halten, in einer Tabelle. Tippen Sie auf einen Stoff, um die Farben zu sehen, auf eine Farbe für den Farbcode, oder suchen Sie nach Name oder Code."
+],
+"2965": [
+"Grafit",
+"Grafit",
+"Grafit",
+"Grafite",
+"Graphit"
+],
+"2966": [
+"Grafit 26 · {F}",
+"Grafit 26 · {F}",
+"Grafit 26 · {F}",
+"Grafite 26 · {F}",
+"Graphit 26 · {F}"
+],
+"2967": [
+"Grafit 26, {F}",
+"Grafit 26, {F}",
+"Grafit 26, {F}",
+"Grafite 26, {F}",
+"Graphit 26, {F}"
+],
+"2968": [
+"Siva melanža",
+"Siva melanž",
+"Szürke melánzs",
+"Grigio melange",
+"Grau meliert"
+],
+"2969": [
+"Siva melanža 25 · {F}",
+"Siva melanž 25 · {F}",
+"Szürke melánzs 25 · {F}",
+"Grigio melange 25 · {F}",
+"Grau meliert 25 · {F}"
+],
+"2970": [
+"Siva melanža 25, {F}",
+"Siva melanž 25, {F}",
+"Szürke melánzs 25, {F}",
+"Grigio melange 25, {F}",
+"Grau meliert 25, {F}"
+],
+"2971": [
+"Lovsko zelena",
+"Lovačkozelena",
+"Vadászzöld",
+"Verde cacciatore",
+"Jägergrün"
+],
+"2972": [
+"Lovsko zelena 14 · {F}",
+"Lovačkozelena 14 · {F}",
+"Vadászzöld 14 · {F}",
+"Verde cacciatore 14 · {F}",
+"Jägergrün 14 · {F}"
+],
+"2973": [
+"Lovsko zelena 14, {F}",
+"Lovačkozelena 14, {F}",
+"Vadászzöld 14, {F}",
+"Verde cacciatore 14, {F}",
+"Jägergrün 14, {F}"
+],
+"2974": [
+"Črnilno modra",
+"Tintasto plava",
+"Tintakék",
+"Blu inchiostro",
+"Tintenblau"
+],
+"2975": [
+"Črnilno modra 21 · {F}",
+"Tintasto plava 21 · {F}",
+"Tintakék 21 · {F}",
+"Blu inchiostro 21 · {F}",
+"Tintenblau 21 · {F}"
+],
+"2976": [
+"Črnilno modra 21, {F}",
+"Tintasto plava 21, {F}",
+"Tintakék 21, {F}",
+"Blu inchiostro 21, {F}",
+"Tintenblau 21, {F}"
+],
+"2977": [
+"Sivka",
+"Lavanda",
+"Levendula",
+"Lavanda",
+"Lavendel"
+],
+"2978": [
+"Sivka 23 · {F}",
+"Lavanda 23 · {F}",
+"Levendula 23 · {F}",
+"Lavanda 23 · {F}",
+"Lavendel 23 · {F}"
+],
+"2979": [
+"Sivka 23, {F}",
+"Lavanda 23, {F}",
+"Levendula 23, {F}",
+"Lavanda 23, {F}",
+"Lavendel 23, {F}"
+],
+"2980": [
+"Limetno zelena",
+"Limeta zelena",
+"Lime zöld",
+"Verde lime",
+"Limettengrün"
+],
+"2981": [
+"Limetno zelena 11 · {F}",
+"Limeta zelena 11 · {F}",
+"Lime zöld 11 · {F}",
+"Verde lime 11 · {F}",
+"Limettengrün 11 · {F}"
+],
+"2982": [
+"Limetno zelena 11, {F}",
+"Limeta zelena 11, {F}",
+"Lime zöld 11, {F}",
+"Verde lime 11, {F}",
+"Limettengrün 11, {F}"
+],
+"2983": [
+"Malva",
+"Malva",
+"Mályva",
+"Malva",
+"Mauve"
+],
+"2984": [
+"Malva 07 · {F}",
+"Malva 07 · {F}",
+"Mályva 07 · {F}",
+"Malva 07 · {F}",
+"Mauve 07 · {F}"
+],
+"2985": [
+"Malva 07, {F}",
+"Malva 07, {F}",
+"Mályva 07, {F}",
+"Malva 07, {F}",
+"Mauve 07, {F}"
+],
+"2986": [
+"Barvna kartica Maximo Tekstil: 100 barv na 27 delovnih in medicinskih tkaninah na zalogi (bombaž, poliester-bombaž, elastične, CORDURA®), za takojšnjo dobavo iz Trzina v Sloveniji.",
+"Karta boja Maximo Tekstil: 100 boja na 27 radnih i medicinskih tkanina na skladištu (pamuk, poliester-pamuk, elastične, CORDURA®), spremno za trenutačnu isporuku iz Trzina, Slovenija.",
+"Maximo Tekstil színkártya: 100 szín 27 raktáron lévő munkaruha- és orvosi szöveten (pamut, poliészter-pamut, sztreccs, CORDURA®), azonnali szállításra a szlovéniai Trzinből.",
+"Cartella colori Maximo Tekstil: 100 colori su 27 tessuti da lavoro e medicali in magazzino (cotone, poliestere-cotone, elasticizzati, CORDURA®), pronti per la consegna immediata da Trzin, Slovenia.",
+"Farbkarte von Maximo Tekstil: 100 Farben auf 27 Berufs- und Medizinstoffen auf Lager (Baumwolle, Mischgewebe, Stretch, CORDURA®), sofort lieferbar ab Trzin, Slowenien."
+],
+"2987": [
+"Meta 13 · {F}",
+"Menta 13 · {F}",
+"Menta 13 · {F}",
+"Menta 13 · {F}",
+"Mint 13 · {F}"
+],
+"2988": [
+"Meta 13, {F}",
+"Menta 13, {F}",
+"Menta 13, {F}",
+"Menta 13, {F}",
+"Mint 13, {F}"
+],
+"2989": [
+"Moka",
+"Moka",
+"Mokka",
+"Moka",
+"Mokka"
+],
+"2990": [
+"Moka 08 · {F}",
+"Moka 08 · {F}",
+"Mokka 08 · {F}",
+"Moka 08 · {F}",
+"Mokka 08 · {F}"
+],
+"2991": [
+"Moka 08, {F}",
+"Moka 08, {F}",
+"Mokka 08, {F}",
+"Moka 08, {F}",
+"Mokka 08, {F}"
+],
+"2992": [
+"Mornarska 22 · {F}",
+"Mornarsko plava 22 · {F}",
+"Tengerészkék 22 · {F}",
+"Navy 22 · {F}",
+"Marine 22 · {F}"
+],
+"2993": [
+"Mornarska 22, {F}",
+"Mornarsko plava 22, {F}",
+"Tengerészkék 22, {F}",
+"Navy 22, {F}",
+"Marine 22, {F}"
+],
+"2994": [
+"Barvna kartica<1/>na zalogi",
+"Karta boja<1/>na skladištu",
+"Raktári<1/>színkártya",
+"Cartella colori<1/>in magazzino",
+"Farbkarte<1/>auf Lager"
+],
+"2995": [
+"Optično bela",
+"Optički bijela",
+"Optikai fehér",
+"Bianco ottico",
+"Optisch Weiß"
+],
+"2996": [
+"Optično bela 01 · {F}",
+"Optički bijela 01 · {F}",
+"Optikai fehér 01 · {F}",
+"Bianco ottico 01 · {F}",
+"Optisch Weiß 01 · {F}"
+],
+"2997": [
+"Optično bela 01, {F}",
+"Optički bijela 01, {F}",
+"Optikai fehér 01, {F}",
+"Bianco ottico 01, {F}",
+"Optisch Weiß 01, {F}"
+],
+"2998": [
+"Slivna",
+"Boja šljive",
+"Szilva",
+"Prugna",
+"Pflaume"
+],
+"2999": [
+"Slivna 06 · {F}",
+"Boja šljive 06 · {F}",
+"Szilva 06 · {F}",
+"Prugna 06 · {F}",
+"Pflaume 06 · {F}"
+],
+"3000": [
+"Slivna 06, {F}",
+"Boja šljive 06, {F}",
+"Szilva 06, {F}",
+"Prugna 06, {F}",
+"Pflaume 06, {F}"
+],
+"3001": [
+"Malinasta 03 · {F}",
+"Malina 03 · {F}",
+"Málna 03 · {F}",
+"Lampone 03 · {F}",
+"Himbeere 03 · {F}"
+],
+"3002": [
+"Malinasta 03, {F}",
+"Malina 03, {F}",
+"Málna 03, {F}",
+"Lampone 03, {F}",
+"Himbeere 03, {F}"
+],
+"3003": [
+"Pripravljeno za odpremo · Trzin",
+"Spremno za otpremu · Trzin",
+"Szállításra kész · Trzin",
+"Pronto per la spedizione · Trzin",
+"Versandbereit · Trzin"
+],
+"3004": [
+"Rožnata",
+"Ružičasta",
+"Rózsaszín",
+"Rosa",
+"Rosa"
+],
+"3005": [
+"Rožnata 02 · {F}",
+"Ružičasta 02 · {F}",
+"Rózsaszín 02 · {F}",
+"Rosa 02 · {F}",
+"Rosa 02 · {F}"
+],
+"3006": [
+"Rožnata 02, {F}",
+"Ružičasta 02, {F}",
+"Rózsaszín 02, {F}",
+"Rosa 02, {F}",
+"Rosa 02, {F}"
+],
+"3007": [
+"Kraljevsko modra 20 · {F}",
+"Kraljevsko plava 20 · {F}",
+"Királykék 20 · {F}",
+"Blu reale 20 · {F}",
+"Königsblau 20 · {F}"
+],
+"3008": [
+"Kraljevsko modra 20, {F}",
+"Kraljevsko plava 20, {F}",
+"Királykék 20, {F}",
+"Blu reale 20, {F}",
+"Königsblau 20, {F}"
+],
+"3009": [
+"Žajbelj",
+"Kadulja",
+"Zsálya",
+"Salvia",
+"Salbei"
+],
+"3010": [
+"Žajbelj 12 · {F}",
+"Kadulja 12 · {F}",
+"Zsálya 12 · {F}",
+"Salvia 12 · {F}",
+"Salbei 12 · {F}"
+],
+"3011": [
+"Žajbelj 12, {F}",
+"Kadulja 12, {F}",
+"Zsálya 12, {F}",
+"Salvia 12, {F}",
+"Salbei 12, {F}"
+],
+"3012": [
+"Nebesno modra 17 · {F}",
+"Nebesko plava 17 · {F}",
+"Égszínkék 17 · {F}",
+"Azzurro cielo 17 · {F}",
+"Himmelblau 17 · {F}"
+],
+"3013": [
+"Nebesno modra 17, {F}",
+"Nebesko plava 17, {F}",
+"Égszínkék 17, {F}",
+"Azzurro cielo 17, {F}",
+"Himmelblau 17, {F}"
+],
+"3014": [
+"Sončno rumena",
+"Sunčano žuta",
+"Napsárga",
+"Giallo sole",
+"Sonnengelb"
+],
+"3015": [
+"Sončno rumena 10 · {F}",
+"Sunčano žuta 10 · {F}",
+"Napsárga 10 · {F}",
+"Giallo sole 10 · {F}",
+"Sonnengelb 10 · {F}"
+],
+"3016": [
+"Sončno rumena 10, {F}",
+"Sunčano žuta 10, {F}",
+"Napsárga 10, {F}",
+"Giallo sole 10, {F}",
+"Sonnengelb 10, {F}"
+],
+"3017": [
+"Petrolejsko modra",
+"Petrol plava",
+"Pávakék",
+"Blu petrolio",
+"Petrolblau"
+],
+"3018": [
+"Petrolejsko modra 16 · {F}",
+"Petrol plava 16 · {F}",
+"Pávakék 16 · {F}",
+"Blu petrolio 16 · {F}",
+"Petrolblau 16 · {F}"
+],
+"3019": [
+"Petrolejsko modra 16, {F}",
+"Petrol plava 16, {F}",
+"Pávakék 16, {F}",
+"Blu petrolio 16, {F}",
+"Petrolblau 16, {F}"
+],
+"3020": [
+"Obrazci na tej spletni strani ne shranjujejo vaših podatkov. Pripravijo sporočilo, ki nam ga nato sami pošljete iz svojega e-poštnega naslova (e-poštni program, Gmail ali Outlook) ali prek WhatsAppa.",
+"Obrasci na ovoj web-stranici ne pohranjuju vaše podatke. Pripremaju poruku koju nam zatim sami šaljete sa svoje e-pošte (program za e-poštu, Gmail ili Outlook) ili putem WhatsAppa.",
+"A weboldal űrlapjai nem tárolják az adatait. Egy üzenetet készítenek elő, amelyet Ön küld el nekünk a saját e-mail-fiókjából (levelezőprogram, Gmail vagy Outlook) vagy WhatsAppon.",
+"I moduli di questo sito non conservano i Suoi dati. Preparano un messaggio che poi ci invia Lei stesso dalla Sua e-mail (programma di posta, Gmail o Outlook) o su WhatsApp.",
+"Die Formulare auf dieser Website speichern Ihre Daten nicht. Sie bereiten eine Nachricht vor, die Sie anschließend selbst von Ihrer eigenen E-Mail-Adresse (E-Mail-Programm, Gmail oder Outlook) oder per WhatsApp an uns senden."
+],
+"3021": [
+"Mešano z bombažem in stkano v keper v delovnih barvah.",
+"Pomiješano s pamukom i tkano u keper u radnim bojama.",
+"Pamuttal keverve, munkaruha színekben, twill kötéssel szőve.",
+"Misto cotone, tessuto in twill nei colori da lavoro.",
+"Mit Baumwolle gemischt und in Arbeitskleidungsfarben zu Twill gewebt."
+],
+"3022": [
+"Zbrano",
+"Prikupljeno",
+"Összegyűjtve",
+"Raccolta",
+"Gesammelt"
+],
+"3023": [
+"Od plastenke do delovne obleke",
+"Od boce do radne odjeće",
+"Az palackból munkaruha",
+"Dalla bottiglia all’abbigliamento da lavoro",
+"Von der Flasche zur Arbeitskleidung"
+],
+"3024": [
+"Iz reciklažnega obrata<1/>na gradbišče.",
+"Iz reciklažnog postrojenja<1/>na gradilište.",
+"Az újrahasznosító üzemből<1/>a munkahelyre.",
+"Dall’impianto di riciclo<1/>al cantiere.",
+"Aus der Recyclinganlage<1/>auf die Baustelle."
+],
+"3025": [
+"Prešito v delovno obleko, ki opravlja isto zahtevno delo kot prej.",
+"Sašiveno u radnu odjeću koja obavlja isti težak posao kao i prije.",
+"Munkaruhává varrva, amely ugyanazt a kemény munkát végzi, mint korábban.",
+"Confezionata in abbigliamento da lavoro che svolge lo stesso duro compito di prima.",
+"Zu Arbeitskleidung vernäht, die dieselbe harte Arbeit leistet wie zuvor."
+],
+"3026": [
+"Plastenke se očistijo, zmeljejo v kosmiče in spredejo v reciklirani poliester REPREVE®.",
+"Boce se čiste, melju u pahuljice i prede u reciklirani poliester REPREVE®.",
+"Az palackokat megtisztítják, pelyhekké őrlik, és REPREVE® újrahasznosított poliészterré fonják.",
+"Le bottiglie vengono pulite, ridotte in scaglie e filate in poliestere riciclato REPREVE®.",
+"Die Flaschen werden gereinigt, zu Flakes zerkleinert und zu recyceltem Polyester REPREVE® versponnen."
+],
+"3027": [
+"Predelano v vlakno",
+"Pretvoreno u vlakno",
+"Szállá alakítva",
+"Trasformata in fibra",
+"Zu Faser verarbeitet"
+],
+"3028": [
+"Rabljene PET plastenke se zberejo, razvrstijo in stisnejo v bale.",
+"Rabljene PET boce se skupljaju, sortiraju i prešaju u bale.",
+"A használt PET-palackokat összegyűjtik, válogatják és bálákba sajtolják.",
+"Le bottiglie in PET usate vengono raccolte, selezionate e pressate in balle.",
+"Gebrauchte PET-Flaschen werden gesammelt, sortiert und zu Ballen gepresst."
+],
+"3029": [
+"Nosi se pri delu",
+"Nosi se na poslu",
+"Munkában viselve",
+"Indossata al lavoro",
+"Bei der Arbeit getragen"
+],
+"3030": [
+"Stkano v tkanino",
+"Utkano u tkaninu",
+"Szövetté szőve",
+"Tessuta in tessuto",
+"Zu Stoff gewebt"
+],
+"3031": [
+"100 kosov na model. Velikosti in barve istega modela se seštevajo, zato je 40 v velikosti S, 30 v M in 30 v L že dovolj.",
+"100 komada po modelu. Veličine i boje istog modela zbrajaju se, pa je 40 u veličini S, 30 u M i 30 u L već dovoljno.",
+"Modellenként 100 darab. Az azonos modell méretei és színei összeadódnak, így 40 S, 30 M és 30 L méret már elegendő.",
+"100 pezzi per modello. Taglie e colori dello stesso modello si sommano, quindi 40 in S, 30 in M e 30 in L sono già sufficienti.",
+"100 Stück pro Modell. Größen und Farben desselben Modells werden zusammengezählt, 40 in S, 30 in M und 30 in L reichen also bereits aus."
+],
+"3032": [
+"50 % predplačilo ob potrditvi naročila, preostanek ob dobavi.",
+"50 % predujam ob potvrdi narudžbe, ostatak pri isporuci.",
+"50 % előleg a megrendelés visszaigazolásakor, a fennmaradó összeg szállításkor.",
+"Acconto del 50 % alla conferma dell’ordine, il saldo alla consegna.",
+"50 % Anzahlung bei Auftragsbestätigung, der Rest bei Lieferung."
+],
+"3033": [
+"Ali lahko naročilo ponovimo pozneje?",
+"Možemo li narudžbu ponoviti kasnije?",
+"Megismételhetjük később a rendelést?",
+"Possiamo ripetere l’ordine in seguito?",
+"Können wir die Bestellung später wiederholen?"
+],
+"3034": [
+"Ali vzorec plačamo?",
+"Plaćamo li uzorak?",
+"Fizetünk a mintáért?",
+"Il campione è a pagamento?",
+"Zahlen wir für das Muster?"
+],
+"3035": [
+"Ali dostavljate tudi izven Slovenije?",
+"Isporučujete li i izvan Slovenije?",
+"Szállítanak Szlovénián kívülre is?",
+"Consegnate anche fuori dalla Slovenia?",
+"Liefern Sie auch außerhalb Sloweniens?"
+],
+"3036": [
+"Za prvo ceno da. Pošljite jasno fotografijo sprednje in zadnje strani ter navedite, koliko kosov potrebujete. Če ima oblačilo posebne podrobnosti, vam zastavimo nekaj vprašanj ali prosimo za vzorčno oblačilo, nato potrdimo končno ceno.",
+"Za prvu cijenu da. Pošaljite jasnu fotografiju prednje i stražnje strane te navedite koliko komada trebate. Ako odjevni predmet ima posebne detalje, postavit ćemo nekoliko pitanja ili zatražiti uzorak odjeće, a zatim potvrditi konačnu cijenu.",
+"Első árajánlathoz igen. Küldjön egy tiszta fotót az elejéről és a hátuljáról, és írja meg, hány darabra van szüksége. Ha a ruhadarab különleges részleteket tartalmaz, néhány kérdést teszünk fel, vagy mintadarabot kérünk, majd megerősítjük a végleges árat.",
+"Per un primo prezzo sì. Ci invii una foto nitida del davanti e del retro e ci indichi quanti pezzi Le servono. Se il capo ha dettagli particolari, Le poniamo qualche domanda o chiediamo un capo campione, poi confermiamo il prezzo finale.",
+"Für einen ersten Preis ja. Senden Sie uns ein klares Foto der Vorder- und Rückseite und teilen Sie uns mit, wie viele Stück Sie benötigen. Hat das Kleidungsstück besondere Details, stellen wir einige Fragen oder bitten um ein Musterteil und bestätigen dann den endgültigen Preis."
+],
+"3037": [
+"Od naše tkanine<1/>do vašega <2>končnega oblačila.</2>",
+"Od naše tkanine<1/>do vaše <2>gotove odjeće.</2>",
+"Szövetünktől<1/>az Ön <2>kész ruhadarabjáig.</2>",
+"Dal nostro tessuto<1/>al Suo <2>capo finito.</2>",
+"Von unserem Stoff<1/>zu Ihrem <2>fertigen Kleidungsstück.</2>"
+],
+"3038": [
+"Kako plačamo?",
+"Kako plaćamo?",
+"Hogyan fizetünk?",
+"Come si paga?",
+"Wie bezahlen wir?"
+],
+"3039": [
+"Naša ekipa za kontrolo kakovosti pregleda vsako naročilo, preden zapusti tovarno, zato je to redko. Če kljub temu kaj ni v redu, nam pošljite fotografije, popravimo, zamenjamo kose ali izdamo dobropis.",
+"Naš tim za kontrolu kvalitete provjerava svaku narudžbu prije nego napusti tvornicu, pa je to rijetkost. Ako ipak nešto nije u redu, pošaljite nam fotografije, a mi ćemo popraviti, zamijeniti komade ili izdati odobrenje.",
+"QC csapatunk minden rendelést ellenőriz, mielőtt elhagyná a gyárat, így ez ritka. Ha mégis hiba van, küldjön fotókat, és kijavítjuk, kicseréljük a darabokat vagy jóváírást állítunk ki.",
+"Il nostro team QC controlla ogni ordine prima che lasci la fabbrica, quindi è raro. Se qualcosa non va comunque, ci invii delle foto: correggiamo, sostituiamo i pezzi o emettiamo una nota di credito.",
+"Unser QC-Team prüft jede Bestellung, bevor sie das Werk verlässt, daher kommt das selten vor. Sollte dennoch etwas nicht stimmen, senden Sie uns Fotos, und wir korrigieren, ersetzen die Stücke oder stellen eine Gutschrift aus."
+],
+"3040": [
+"Pošljite fotografijo za ceno →",
+"Pošaljite fotografiju za cijenu →",
+"Küldjön fotót árajánlathoz →",
+"Invii una foto per un prezzo →",
+"Foto senden für einen Preis →"
+],
+"3041": [
+"Pošljite fotografijo delovne obleke, ki jo potrebujete. Poslali vam bomo ceno na kos in jo sešili.",
+"Pošaljite fotografiju radne odjeće koja vam treba. Pošaljemo cijenu po komadu i sašijemo je.",
+"Küldjön fotót a kívánt munkaruháról. Darabárat adunk, és megvarrjuk.",
+"Ci invii una foto dell’abbigliamento da lavoro che Le serve. Le inviamo un prezzo per pezzo e lo confezioniamo.",
+"Senden Sie uns ein Foto der gewünschten Arbeitskleidung. Wir nennen Ihnen einen Stückpreis und nähen sie."
+],
+"3042": [
+"Kratki odgovori na vprašanja, ki nam jih stranke najpogosteje zastavljajo o šivanju.",
+"Kratki odgovori na pitanja koja nam kupci najčešće postavljaju o šivanju.",
+"Rövid válaszok a vevők leggyakoribb, varrással kapcsolatos kérdéseire.",
+"Risposte brevi alle domande che i clienti ci pongono più spesso sulla confezione.",
+"Kurze Antworten auf die Fragen, die uns Kunden am häufigsten zur Konfektion stellen."
+],
+"3043": [
+"Imate še vprašanje?",
+"Imate još pitanja?",
+"Van még kérdése?",
+"Ha ancora una domanda?",
+"Haben Sie noch eine Frage?"
+],
+"3044": [
+"Vzorec traja 3 do 4 tedne. Po vaši potrditvi serijo sešijemo v 4 do 6 tednih. Sledi transport: standardno po morju ali po zraku, če potrebujete hitreje. Zračni prevoz se zaračuna dodatno.",
+"Uzorak traje 3 do 4 tjedna. Nakon vašeg odobrenja seriju šijemo 4 do 6 tjedana. Zatim slijedi transport: standardno morem ili zrakom ako trebate brže. Zračni prijevoz naplaćuje se dodatno.",
+"A minta elkészítése 3–4 hét. Jóváhagyása után a sorozatot 4–6 hét alatt varrjuk meg. Ezután jön a szállítás: alapesetben tengeren, vagy légi úton, ha gyorsabban kell. A légi fuvar felárral jár.",
+"Il campione richiede 3-4 settimane. Dopo la Sua approvazione confezioniamo la serie in 4-6 settimane. Poi il trasporto: via mare di default, oppure per via aerea se Le serve più rapidamente. Il trasporto aereo è addebitato a parte.",
+"Das Muster dauert 3 bis 4 Wochen. Nach Ihrer Freigabe nähen wir die Serie in 4 bis 6 Wochen. Dann folgt der Transport: standardmäßig per Schiff oder per Luftfracht, wenn es schneller gehen soll. Luftfracht wird zusätzlich berechnet."
+],
+"3045": [
+"Trije koraki.<1/>En kontakt.",
+"Tri koraka.<1/>Jedan kontakt.",
+"Három lépés.<1/>Egy kapcsolattartó.",
+"Tre passaggi.<1/>Un solo contatto.",
+"Drei Schritte.<1/>Ein Ansprechpartner."
+],
+"3046": [
+"Šivamo po vaši tabeli velikosti, zato nova oblačila ležijo enako kot ta, ki jih vaša ekipa nosi danes. Nimate tabele velikosti? Pošljite nam po eno oblačilo v vsaki velikosti in jih izmerimo.",
+"Šijemo prema vašoj tablici veličina, pa nova odjeća stoji jednako kao ona koju vaš tim nosi danas. Nemate tablicu veličina? Pošaljite nam po jedan odjevni predmet svake veličine i izmjerit ćemo ga.",
+"Az Ön mérettáblázata szerint varrunk, így az új ruhák ugyanúgy illeszkednek, mint amit csapata ma visel. Nincs mérettáblázata? Küldjön nekünk minden méretből egy darabot, és lemérjük.",
+"Confezioniamo secondo la Sua tabella taglie, così i nuovi capi vestono come quelli che il Suo team indossa oggi. Non ha una tabella taglie? Ci invii un capo per ogni taglia e lo misuriamo.",
+"Wir nähen nach Ihrer eigenen Größentabelle, sodass die neuen Kleidungsstücke so passen wie die, die Ihr Team heute trägt. Keine Größentabelle? Senden Sie uns je ein Kleidungsstück pro Größe, und wir nehmen die Maße ab."
+],
+"3047": [
+"Kaj če je z naročilom kaj narobe?",
+"Što ako nešto nije u redu s narudžbom?",
+"Mi van, ha valami nem stimmel a rendeléssel?",
+"Cosa succede se c’è un problema con l’ordine?",
+"Was ist, wenn mit der Bestellung etwas nicht stimmt?"
+],
+"3048": [
+"Katere velikosti šivate?",
+"Koje veličine šijete?",
+"Mely méreteket varrnak?",
+"Quali taglie confezionate?",
+"Welche Größen nähen Sie?"
+],
+"3049": [
+"Pišite nam. Prodaja odgovori še isti dan.",
+"Pišite nam. Prodaja odgovara istog dana.",
+"Írjon nekünk. Az értékesítés még aznap válaszol.",
+"Ci scriva. Le vendite rispondono lo stesso giorno.",
+"Schreiben Sie uns. Der Vertrieb antwortet noch am selben Tag."
+],
+"3050": [
+"Da, vzorec se plača. Če nato naročite serijo, strošek vzorca odštejemo od vašega naročila.",
+"Da, uzorak se plaća. Ako zatim naručite seriju, trošak uzorka odbijamo od vaše narudžbe.",
+"Igen, a minta fizetős. Ha ezután sorozatot rendel, a minta költségét levonjuk a rendelésből.",
+"Sì, il campione è a pagamento. Se poi ordina la serie, detraiamo il costo del campione dal Suo ordine.",
+"Ja, das Muster ist kostenpflichtig. Bestellen Sie anschließend die Serie, ziehen wir die Musterkosten von Ihrer Bestellung ab."
+],
+"3051": [
+"Da. Dostavljamo po EU in regiji: Slovenija, Hrvaška, Avstrija, Italija, Srbija, Bosna in Hercegovina in drugam.",
+"Da. Isporučujemo diljem EU-a i regije: Slovenija, Hrvatska, Austrija, Italija, Srbija, Bosna i Hercegovina i dalje.",
+"Igen. Az EU-ban és a régióban szállítunk: Szlovénia, Horvátország, Ausztria, Olaszország, Szerbia, Bosznia-Hercegovina és más országok.",
+"Sì. Consegniamo in tutta l’UE e nella regione: Slovenia, Croazia, Austria, Italia, Serbia, Bosnia ed Erzegovina e altri paesi.",
+"Ja. Wir liefern in die gesamte EU und die Region: Slowenien, Kroatien, Österreich, Italien, Serbien, Bosnien und Herzegowina und weitere."
+],
+"3052": [
+"Da. Vaš logotip vezemo, sitotiskamo ali nanesemo s toplotnim transferjem ter všijemo vašo lastno blagovno etiketo, etiketo velikosti in etiketo za nego. Pošljite nam logotip kot datoteko in pokažite, kam spada.",
+"Da. Vaš logotip vezemo, sitotiskom ili termotransferom otiskujemo te ušivamo vašu vlastitu etiketu marke, etiketu veličine i etiketu za održavanje. Pošaljite nam logotip kao datoteku i pokažite gdje dolazi.",
+"Igen. A logóját hímezzük, szitanyomással vagy hőtranszferrel visszük fel, és belevarrjuk a saját márkacímkéjét, méretcímkéjét és kezelési címkéjét. Küldje el a logót fájlként, és mutassa meg, hová kerüljön.",
+"Sì. Ricamiamo, serigrafiamo o applichiamo a trasferimento termico il Suo logo e cuciamo la Sua etichetta del marchio, di taglia e di manutenzione. Ci invii il logo come file e ci indichi dove va posizionato.",
+"Ja. Wir sticken, siebdrucken oder transferdrucken Ihr Logo und nähen Ihr eigenes Markenetikett, Größenetikett und Pflegeetikett ein. Senden Sie uns das Logo als Datei und zeigen Sie uns, wo es platziert werden soll."
+],
+"3053": [
+"Da. Podrobnosti o vašem modelu, tkanini in barvi shranimo, zato ponovno naročilo izgleda enako kot prvo.",
+"Da. Čuvamo podatke o vašem modelu, tkanini i boji, pa ponovljena narudžba izgleda jednako kao prva.",
+"Igen. Megőrizzük modellje, szövete és színe adatait, így az ismételt rendelés ugyanúgy néz ki, mint az első.",
+"Sì. Conserviamo i dettagli del Suo modello, tessuto e colore, così un ordine ripetuto appare identico al primo.",
+"Ja. Wir bewahren die Details zu Ihrem Modell, Stoff und Ihrer Farbe auf, sodass eine Wiederholungsbestellung genauso aussieht wie die erste."
+],
+"3054": [
+"Fina, mehka vlakna, prijetna na koži.",
+"Fino, meko vlakno ugodno na koži.",
+"Finom, puha szál, amely kellemes a bőrön.",
+"Una fibra fine e morbida, piacevole sulla pelle.",
+"Eine feine, weiche Faser, die sich auf der Haut gut anfühlt."
+],
+"3055": [
+"Vrne se",
+"Vraća se",
+"Visszaalakul",
+"Ritorna",
+"Kehrt zurück"
+],
+"3056": [
+"Z njive",
+"S polja",
+"A mezőről",
+"Dal campo",
+"Vom Feld"
+],
+"3057": [
+"Kuhinje, nega in storitve: udobno skozi celo izmeno.",
+"Kuhinje, njega i usluge: udobno tijekom cijele smjene.",
+"Konyha, ápolás és szolgáltatás: kényelmes az egész műszak alatt.",
+"Cucine, assistenza e servizi: comodo per tutto il turno.",
+"Küche, Pflege und Service: bequem die ganze Schicht über."
+],
+"3058": [
+"Narejeno za delo",
+"Stvoreno za rad",
+"Munkára tervezve",
+"Fatto per il lavoro",
+"Gemacht für die Arbeit"
+],
+"3059": [
+"Gibljete se skupaj z njo pri sklanjanju, segajoču in klečanju.",
+"Pokreće se s vama pri saginjanju, posezanju i klečanju.",
+"Együtt mozog Önnel hajoláskor, nyúláskor és térdelésnél.",
+"Si muove con Lei quando si china, si allunga e si inginocchia.",
+"Bewegt sich mit Ihnen beim Bücken, Greifen und Knien."
+],
+"3060": [
+"Ohrani obliko, brez izvlečenih kolen po dolgem dnevu.",
+"Zadržava oblik, bez izvučenih koljena nakon dugog dana.",
+"Megőrzi az alakját, hosszú nap után sem zsákosodik a térd.",
+"Mantiene la forma, niente ginocchia sformate dopo una lunga giornata.",
+"Behält die Form, keine ausgebeulten Knie nach einem langen Tag."
+],
+"3061": [
+"Mehko na otip",
+"Mekano na dodir",
+"Puha tapintású",
+"Morbido al tatto",
+"Weich im Griff"
+],
+"3062": [
+"Polimer Sorona® vsebuje 37 % sestavin rastlinskega izvora.",
+"Polimer Sorona® sadrži 37 % sastojaka biljnog podrijetla.",
+"A Sorona® polimer 37 % növényi eredetű összetevőt tartalmaz.",
+"Il polimero Sorona® contiene il 37 % di ingredienti di origine vegetale.",
+"Das Sorona®-Polymer enthält 37 % pflanzliche Bestandteile."
+],
+"3063": [
+"Elastičnost, ki se vrne,<1/>izmeno za izmeno.",
+"Elastičnost koja se vraća,<1/>smjenu za smjenom.",
+"Sztreccs, amely visszaalakul,<1/>műszakról műszakra.",
+"Elasticità che ritorna,<1/>turno dopo turno.",
+"Stretch, der zurückkommt,<1/>Schicht für Schicht."
+],
+"3064": [
+"Se razteza",
+"Rasteže se",
+"Nyúlik",
+"Si allunga",
+"Dehnt sich"
+],
+"3065": [
+"Zakaj Sorona",
+"Zašto Sorona",
+"Miért Sorona",
+"Perché Sorona",
+"Warum Sorona"
+],
+"3066": [
+"Zakaj Sorona®",
+"Zašto Sorona®",
+"Miért Sorona®",
+"Perché Sorona®",
+"Warum Sorona®"
+],
+"3067": [
+"Artikli",
+"Artikli",
+"Cikkek",
+"Articoli",
+"Artikel"
+],
+"3068": [
+"Kolekcija",
+"Kolekcija",
+"Kollekció",
+"Collezione",
+"Kollektion"
+],
+"3069": [
+"Poslovna oblačila, uniforme, delovne hlače in jakne",
+"Poslovna odjeća, uniforme, radne hlače i jakne",
+"Céges ruházat, egyenruhák, munkanadrágok és kabátok",
+"Abbigliamento aziendale, uniformi, pantaloni da lavoro e giacche",
+"Corporate Wear, Uniformen, Arbeitshosen und Jacken"
+],
+"3070": [
+"Zaščita pred ognjem, varjenjem, statično elektriko in kemikalijami v eni tkanini",
+"Zaštita od plamena, zavarivanja, statičkog elektriciteta i kemikalija u jednoj tkanini",
+"Láng-, hegesztés-, antisztatikus és vegyi védelem egyetlen szövetben",
+"Protezione da fiamma, saldatura, antistatica e chimica in un unico tessuto",
+"Flammschutz, Schweißerschutz, antistatischer und chemischer Schutz in einem Stoff"
+],
+"3071": [
+"Štiri kolekcije, ena tkalnica.",
+"Četiri kolekcije, jedna tkaonica.",
+"Négy kollekció, egy szövöde.",
+"Quattro collezioni, un solo setificio.",
+"Vier Kollektionen, eine Weberei."
+],
+"3072": [
+"Štiri specialne kolekcije, tkane po naročilu pri Maximo Tekstil: reciklirani poliester REPREVE®, elastične tkanine Sorona®, najlon CORDURA® in zaščitne tkanine Multinorm FR Proban®.",
+"Četiri specijalne kolekcije, tkane po narudžbi u Maximo Tekstilu: reciklirani poliester REPREVE®, elastične tkanine Sorona®, najlon CORDURA® i zaštitne tkanine Multinorm FR Proban®.",
+"Négy speciális kollekció, megrendelésre szőve a Maximo Tekstilnél: REPREVE® újrahasznosított poliészter, Sorona® sztreccs, CORDURA® nejlon és Multinorm FR Proban® védőszövetek.",
+"Quattro collezioni speciali tessute su ordinazione da Maximo Tekstil: poliestere riciclato REPREVE®, elasticizzati Sorona®, nylon CORDURA® e tessuti protettivi Multinorm FR Proban®.",
+"Vier Spezialkollektionen, auf Bestellung gewebt von Maximo Tekstil: recyceltes Polyester REPREVE®, Sorona®-Stretch, CORDURA®-Nylon und Multinorm-FR-Schutzstoffe Proban®."
+],
+"3073": [
+"Najlon visoke trdnosti, zelo visoka odpornost proti obrabi",
+"Najlon visoke čvrstoće, vrlo visoka otpornost na habanje",
+"Nagy szakítószilárdságú nejlon, kiemelkedő kopásállóság",
+"Nylon ad alta tenacità, resistenza all’abrasione molto elevata",
+"Hochfestes Nylon, sehr hohe Abriebfestigkeit"
+],
+"3074": [
+"Multinorm FR",
+"Multinorm FR",
+"Multinorm FR",
+"Multinorm FR",
+"Multinorm FR"
+],
+"3075": [
+"Naravna elastičnost in povrnitev oblike brez elastana, 37 % rastlinskega izvora",
+"Prirodna elastičnost i povrat oblika bez elastana, 37 % biljnog podrijetla",
+"Természetes rugalmasság és visszaalakulás elasztán nélkül, 37 % növényi eredetű",
+"Elasticità e recupero naturali senza elastan, 37 % di origine vegetale",
+"Natürliche Dehnung und Rückstellung ohne Elastan, 37 % pflanzlich"
+],
+"3076": [
+"Reciklirani poliester iz PET plastenk, certificirana vlakna",
+"Reciklirani poliester od PET boca, certificirana vlakna",
+"Újrahasznosított poliészter PET-palackokból, tanúsított szálak",
+"Poliestere riciclato da bottiglie in PET, fibre certificate",
+"Recyceltes Polyester aus PET-Flaschen, zertifizierte Fasern"
+],
+"3077": [
+"Reciklirano, elastično, odporno proti obrabi in zaščitno. Vsaka kolekcija se tke po naročilu in jo lahko od 300 m barvamo v vaši barvi.",
+"Reciklirano, elastično, otporno na habanje i zaštitno. Svaka se kolekcija tka po narudžbi i može se bojati u vašoj boji od 300 m.",
+"Újrahasznosított, sztreccs, kopásálló és védő. Minden kollekciót megrendelésre szövünk, és 300 m-től az Ön színében festhető.",
+"Riciclato, elasticizzato, resistente all’abrasione e protettivo. Ogni collezione è tessuta su ordinazione e può essere tinta nel Suo colore da 300 m.",
+"Recycelt, elastisch, abriebfest und schützend. Jede Kollektion wird auf Bestellung gewebt und ab 300 m in Ihrer Farbe gefärbt."
+],
+"3078": [
+"Ojačitve, delovne hlače, torbe, vojska",
+"Ojačanja, radne hlače, torbe, vojska",
+"Megerősítések, munkanadrágok, táskák, katonai",
+"Rinforzi, pantaloni da lavoro, borse, settore militare",
+"Verstärkungen, Arbeitshosen, Taschen, Militär"
+],
+"3079": [
+"Zahtevajte vzorce iz katere koli kolekcije →",
+"Zatražite uzorke iz bilo koje kolekcije →",
+"Kérjen mintát bármelyik kollekcióból →",
+"Richiedi campioni da qualsiasi collezione →",
+"Muster aus jeder Kollektion anfordern →"
+],
+"3080": [
+"Srajce, hlače, uniforme, vrhnja oblačila",
+"Košulje, hlače, uniforme, vanjska odjeća",
+"Ingek, nadrágok, egyenruhák, kabátok",
+"Camicie, pantaloni, uniformi, capispalla",
+"Hemden, Hosen, Uniformen, Oberbekleidung"
+],
+"3081": [
+"Specialne tkanine za delovna oblačila: REPREVE®, Sorona®, CORDURA® in Multinorm FR | Maximo Tekstil",
+"Specijalne tkanine za radnu odjeću: REPREVE®, Sorona®, CORDURA® i Multinorm FR | Maximo Tekstil",
+"Speciális munkaruha-szövetek: REPREVE®, Sorona®, CORDURA® és Multinorm FR | Maximo Tekstil",
+"Tessuti speciali per abbigliamento da lavoro: REPREVE®, Sorona®, CORDURA® e Multinorm FR | Maximo Tekstil",
+"Spezialstoffe für Arbeitskleidung: REPREVE®, Sorona®, CORDURA® und Multinorm FR | Maximo Tekstil"
+],
+"3082": [
+"Tipična oblačila",
+"Tipični odjevni predmeti",
+"Jellemző ruhadarabok",
+"Capi tipici",
+"Typische Kleidungsstücke"
+],
+"3083": [
+"Varjenje, nafta in plin, energetika, kemična industrija",
+"Zavarivanje, nafta i plin, energetika, kemijska industrija",
+"Hegesztés, olaj- és gázipar, energetika, vegyipar",
+"Saldatura, oil & gas, energia, industria chimica",
+"Schweißen, Öl und Gas, Energie, chemische Industrie"
+],
+"3084": [
+"Kaj prinaša",
+"Što donosi",
+"Mit nyújt",
+"Cosa offre",
+"Was sie bringt"
+],
+"3085": [
+"Katera kolekcija ustreza vašemu oblačilu?",
+"Koja kolekcija odgovara vašem odjevnom predmetu?",
+"Melyik kollekció illik az Ön ruhadarabjához?",
+"Quale collezione si adatta al Suo capo?",
+"Welche Kollektion passt zu Ihrem Kleidungsstück?"
+]
+}

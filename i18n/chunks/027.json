@@ -1,0 +1,891 @@
+{
+ "2074": [
+  "10 art.",
+  "10 art.",
+  "10 cikk",
+  "10 art.",
+  "10 Art."
+ ],
+ "2075": [
+  "14 art.",
+  "14 art.",
+  "14 cikk",
+  "14 art.",
+  "14 Art."
+ ],
+ "2076": [
+  "25 art.",
+  "25 art.",
+  "25 cikk",
+  "25 art.",
+  "25 Art."
+ ],
+ "2077": [
+  "26 art.",
+  "26 art.",
+  "26 cikk",
+  "26 art.",
+  "26 Art."
+ ],
+ "2078": [
+  "<1>211</1>artiklov",
+  "<1>211</1>artikala",
+  "<1>211</1>cikk",
+  "<1>211</1>articoli",
+  "<1>211</1>Artikel"
+ ],
+ "2079": [
+  "<1>26</1>artiklov",
+  "<1>26</1>artikala",
+  "<1>26</1>cikk",
+  "<1>26</1>articoli",
+  "<1>26</1>Artikel"
+ ],
+ "2080": [
+  "<1>2</1>na zalogi",
+  "<1>2</1>na skladištu",
+  "<1>2</1>raktáron",
+  "<1>2</1>in magazzino",
+  "<1>2</1>auf Lager"
+ ],
+ "2081": [
+  "<1>6</1>artiklov",
+  "<1>6</1>artikala",
+  "<1>6</1>cikk",
+  "<1>6</1>articoli",
+  "<1>6</1>Artikel"
+ ],
+ "2082": [
+  "<1></1>Akcije",
+  "<1></1>Akcije",
+  "<1></1>Akciók",
+  "<1></1>Offerte",
+  "<1></1>Angebote"
+ ],
+ "2083": [
+  "<1><2></2><3></3></1>1 tkanina",
+  "<1><2></2><3></3></1>1 tkanina",
+  "<1><2></2><3></3></1>1 szövet",
+  "<1><2></2><3></3></1>1 tessuto",
+  "<1><2></2><3></3></1>1 Stoff"
+ ],
+ "2084": [
+  "<1><2></2><3></3><4></4></1>2 tkanini",
+  "<1><2></2><3></3><4></4></1>2 tkanine",
+  "<1><2></2><3></3><4></4></1>2 szövet",
+  "<1><2></2><3></3><4></4></1>2 tessuti",
+  "<1><2></2><3></3><4></4></1>2 Stoffe"
+ ],
+ "2085": [
+  "<1><2></2><3></3><4></4></1>3 tkanine",
+  "<1><2></2><3></3><4></4></1>3 tkanine",
+  "<1><2></2><3></3><4></4></1>3 szövet",
+  "<1><2></2><3></3><4></4></1>3 tessuti",
+  "<1><2></2><3></3><4></4></1>3 Stoffe"
+ ],
+ "2086": [
+  "<1><2></2><3></3><4></4></1>5 tkanin",
+  "<1><2></2><3></3><4></4></1>5 tkanina",
+  "<1><2></2><3></3><4></4></1>5 szövet",
+  "<1><2></2><3></3><4></4></1>5 tessuti",
+  "<1><2></2><3></3><4></4></1>5 Stoffe"
+ ],
+ "2087": [
+  "<1><2></2><3></3><4></4></1>8 tkanin",
+  "<1><2></2><3></3><4></4></1>8 tkanina",
+  "<1><2></2><3></3><4></4></1>8 szövet",
+  "<1><2></2><3></3><4></4></1>8 tessuti",
+  "<1><2></2><3></3><4></4></1>8 Stoffe"
+ ],
+ "2088": [
+  "<1>−32 %</1>do",
+  "<1>−32 %</1>do",
+  "<1>−32 %</1>-ig",
+  "<1>−32 %</1>fino a",
+  "<1>−32 %</1>bis zu"
+ ],
+ "2089": [
+  "Vseh 211 artiklov",
+  "Svih 211 artikala",
+  "Mind a 211 cikk",
+  "Tutti i 211 articoli",
+  "Alle 211 Artikel"
+ ],
+ "2090": [
+  "Vse štiri kolekcije",
+  "Sve četiri kolekcije",
+  "Mind a négy kollekció",
+  "Tutte e quattro le collezioni",
+  "Alle vier Kollektionen"
+ ],
+ "2091": [
+  "Jesenska akcija · do 30. 11. {N}",
+  "Jesenska akcija · do 30. 11. {N}.",
+  "Őszi akció · {N}. 11. 30-ig",
+  "Offerta autunnale · fino al 30.11.{N}",
+  "Herbstaktion · bis 30.11.{N}"
+ ],
+ "2092": [
+  "Jesenska akcija, do 30. 11. {N}",
+  "Jesenska akcija, do 30. 11. {N}.",
+  "Őszi akció, {N}. 11. 30-ig",
+  "Offerta autunnale, fino al 30.11.{N}",
+  "Herbstaktion, bis 30.11.{N}"
+ ],
+ "2093": [
+  "Primerjajte vse štiri kolekcije",
+  "Usporedite sve četiri kolekcije",
+  "Hasonlítsa össze mind a négy kollekciót",
+  "Confronta tutte e quattro le collezioni",
+  "Alle vier Kollektionen vergleichen"
+ ],
+ "2094": [
+  "Tkanina, ki preživi vsako delo.",
+  "Tkanina koja nadživi svaki posao.",
+  "Szövet, amely túléli a munkát.",
+  "Il tessuto che dura più del lavoro.",
+  "Stoff, der jede Arbeit überdauert."
+ ],
+ "2095": [
+  "Štiri kolekcije, tkane po naročilu v naši tkalnici",
+  "Četiri kolekcije, tkane po narudžbi u našoj tkaonici",
+  "Négy kollekció, megrendelésre szőve saját szövödénkben",
+  "Quattro collezioni, tessute su ordinazione nella nostra tessitura",
+  "Vier Kollektionen, auf Bestellung in unserer Weberei gewebt"
+ ],
+ "2096": [
+  "Z zaloge v Trzinu, dokler traja zaloga. Cene na meter, brez DDV.",
+  "S skladišta u Trzinu, do isteka zaliha. Cijene po metru, bez PDV-a.",
+  "Trzini raktárról, a készlet erejéig. Árak méterenként, áfa nélkül.",
+  "Dal magazzino di Trzin, fino a esaurimento scorte. Prezzi al metro, IVA esclusa.",
+  "Ab Lager Trzin, solange der Vorrat reicht. Preise pro Meter, exkl. MwSt."
+ ],
+ "2097": [
+  "Izdelava po naročilu<1>211</1>",
+  "Izrada po narudžbi<1>211</1>",
+  "Egyedi gyártás<1>211</1>",
+  "Su ordinazione<1>211</1>",
+  "Auf Bestellung<1>211</1>"
+ ],
+ "2098": [
+  "Akcije",
+  "Akcije",
+  "Akciók",
+  "Offerte",
+  "Angebote"
+ ],
+ "2099": [
+  "Trenutno v akciji<1>6</1>",
+  "Trenutačno na akciji<1>6</1>",
+  "Jelenleg akcióban<1>6</1>",
+  "In offerta ora<1>6</1>",
+  "Jetzt im Angebot<1>6</1>"
+ ],
+ "2100": [
+  "Naročila po e-pošti: <1>narocila@maximo-tekstil.com</1>",
+  "Narudžbe e-poštom: <1>narocila@maximo-tekstil.com</1>",
+  "Rendelés e-mailben: <1>narocila@maximo-tekstil.com</1>",
+  "Ordini via e-mail: <1>narocila@maximo-tekstil.com</1>",
+  "Bestellung per E-Mail: <1>narocila@maximo-tekstil.com</1>"
+ ],
+ "2101": [
+  "Cena na meter, brez DDV",
+  "Cijena po metru, bez PDV-a",
+  "Ár méterenként, áfa nélkül",
+  "Prezzo al metro, IVA esclusa",
+  "Preis pro Meter, exkl. MwSt."
+ ],
+ "2102": [
+  "REPREVE® reciklirano",
+  "REPREVE® reciklirano",
+  "REPREVE® újrahasznosított",
+  "REPREVE® riciclato",
+  "REPREVE® recycelt"
+ ],
+ "2103": [
+  "Poglejte akcijo →",
+  "Pogledajte akciju →",
+  "Az akció megtekintése →",
+  "Scopri l'offerta →",
+  "Zum Angebot →"
+ ],
+ "2104": [
+  "Odprema še isti dan ob naročilu do 14:00",
+  "Otprema isti dan uz narudžbu do 14:00",
+  "Aznapi szállítás, ha 14:00-ig megrendeli",
+  "Spedizione in giornata per ordini entro le 14:00",
+  "Versand am selben Tag bei Bestellung bis 14:00 Uhr"
+ ],
+ "2105": [
+  "Specialne tkanine",
+  "Specijalne tkanine",
+  "Speciális szövetek",
+  "Tessuti speciali",
+  "Spezialstoffe"
+ ],
+ "2106": [
+  "Tkanine z zaloge po jesenskih cenah.",
+  "Tkanine sa skladišta po jesenskim cijenama.",
+  "Raktári szövetek őszi áron.",
+  "Tessuti a magazzino a prezzi autunnali.",
+  "Lagerstoffe zu Herbstpreisen."
+ ],
+ "2107": [
+  "Raztegljive<1>5</1>",
+  "Elastične<1>5</1>",
+  "Sztreccs<1>5</1>",
+  "Elasticizzati<1>5</1>",
+  "Stretch<1>5</1>"
+ ],
+ "2108": [
+  "Tkano iz recikliranih plastenk.",
+  "Tkano od recikliranih boca.",
+  "Újrahasznosított palackokból szőve.",
+  "Tessuto da bottiglie riciclate.",
+  "Gewebt aus recycelten Flaschen."
+ ],
+ "2109": [
+  "6 tkanin iz skladišča v Trzinu",
+  "6 tkanina iz skladišta u Trzinu",
+  "6 szövet a trzini raktárból",
+  "6 tessuti dal magazzino di Trzin",
+  "6 Stoffe aus dem Lager in Trzin"
+ ],
+ "2110": [
+  "<1></1>Novembrska akcija",
+  "<1></1>Studenska akcija",
+  "<1></1>Novemberi akció",
+  "<1></1>Offerta di novembre",
+  "<1></1>Novemberaktion"
+ ],
+ "2111": [
+  "Novembrska akcija: do −32 % na tkanine z zaloge, že od 1,99 €/tm. Poglej akcijo.",
+  "Studenska akcija: do −32 % na tkanine sa skladišta, već od 1,99 €/m. Pogledajte akciju.",
+  "Novemberi akció: akár −32 % raktári szövetekre, már 1,99 €/m-től. Az akció megtekintése.",
+  "Offerta di novembre: fino a −32 % sui tessuti a magazzino, da 1,99 €/m. Scopri l'offerta.",
+  "Novemberaktion: bis zu −32 % auf Lagerstoffe, schon ab 1,99 €/m. Zum Angebot."
+ ],
+ "2112": [
+  "Poglej akcijo",
+  "Pogledajte akciju",
+  "Az akció megtekintése",
+  "Scopri l'offerta",
+  "Zum Angebot"
+ ],
+ "2113": [
+  "Ustavi premikanje",
+  "Zaustavi kretanje",
+  "Mozgás leállítása",
+  "Ferma il movimento",
+  "Bewegung anhalten"
+ ],
+ "2114": [
+  "do <1>−32 %</1> na tkanine z zaloge",
+  "do <1>−32 %</1> na tkanine sa skladišta",
+  "akár <1>−32 %</1> raktári szövetekre",
+  "fino a <1>−32 %</1> sui tessuti a magazzino",
+  "bis zu <1>−32 %</1> auf Lagerstoffe"
+ ],
+ "2115": [
+  "velja do <1>30. 11. {N}</1>",
+  "vrijedi do <1>30. 11. {N}.</1>",
+  "érvényes: <1>{N}. 11. 30-ig</1>",
+  "valida fino al <1>30.11.{N}</1>",
+  "gültig bis <1>30.11.{N}</1>"
+ ],
+ "2116": [
+  "že od <1>1,99 €</1>/tm",
+  "već od <1>1,99 €</1>/m",
+  "már <1>1,99 €</1>/m-től",
+  "da <1>1,99 €</1>/m",
+  "schon ab <1>1,99 €</1>/m"
+ ],
+ "2117": [
+  "Metri",
+  "Metri",
+  "Méter",
+  "Metri",
+  "Meter"
+ ],
+ "2118": [
+  "Ogled",
+  "Pogled",
+  "Megtekintés",
+  "Visualizza",
+  "Ansehen"
+ ],
+ "2119": [
+  "+ Dodaj še eno barvo",
+  "+ Dodaj još jednu boju",
+  "+ Újabb szín hozzáadása",
+  "+ Aggiungi un altro colore",
+  "+ Weitere Farbe hinzufügen"
+ ],
+ "2120": [
+  "Skoraj končano",
+  "Gotovo završeno",
+  "Majdnem kész",
+  "Quasi fatto",
+  "Fast geschafft"
+ ],
+ "2121": [
+  "Poljubna barva",
+  "Bilo koja boja",
+  "Bármilyen szín",
+  "Qualsiasi colore",
+  "Jede gewünschte Farbe"
+ ],
+ "2122": [
+  "Certificirano. Testirano na škodljive snovi.",
+  "Certificirano. Testirano na štetne tvari.",
+  "Tanúsítvánnyal. Káros anyagokra tesztelve.",
+  "Certificato. Testato per sostanze nocive.",
+  "Zertifiziert. Auf Schadstoffe geprüft."
+ ],
+ "2123": [
+  "Referenca barve",
+  "Referenca boje",
+  "Színreferencia",
+  "Riferimento colore",
+  "Farbreferenz"
+ ],
+ "2124": [
+  "Barve in količina",
+  "Boje i količina",
+  "Színek és mennyiség",
+  "Colori e quantità",
+  "Farben und Menge"
+ ],
+ "2125": [
+  "Podjetje <1>*</1>",
+  "Tvrtka <1>*</1>",
+  "Cég <1>*</1>",
+  "Azienda <1>*</1>",
+  "Unternehmen <1>*</1>"
+ ],
+ "2126": [
+  "Kontaktna oseba",
+  "Kontakt osoba",
+  "Kapcsolattartó",
+  "Persona di contatto",
+  "Ansprechperson"
+ ],
+ "2127": [
+  "Dostava na naš naslov",
+  "Dostava na našu adresu",
+  "Szállítás a címünkre",
+  "Consegna al nostro indirizzo",
+  "Lieferung an unsere Adresse"
+ ],
+ "2128": [
+  "Naslov za dostavo",
+  "Adresa za dostavu",
+  "Szállítási cím",
+  "Indirizzo di consegna",
+  "Lieferadresse"
+ ],
+ "2129": [
+  "ID za DDV (EU)",
+  "PDV ID broj (EU)",
+  "EU-s adószám",
+  "Partita IVA UE",
+  "EU-UID-Nummer"
+ ],
+ "2130": [
+  "E-pošta <1>*</1>",
+  "E-pošta <1>*</1>",
+  "E-mail <1>*</1>",
+  "E-mail <1>*</1>",
+  "E-Mail <1>*</1>"
+ ],
+ "2131": [
+  "Na primer datum dostave ali dolžina reza",
+  "Na primjer datum isporuke ili duljina reza",
+  "Például szállítási határidő vagy vágási hossz",
+  "Ad esempio data di consegna o lunghezza di taglio",
+  "Zum Beispiel Liefertermin oder Zuschnittlänge"
+ ],
+ "2132": [
+  "Dobro je vedeti",
+  "Dobro je znati",
+  "Jó tudni",
+  "Da sapere",
+  "Wissenswert"
+ ],
+ "2133": [
+  "Najmanj ena rola (30 do 110 m). Krajši odrezi od 1 m z doplačilom za razrez.",
+  "Najmanje jedna rola (30 do 110 m). Kraći rezovi od 1 m uz doplatu za rezanje.",
+  "Minimum egy tekercs (30–110 m). Rövidebb vágott hossz 1 m-től, vágási felárral.",
+  "Minimo un rotolo (da 30 a 110 m). Tagli più corti da 1 m con supplemento di taglio.",
+  "Mindestens eine Rolle (30 bis 110 m). Kürzere Zuschnitte ab 1 m mit Zuschnittzuschlag."
+ ],
+ "2134": [
+  "Opomba",
+  "Napomena",
+  "Megjegyzés",
+  "Nota",
+  "Anmerkung"
+ ],
+ "2135": [
+  "Naročilo",
+  "Narudžba",
+  "Rendelés",
+  "Ordine",
+  "Bestellung"
+ ],
+ "2136": [
+  "Pantone, RAL ali opišite barvo",
+  "Pantone, RAL ili opišite boju",
+  "Pantone, RAL vagy írja le a színt",
+  "Pantone, RAL o descrivi il colore",
+  "Pantone, RAL oder Farbe beschreiben"
+ ],
+ "2137": [
+  "Odstrani",
+  "Ukloni",
+  "Eltávolítás",
+  "Rimuovi",
+  "Entfernen"
+ ],
+ "2138": [
+  "Vzorec",
+  "Uzorak",
+  "Minta",
+  "Campione",
+  "Muster"
+ ],
+ "2139": [
+  "Pošlji naročilo",
+  "Pošalji narudžbu",
+  "Rendelés elküldése",
+  "Invia ordine",
+  "Bestellung senden"
+ ],
+ "2140": [
+  "Prevzem v Trzinu",
+  "Preuzimamo u Trzinu",
+  "Átvétel Trzinben",
+  "Ritiro a Trzin",
+  "Abholung in Trzin"
+ ],
+ "2141": [
+  "Potrdimo zalogo in pošljemo predračun, običajno isti ali naslednji delovni dan. Najmanj ena rola, krajši odrezi od 1 m na zahtevo.",
+  "Potvrđujemo zalihu i šaljemo predračun, obično isti ili sljedeći radni dan. Najmanje jedna rola, kraći rezovi od 1 m na zahtjev.",
+  "Visszaigazoljuk a készletet, és díjbekérőt küldünk, általában még aznap vagy a következő munkanapon. Minimum egy tekercs, rövidebb vágott hossz 1 m-től kérésre.",
+  "Confermiamo la disponibilità e inviamo una fattura proforma, di solito lo stesso giorno o il giorno lavorativo successivo. Minimo un rotolo, tagli più corti da 1 m su richiesta.",
+  "Wir bestätigen den Lagerbestand und senden eine Proforma-Rechnung, in der Regel am selben oder nächsten Werktag. Mindestens eine Rolle, kürzere Zuschnitte ab 1 m auf Anfrage."
+ ],
+ "2142": [
+  "To tkanino pobarvamo v vaši barvi od 300 m",
+  "Ovu tkaninu bojimo u vašoj boji od 300 m",
+  "Ezt a szövetet az Ön színében festjük 300 m-től",
+  "Tingiamo questo tessuto nel vostro colore da 300 m",
+  "Diesen Stoff färben wir ab 300 m in Ihrer Farbe"
+ ],
+ "2143": [
+  "Kaj želite izdelati",
+  "Što želite izraditi",
+  "Mit szeretne készíteni",
+  "Cosa realizzare",
+  "Was Sie daraus fertigen"
+ ],
+ "2144": [
+  "Vaši podatki",
+  "Vaši podaci",
+  "Az Ön adatai",
+  "I vostri dati",
+  "Ihre Angaben"
+ ],
+ "2145": [
+  "Vaša e-poštna aplikacija se je odprla z izpolnjenim naročilom. Tam pritisnite <1>Pošlji</1> in naročilo bo prispelo k nam na narocila@maximo-tekstil.com.",
+  "Vaša aplikacija za e-poštu otvorila se s ispunjenom narudžbom. Pritisnite <1>Pošalji</1> i narudžba stiže k nama na narocila@maximo-tekstil.com.",
+  "Megnyílt az e-mail alkalmazás a kitöltött rendeléssel. Nyomja meg ott a <1>Küldés</1> gombot, és a rendelés megérkezik hozzánk a narocila@maximo-tekstil.com címre.",
+  "Si è aperta l'app e-mail con l'ordine già compilato. Premi <1>Invia</1> e l'ordine arriva a narocila@maximo-tekstil.com.",
+  "Ihre E-Mail-App wurde mit der ausgefüllten Bestellung geöffnet. Klicken Sie dort auf <1>Senden</1>, und die Bestellung erreicht uns unter narocila@maximo-tekstil.com."
+ ],
+ "2146": [
+  "Naročilo gre na <1>narocila@maximo-tekstil.com</1>. Potrdimo zalogo in pošljemo predračun, običajno isti ali naslednji delovni dan.",
+  "Narudžba ide na <1>narocila@maximo-tekstil.com</1>. Potvrđujemo zalihu i šaljemo predračun, obično isti ili sljedeći radni dan.",
+  "A rendelés a <1>narocila@maximo-tekstil.com</1> címre kerül. Visszaigazoljuk a készletet, és díjbekérőt küldünk, általában még aznap vagy a következő munkanapon.",
+  "L'ordine viene inviato a <1>narocila@maximo-tekstil.com</1>. Confermiamo la disponibilità e inviamo una fattura proforma, di solito lo stesso giorno o il giorno lavorativo successivo.",
+  "Ihre Bestellung geht an <1>narocila@maximo-tekstil.com</1>. Wir bestätigen den Lagerbestand und senden eine Proforma-Rechnung, in der Regel am selben oder nächsten Werktag."
+ ],
+ "2147": [
+  "Kaj izdelati iz <1>{F}</1>",
+  "Što izraditi od <1>{F}</1>",
+  "Mit készíthet <1>{F}</1> szövetből",
+  "Cosa realizzare con <1>{F}</1>",
+  "Was sich aus <1>{F}</1> fertigen lässt"
+ ],
+ "2148": [
+  "Krčenje",
+  "Skupljanje",
+  "Zsugorodás",
+  "Restringimento",
+  "Schrumpfung"
+ ],
+ "2149": [
+  "<1>Širina</1>152 cm",
+  "<1>Širina</1>152 cm",
+  "<1>Szélesség</1>152 cm",
+  "<1>Larghezza</1>152 cm",
+  "<1>Breite</1>152 cm"
+ ],
+ "2171": [
+  "<1>Širina</1>142 cm",
+  "<1>Širina</1>142 cm",
+  "<1>Szélesség</1>142 cm",
+  "<1>Larghezza</1>142 cm",
+  "<1>Breite</1>142 cm"
+ ],
+ "2150": [
+  "<1>Vezava</1>Keper 2/1",
+  "<1>Vez</1>Keper 2/1",
+  "<1>Szövés</1>Twill 2/1",
+  "<1>Armatura</1>Twill 2/1",
+  "<1>Bindung</1>Köper 2/1"
+ ],
+ "2153": [
+  "<1>Vezava</1>Keper 3/1",
+  "<1>Vez</1>Keper 3/1",
+  "<1>Szövés</1>Twill 3/1",
+  "<1>Armatura</1>Twill 3/1",
+  "<1>Bindung</1>Köper 3/1"
+ ],
+ "2161": [
+  "<1>Vezava</1>Keper 2/2",
+  "<1>Vez</1>Keper 2/2",
+  "<1>Szövés</1>Twill 2/2",
+  "<1>Armatura</1>Twill 2/2",
+  "<1>Bindung</1>Köper 2/2"
+ ],
+ "2166": [
+  "<1>Vezava</1>Platno 1/1",
+  "<1>Vez</1>Platno 1/1",
+  "<1>Szövés</1>Vászonkötés 1/1",
+  "<1>Armatura</1>Tela 1/1",
+  "<1>Bindung</1>Leinwand 1/1"
+ ],
+ "2168": [
+  "<1>Vezava</1>Saten 4/1",
+  "<1>Vez</1>Saten 4/1",
+  "<1>Szövés</1>Szatén 4/1",
+  "<1>Armatura</1>Raso 4/1",
+  "<1>Bindung</1>Satin 4/1"
+ ],
+ "2151": [
+  "3 barve na zalogi",
+  "3 boje na skladištu",
+  "3 szín raktáron",
+  "3 colori in magazzino",
+  "3 Farben auf Lager"
+ ],
+ "2152": [
+  "4 barve na zalogi",
+  "4 boje na skladištu",
+  "4 szín raktáron",
+  "4 colori in magazzino",
+  "4 Farben auf Lager"
+ ],
+ "2155": [
+  "1 barva na zalogi",
+  "1 boja na skladištu",
+  "1 szín raktáron",
+  "1 colore in magazzino",
+  "1 Farbe auf Lager"
+ ],
+ "2156": [
+  "9 barv na zalogi",
+  "9 boja na skladištu",
+  "9 szín raktáron",
+  "9 colori in magazzino",
+  "9 Farben auf Lager"
+ ],
+ "2164": [
+  "2 barvi na zalogi",
+  "2 boje na skladištu",
+  "2 szín raktáron",
+  "2 colori in magazzino",
+  "2 Farben auf Lager"
+ ],
+ "2157": [
+  "<1>Teža</1>250 g/m²",
+  "<1>Težina</1>250 g/m²",
+  "<1>Tömeg</1>250 g/m²",
+  "<1>Peso</1>250 g/m²",
+  "<1>Gewicht</1>250 g/m²"
+ ],
+ "2159": [
+  "<1>Teža</1>215 g/m²",
+  "<1>Težina</1>215 g/m²",
+  "<1>Tömeg</1>215 g/m²",
+  "<1>Peso</1>215 g/m²",
+  "<1>Gewicht</1>215 g/m²"
+ ],
+ "2162": [
+  "<1>Teža</1>210 g/m²",
+  "<1>Težina</1>210 g/m²",
+  "<1>Tömeg</1>210 g/m²",
+  "<1>Peso</1>210 g/m²",
+  "<1>Gewicht</1>210 g/m²"
+ ],
+ "2163": [
+  "<1>Teža</1>285 g/m²",
+  "<1>Težina</1>285 g/m²",
+  "<1>Tömeg</1>285 g/m²",
+  "<1>Peso</1>285 g/m²",
+  "<1>Gewicht</1>285 g/m²"
+ ],
+ "2167": [
+  "<1>Teža</1>245 g/m²",
+  "<1>Težina</1>245 g/m²",
+  "<1>Tömeg</1>245 g/m²",
+  "<1>Peso</1>245 g/m²",
+  "<1>Gewicht</1>245 g/m²"
+ ],
+ "2169": [
+  "<1>Teža</1>260 g/m²",
+  "<1>Težina</1>260 g/m²",
+  "<1>Tömeg</1>260 g/m²",
+  "<1>Peso</1>260 g/m²",
+  "<1>Gewicht</1>260 g/m²"
+ ],
+ "2176": [
+  "<1>Teža</1>200 g/m²",
+  "<1>Težina</1>200 g/m²",
+  "<1>Tömeg</1>200 g/m²",
+  "<1>Peso</1>200 g/m²",
+  "<1>Gewicht</1>200 g/m²"
+ ],
+ "2154": [
+  "Industrija",
+  "Industrija",
+  "Ipar",
+  "Industria",
+  "Industrie"
+ ],
+ "2158": [
+  "Zdravstvo",
+  "Zdravstvo",
+  "Egészségügy",
+  "Sanità",
+  "Gesundheitswesen"
+ ],
+ "2160": [
+  "60 % bombaž / 40 % poliester",
+  "60 % pamuk / 40 % poliester",
+  "60% pamut / 40% poliészter",
+  "60% cotone / 40% poliestere",
+  "60 % Baumwolle / 40 % Polyester"
+ ],
+ "2165": [
+  "Gostinstvo",
+  "Ugostiteljstvo",
+  "Vendéglátás",
+  "Ristorazione",
+  "Gastronomie"
+ ],
+ "2170": [
+  "34 % bombaž / 63 % poliester / 3 % XLA",
+  "34 % pamuk / 63 % poliester / 3 % XLA",
+  "34% pamut / 63% poliészter / 3% XLA",
+  "34% cotone / 63% poliestere / 3% XLA",
+  "34 % Baumwolle / 63 % Polyester / 3 % XLA"
+ ],
+ "2172": [
+  "Logistika",
+  "Logistika",
+  "Logisztika",
+  "Logistica",
+  "Logistik"
+ ],
+ "2173": [
+  "Kombinezoni in hlače s prsnikom",
+  "Kombinezoni i hlače s prsnikom",
+  "Overallok és kantáros nadrágok",
+  "Tute e salopette",
+  "Overalls und Latzhosen"
+ ],
+ "2174": [
+  "34 % bombaž / 62 % poliester / 4 % EOL",
+  "34 % pamuk / 62 % poliester / 4 % EOL",
+  "34% pamut / 62% poliészter / 4% EOL",
+  "34% cotone / 62% poliestere / 4% EOL",
+  "34 % Baumwolle / 62 % Polyester / 4 % EOL"
+ ],
+ "2175": [
+  "34 % bombaž / 62 % poliester / 4 % XLA",
+  "34 % pamuk / 62 % poliester / 4 % XLA",
+  "34% pamut / 62% poliészter / 4% XLA",
+  "34% cotone / 62% poliestere / 4% XLA",
+  "34 % Baumwolle / 62 % Polyester / 4 % XLA"
+ ],
+ "2177": [
+  "Razpoložljivost",
+  "Dostupnost",
+  "Elérhetőség",
+  "Disponibilità",
+  "Verfügbarkeit"
+ ],
+ "2178": [
+  "Ali jo dobim v drugi barvi?",
+  "Mogu li je dobiti u drugoj boji?",
+  "Kapható más színben is?",
+  "Posso averlo in un altro colore?",
+  "Erhalte ich ihn auch in einer anderen Farbe?"
+ ],
+ "2179": [
+  "Ali lahko tkanino vidim pred naročilom?",
+  "Mogu li vidjeti tkaninu prije narudžbe?",
+  "Láthatom a szövetet rendelés előtt?",
+  "Posso vedere il tessuto prima di ordinare?",
+  "Kann ich den Stoff vor der Bestellung ansehen?"
+ ],
+ "2180": [
+  "Barve na zaslonu se lahko nekoliko razlikujejo od tkanine. Pred naročilom zahtevajte vzorec.",
+  "Boje na zaslonu mogu se malo razlikovati od tkanine. Prije narudžbe zatražite uzorak.",
+  "A képernyőn látható színek kissé eltérhetnek a szövettől. Rendelés előtt kérjen mintát.",
+  "I colori sullo schermo possono differire leggermente dal tessuto. Richiedi un campione prima di ordinare.",
+  "Farben am Bildschirm können leicht vom Stoff abweichen. Fordern Sie vor der Bestellung ein Muster an."
+ ],
+ "2181": [
+  "Podrobnosti in nega",
+  "Detalji i njega",
+  "Részletek és ápolás",
+  "Dettagli e cura",
+  "Details und Pflege"
+ ],
+ "2182": [
+  "Dokumenti",
+  "Dokumenti",
+  "Dokumentumok",
+  "Documenti",
+  "Dokumente"
+ ],
+ "2183": [
+  "Barvanje",
+  "Bojenje",
+  "Festés",
+  "Tintura",
+  "Färben"
+ ],
+ "2184": [
+  "Lice",
+  "Lice",
+  "Színoldal",
+  "Dritto",
+  "Vorderseite"
+ ],
+ "2185": [
+  "Hoteli",
+  "Hoteli",
+  "Szállodák",
+  "Hotel",
+  "Hotels"
+ ],
+ "2186": [
+  "Likanje, srednje 150 °C",
+  "Glačanje, srednje 150 °C",
+  "Vasalás, közepes, 150 °C",
+  "Stiratura, media 150 °C",
+  "Bügeln, mittel 150 °C"
+ ],
+ "2187": [
+  "Manj",
+  "Manje",
+  "Kevesebb",
+  "Meno",
+  "Weniger"
+ ],
+ "2188": [
+  "Izdelava po naročilu, ni na zalogi",
+  "Izrada po narudžbi, nije na skladištu",
+  "Egyedi gyártás, nincs raktáron",
+  "Su ordinazione, non a magazzino",
+  "Auf Bestellung, nicht auf Lager"
+ ],
+ "2189": [
+  "Meter",
+  "Metar",
+  "Méter",
+  "Metro",
+  "Meter"
+ ],
+ "2190": [
+  "Več",
+  "Više",
+  "Több",
+  "Altro",
+  "Mehr"
+ ],
+ "2191": [
+  "Giblje z vami",
+  "Kreće se s vama",
+  "Együtt mozog Önnel",
+  "Si muove con te",
+  "Bewegt sich mit Ihnen"
+ ],
+ "2192": [
+  "Novo",
+  "Novo",
+  "Új",
+  "Novità",
+  "Neu"
+ ],
+ "2193": [
+  "Certifikat OEKO-TEX®",
+  "OEKO-TEX® certifikat",
+  "OEKO-TEX® tanúsítvány",
+  "Certificato OEKO-TEX®",
+  "OEKO-TEX®-Zertifikat"
+ ],
+ "2194": [
+  "Odpri PDF",
+  "Otvori PDF",
+  "PDF megnyitása",
+  "Apri PDF",
+  "PDF öffnen"
+ ],
+ "2195": [
+  "PDF, 1 stran · vsi rezultati testov",
+  "PDF, 1 stranica · svi rezultati testiranja",
+  "PDF, 1 oldal · minden vizsgálati eredmény",
+  "PDF, 1 pagina · tutti i risultati dei test",
+  "PDF, 1 Seite · alle Prüfergebnisse"
+ ],
+ "2196": [
+  "Fotografija 1, lice",
+  "Fotografija 1, lice",
+  "1. fotó, színoldal",
+  "Foto 1, dritto",
+  "Foto 1, Vorderseite"
+ ],
+ "2197": [
+  "Fotografije",
+  "Fotografije",
+  "Fotók",
+  "Foto",
+  "Fotos"
+ ],
+ "2198": [
+  "Količina, dobavni rok in količinske cene na zahtevo",
+  "Količina, rok isporuke i količinske cijene na upit",
+  "Mennyiség, szállítási határidő és mennyiségi árak kérésre",
+  "Quantità, tempi di consegna e prezzi per quantità su richiesta",
+  "Menge, Lieferzeit und Mengenpreise auf Anfrage"
+ ],
+ "2199": [
+  "Zahtevajte naročilo",
+  "Zatražite narudžbu",
+  "Rendelés kérése",
+  "Richiedi ordine",
+  "Bestellung anfragen"
+ ],
+ "2200": [
+  "Podobne tkanine z zaloge",
+  "Slične tkanine sa skladišta",
+  "Hasonló raktári szövetek",
+  "Tessuti simili a magazzino",
+  "Ähnliche Stoffe auf Lager"
+ ]
+}

@@ -1,0 +1,891 @@
+{
+"2336": [
+"Bianco<1>{N}</1>",
+"Bianco<1>{N}</1>",
+"Bianco<1>{N}</1>",
+"Bianco<1>{N}</1>",
+"Bianco<1>{N}</1>"
+],
+"2338": [
+"Deep Grey<1>{N}</1>",
+"Deep Grey<1>{N}</1>",
+"Deep Grey<1>{N}</1>",
+"Deep Grey<1>{N}</1>",
+"Deep Grey<1>{N}</1>"
+],
+"2342": [
+"Indigo Blue<1>{N}</1>",
+"Indigo Blue<1>{N}</1>",
+"Indigo Blue<1>{N}</1>",
+"Indigo Blue<1>{N}</1>",
+"Indigo Blue<1>{N}</1>"
+],
+"2343": [
+"Mole Grey<1>{N}</1>",
+"Mole Grey<1>{N}</1>",
+"Mole Grey<1>{N}</1>",
+"Mole Grey<1>{N}</1>",
+"Mole Grey<1>{N}</1>"
+],
+"2344": [
+"Negro<1>{N}</1>",
+"Negro<1>{N}</1>",
+"Negro<1>{N}</1>",
+"Negro<1>{N}</1>",
+"Negro<1>{N}</1>"
+],
+"2349": [
+"Pebble Grey<1>{N}</1>",
+"Pebble Grey<1>{N}</1>",
+"Pebble Grey<1>{N}</1>",
+"Pebble Grey<1>{N}</1>",
+"Pebble Grey<1>{N}</1>"
+],
+"2350": [
+"Polycotton 35/65",
+"Polycotton 35/65",
+"Polycotton 35/65",
+"Polycotton 35/65",
+"Polycotton 35/65"
+],
+"2351": [
+"Polycotton 50/50",
+"Polycotton 50/50",
+"Polycotton 50/50",
+"Polycotton 50/50",
+"Polycotton 50/50"
+],
+"2352": [
+"Polycotton 60/40",
+"Polycotton 60/40",
+"Polycotton 60/40",
+"Polycotton 60/40",
+"Polycotton 60/40"
+],
+"2356": [
+"Royal Blue<1>{N}</1>",
+"Royal Blue<1>{N}</1>",
+"Royal Blue<1>{N}</1>",
+"Royal Blue<1>{N}</1>",
+"Royal Blue<1>{N}</1>"
+],
+"2357": [
+"Sailor Blue<1> </1>",
+"Sailor Blue<1> </1>",
+"Sailor Blue<1> </1>",
+"Sailor Blue<1> </1>",
+"Sailor Blue<1> </1>"
+],
+"2358": [
+"Sand<1>{N}</1>",
+"Sand<1>{N}</1>",
+"Sand<1>{N}</1>",
+"Sand<1>{N}</1>",
+"Sand<1>{N}</1>"
+],
+"2363": [
+"Yankee Blue<1>{N}</1>",
+"Yankee Blue<1>{N}</1>",
+"Yankee Blue<1>{N}</1>",
+"Yankee Blue<1>{N}</1>",
+"Yankee Blue<1>{N}</1>"
+],
+"2328": [
+"<1>03</1><2>Odpremo z zaloge</2>Prevzem v Trzinu ali pošiljka z GLS ali DPD.",
+"<1>03</1><2>Otpremamo sa skladišta</2>Preuzimanje u Trzinu ili dostava putem GLS-a ili DPD-a.",
+"<1>03</1><2>Raktárról szállítunk</2>Átvétel Trzinben, vagy szállítás GLS-szel vagy DPD-vel.",
+"<1>03</1><2>Spediamo dal magazzino</2>Ritiro a Trzin o spedizione con GLS o DPD.",
+"<1>03</1><2>Versand ab Lager</2>Abholung in Trzin oder Zustellung mit GLS oder DPD."
+],
+"2329": [
+"Akcija je veljala do 30. 11. {N}. Za aktualne cene in zalogo nam pišite.",
+"Akcija je trajala do 30. 11. {N}. Za aktualne cijene i zalihe obratite nam se.",
+"Az akció {N}. 11. 30-ig tartott. Az aktuális árakért és készletért kérjük, írjon nekünk.",
+"La promozione è valida fino al 30/11/{N}. Per prezzi e disponibilità aggiornati, scriveteci.",
+"Die Aktion lief bis 30.11.{N}. Aktuelle Preise und Lagerbestände erfragen Sie bitte bei uns."
+],
+"2330": [
+"Akcija se izteče čez",
+"Akcija završava za",
+"Az akció lejár:",
+"La promozione termina tra",
+"Die Aktion endet in"
+],
+"2331": [
+"Akcijska<1/>cena",
+"Akcijska<1/>cijena",
+"Akciós<1/>ár",
+"Prezzo<1/>promo",
+"Aktions-<1/>preis"
+],
+"2332": [
+"Akcijske cene veljajo samo za navedene barve, v EUR na tekoči meter, brez DDV. Barve na zaslonu so informativne, na željo pošljemo vzorec.",
+"Akcijske cijene vrijede samo za navedene boje, u EUR po tekućem metru, bez PDV-a. Boje na zaslonu su informativne, na zahtjev šaljemo uzorak.",
+"Az akciós árak csak a megjelölt színekre vonatkoznak, EUR/folyóméter, áfa nélkül. A képernyőn látható színek tájékoztató jellegűek, kérésre mintát küldünk.",
+"I prezzi promozionali valgono solo per i colori indicati, in EUR al metro lineare, IVA esclusa. I colori a schermo sono indicativi; su richiesta inviamo un campione.",
+"Die Aktionspreise gelten nur für die angeführten Farben, in EUR pro Laufmeter, exkl. USt. Die Farben am Bildschirm sind unverbindlich, auf Wunsch senden wir Ihnen ein Muster."
+],
+"2333": [
+"Akcijske tkanine<1>6 ARTIKLOV</1>",
+"Tkanine u akciji<1>6 ARTIKALA</1>",
+"Akciós szövetek<1>6 CIKK</1>",
+"Tessuti in promozione<1>6 ARTICOLI</1>",
+"Aktionsstoffe<1>6 ARTIKEL</1>"
+],
+"2334": [
+"Barve v akciji",
+"Boje u akciji",
+"Akciós színek",
+"Colori in promozione",
+"Farben in der Aktion"
+],
+"2335": [
+"Barvna karta →",
+"Karta boja →",
+"Színkártya →",
+"Cartella colori →",
+"Farbkarte →"
+],
+"2337": [
+"Cena",
+"Cijena",
+"Ár",
+"Prezzo",
+"Preis"
+],
+"2339": [
+"Elastična",
+"Elastična",
+"Rugalmas",
+"Elastico",
+"Elastisch"
+],
+"2340": [
+"Elastične <1>2</1>",
+"Elastične <1>2</1>",
+"Rugalmas <1>2</1>",
+"Elastici <1>2</1>",
+"Elastisch <1>2</1>"
+],
+"2341": [
+"Filter",
+"Filtar",
+"Szűrő",
+"Filtro",
+"Filter"
+],
+"2345": [
+"Novembrska akcija Maximo Tekstil: 6 tkanin za delovna oblačila z zaloge v Trzinu, do −32 %, že od 1,99 € na tekoči meter. Velja do 30. 11. {N}.",
+"Akcija Maximo Tekstil u studenome: 6 tkanina za radnu odjeću sa skladišta u Trzinu, do −32 %, već od 1,99 € po tekućem metru. Vrijedi do 30. 11. {N}.",
+"A Maximo Tekstil novemberi akciója: 6 munkaruha-szövet a trzini raktárról, akár −32 %, már 1,99 €/folyóméter árról. {N}. 11. 30-ig érvényes.",
+"Promozione di novembre Maximo Tekstil: 6 tessuti per abbigliamento da lavoro a magazzino a Trzin, fino a −32 %, da 1,99 € al metro lineare. Valida fino al 30/11/{N}.",
+"Novemberaktion von Maximo Tekstil: 6 Stoffe für Arbeitskleidung ab Lager Trzin, bis zu −32 %, schon ab 1,99 € pro Laufmeter. Gültig bis 30.11.{N}."
+],
+"2346": [
+"Novembrska akcija je zaključena.",
+"Akcija iz studenoga je završena.",
+"A novemberi akció véget ért.",
+"La promozione di novembre è terminata.",
+"Die Novemberaktion ist beendet."
+],
+"2347": [
+"Novembrska akcija · tkanine z zaloge",
+"Akcija u studenome · tkanine sa skladišta",
+"Novemberi akció · raktári szövetek",
+"Promozione di novembre · tessuti a magazzino",
+"Novemberaktion · Stoffe ab Lager"
+],
+"2348": [
+"Novembrska akcija: do −32 % na tkanine | Maximo Tekstil",
+"Akcija u studenome: do −32 % na tkanine | Maximo Tekstil",
+"Novemberi akció: akár −32 % a szövetekre | Maximo Tekstil",
+"Promozione di novembre: fino a −32 % sui tessuti | Maximo Tekstil",
+"Novemberaktion: bis zu −32 % auf Stoffe | Maximo Tekstil"
+],
+"2353": [
+"Polycotton <1>3</1>",
+"Polycotton <1>3</1>",
+"Poliészter-pamut <1>3</1>",
+"Polycotton <1>3</1>",
+"Polycotton <1>3</1>"
+],
+"2354": [
+"Popust do",
+"Popust do",
+"Kedvezmény akár",
+"Sconto fino a",
+"Rabatt bis"
+],
+"2355": [
+"Povpraši",
+"Upit",
+"Ajánlatkérés",
+"Richiedi",
+"Anfragen"
+],
+"2359": [
+"Tkanina",
+"Tkanina",
+"Szövet",
+"Tessuto",
+"Stoff"
+],
+"2360": [
+"Tkanine za delovna oblačila po akcijskih cenah.",
+"Tkanine za radnu odjeću po akcijskim cijenama.",
+"Munkaruha-szövetek akciós áron.",
+"Tessuti per abbigliamento da lavoro a prezzi promozionali.",
+"Stoffe für Arbeitskleidung zu Aktionspreisen."
+],
+"2361": [
+"Velja do <1>30. 11. {N}</1> oziroma do razprodaje.",
+"Vrijedi do <1>30. 11. {N}</1> odnosno do rasprodaje zaliha.",
+"Érvényes <1>{N}. 11. 30-ig</1>, illetve a készlet erejéig.",
+"Valida fino al <1>30/11/{N}</1> o fino a esaurimento scorte.",
+"Gültig bis <1>30.11.{N}</1> bzw. solange der Vorrat reicht."
+],
+"2362": [
+"Vse <1>6</1>",
+"Svih <1>6</1>",
+"Mind a <1>6</1>",
+"Tutti e <1>6</1>",
+"Alle <1>6</1>"
+],
+"2364": [
+"dni",
+"dana",
+"nap",
+"giorni",
+"Tage"
+],
+"2365": [
+"minut",
+"minuta",
+"perc",
+"minuti",
+"Minuten"
+],
+"2366": [
+"na tm, brez DDV",
+"po tm, bez PDV-a",
+"fm, áfa nélkül",
+"al ml, IVA esclusa",
+"pro lfm, exkl. USt."
+],
+"2367": [
+"prej",
+"prije",
+"előtte",
+"prima",
+"vorher"
+],
+"2368": [
+"ur",
+"sati",
+"óra",
+"ore",
+"Stunden"
+],
+"2369": [
+"Pri delovnih oblačilih redko potrebujete 1000D na celotnem kosu. Običajna receptura je udobno bombažno ali polycotton telo s 500D ojačitvami CORDURA® tam, kjer se oblačilo najbolj obrabi: na kolenih, zadnjici in zavihkih. Naš zalogovni artikel <1>{F}</1> (500D, 200 g/m²) je prav takšna tkanina za ojačitve; <2>{F}</2> pa meša 50 % bombaža s 50 % 500D CORDURA® za zelo odporno tkanino, ki je še vedno udobna za nošenje.",
+"Na radnoj odjeći rijetko je potrebno 1000D na cijelom komadu. Uobičajeno rješenje je udobno pamučno ili polycotton tijelo s 500D CORDURA® ojačanjima tamo gdje se odjeća najviše haba: na koljenima, sjedalu i manžetama. Naš artikl sa skladišta <1>{F}</1> (500D, 200 g/m²) upravo je takva tkanina za ojačanja; <2>{F}</2> miješa 50 % pamuka s 50 % 500D CORDURA® za vrlo otpornu tkaninu koja je i dalje ugodna za nošenje.",
+"Munkaruházatban ritkán van szükség 1000D-re a teljes ruhadarabon. A szokásos megoldás egy kényelmes pamut vagy poliészter-pamut alapanyag 500D CORDURA® betétekkel ott, ahol a ruha valójában kopik: a térdnél, az ülepnél és a szárvégeknél. Raktári <1>{F}</1> cikkünk (500D, 200 g/m²) pontosan ilyen megerősítő szövet; az <2>{F}</2> 50 % pamutot kever 50 % 500D CORDURA®-val, így strapabíró, mégis kényelmesen viselhető szövetet kapunk.",
+"Nell'abbigliamento da lavoro raramente serve il 1000D su tutto il capo. La soluzione abituale è un corpo comodo in cotone o polycotton con rinforzi in CORDURA® 500D dove il capo si consuma davvero: ginocchia, fondo e polsini. Il nostro articolo a magazzino <1>{F}</1> (500D, 200 g/m²) è proprio questo tessuto per rinforzi; <2>{F}</2> unisce 50 % cotone e 50 % CORDURA® 500D per un tessuto resistentissimo ma comodo da indossare.",
+"Bei Arbeitskleidung braucht man selten 1000D am ganzen Kleidungsstück. Üblich ist ein bequemer Baumwoll- oder Polycotton-Grundstoff mit 500D-CORDURA®-Verstärkungen dort, wo das Kleidungsstück tatsächlich verschleißt: an Knien, Gesäß und Saum. Unser Lagerartikel <1>{F}</1> (500D, 200 g/m²) ist genau dieser Verstärkungsstoff; <2>{F}</2> mischt 50 % Baumwolle mit 50 % 500D-CORDURA® zu einem strapazierfähigen Stoff, der dennoch angenehm zu tragen ist."
+],
+"2370": [
+"Oglejte si naših 26 artiklov CORDURA® →",
+"Pogledajte naših 26 artikala CORDURA® →",
+"Tekintse meg 26 CORDURA® cikkünket →",
+"Scoprite i nostri 26 articoli CORDURA® →",
+"Unsere 26 CORDURA®-Artikel ansehen →"
+],
+"2371": [
+"Od 170 do 360 g/m², 27 tkanin, 100 barv.",
+"Od 170 do 360 g/m², 27 tkanina, 100 boja.",
+"170–360 g/m², 27 szövet, 100 szín.",
+"Da 170 a 360 g/m², 27 tessuti, 100 colori.",
+"170 bis 360 g/m², 27 Stoffe, 100 Farben."
+],
+"2372": [
+"27 tkanin, 100 barv, testirano po OEKO-TEX®.",
+"27 tkanina, 100 boja, testirano prema OEKO-TEX®.",
+"27 szövet, 100 szín, OEKO-TEX® tanúsítvánnyal.",
+"27 tessuti, 100 colori, testati OEKO-TEX®.",
+"27 Stoffe, 100 Farben, OEKO-TEX®-geprüft."
+],
+"2373": [
+"27 tkanin v 100 barvah, pripravljenih za odpremo.",
+"27 tkanina u 100 boja, spremnih za isporuku.",
+"27 szövet 100 színben, azonnal szállítható.",
+"27 tessuti in 100 colori, pronti per la spedizione.",
+"27 Stoffe in 100 Farben, versandbereit."
+],
+"2374": [
+"Vzorec modrega kepra z žigosanimi robovi",
+"Uzorak mornarskoplavog keper tkanja s cik-cak obrubljenim rubovima",
+"Mintadarab sötétkék twillből, cikkcakkvágott szélekkel",
+"Campione di twill blu navy con bordi dentellati",
+"Musterstück aus marineblauem Twill mit Zackenkanten"
+],
+"2375": [
+"Pišite prodaji na +386 40 855 805",
+"Pišite prodaji na +386 40 855 805",
+"Írjon az értékesítésnek: +386 40 855 805",
+"Scrivete alle vendite al +386 40 855 805",
+"Schreiben Sie dem Vertrieb unter +386 40 855 805"
+],
+"2376": [
+"Vzorci po pošti: kos tkanine in njen tehnični list.",
+"Uzorci poštom: komad tkanine i njezin tehnički list.",
+"Minták postán: egy darab a szövetből és a műszaki adatlapja.",
+"Campioni per posta: un ritaglio del tessuto e la relativa scheda tecnica.",
+"Muster per Post: ein Stoffabschnitt samt technischem Datenblatt."
+],
+"2377": [
+"Pošlji povpraševanje →",
+"Pošaljite upit →",
+"Kérés küldése →",
+"Invia la richiesta →",
+"Anfrage senden →"
+],
+"2378": [
+"Vaše povpraševanje bo poslano na narocila@maximo-tekstil.com. Odgovorimo običajno isti ali naslednji delovni dan. Na tej spletni strani se nič ne shranjuje. Oglejte si našo <1>politiko zasebnosti</1>.",
+"Vaš upit šalje se na narocila@maximo-tekstil.com. Odgovaramo obično isti ili sljedeći radni dan. Na ovoj web-stranici ništa se ne pohranjuje. Pogledajte našu <1>politiku privatnosti</1>.",
+"Kérése a narocila@maximo-tekstil.com címre érkezik. Általában még aznap vagy a következő munkanapon válaszolunk. Ezen a weboldalon semmit nem tárolunk. Lásd <1>adatvédelmi irányelveinket</1>.",
+"La vostra richiesta arriva a narocila@maximo-tekstil.com. Di solito rispondiamo lo stesso giorno o il giorno lavorativo successivo. Su questo sito non viene memorizzato nulla. Consultate la nostra <1>informativa sulla privacy</1>.",
+"Ihre Anfrage geht an narocila@maximo-tekstil.com. Wir antworten in der Regel am selben oder am nächsten Werktag. Auf dieser Website wird nichts gespeichert. Siehe unsere <1>Datenschutzerklärung</1>."
+],
+"2379": [
+"100 % 500D CORDURA®, odsevno oranžna",
+"100 % 500D CORDURA®, reflektirajuća narančasta",
+"100 % 500D CORDURA®, jól láthatósági narancssárga",
+"100% CORDURA® 500D, arancione alta visibilità",
+"100 % 500D-CORDURA®, Warnorange"
+],
+"2380": [
+"100 % 500D CORDURA®, odsevno rumena",
+"100 % 500D CORDURA®, reflektirajuća žuta",
+"100 % 500D CORDURA®, jól láthatósági sárga",
+"100% CORDURA® 500D, giallo alta visibilità",
+"100 % 500D-CORDURA®, Warngelb"
+],
+"2381": [
+"100 % CORDURA® · 200 g/m² · Platno 1/1 · 152 cm",
+"100 % CORDURA® · 200 g/m² · Platno 1/1 · 152 cm",
+"100 % CORDURA® · 200 g/m² · Vászonkötés 1/1 · 152 cm",
+"100% CORDURA® · 200 g/m² · Tela 1/1 · 152 cm",
+"100 % CORDURA® · 200 g/m² · Leinwandbindung 1/1 · 152 cm"
+],
+"2382": [
+"180 do 485 g/m²",
+"180 do 485 g/m²",
+"180–485 g/m²",
+"Da 180 a 485 g/m²",
+"180 bis 485 g/m²"
+],
+"2383": [
+"26 najlonskih tkanin CORDURA® od 180 do 485 g/m², v prejah 500D in 1000D. Vezave platno, ripstop, kepr, dobby in canvas, z različicami s PU premazom, odsevnimi, aramidnimi, elastičnimi in vojaškimi. Dve kakovosti sta na zalogi v Trzinu, ostale tkamo po naročilu.",
+"26 najlonskih tkanina CORDURA® od 180 do 485 g/m², u pređama 500D i 1000D. Vezovi platno, ripstop, keper, dobby i canvas, s inačicama s PU premazom, reflektirajućim, aramidnim, elastičnim i vojnim. Dvije kvalitete su na skladištu u Trzinu, ostale tkamo po narudžbi.",
+"26 nejlon CORDURA® szövet 180–485 g/m² között, 500D és 1000D fonalból. Vászon-, ripstop-, twill-, dobby- és canvas kötésben, PU-bevonatos, jól láthatósági, aramid, nyúlós és katonai változatokban. Két minőség raktáron van Trzinben, a többit megrendelésre szőjük.",
+"26 tessuti in nylon CORDURA® da 180 a 485 g/m², in filato 500D e 1000D. Armature tela, ripstop, twill, dobby e canvas, con versioni spalmate PU, alta visibilità, aramidiche, elasticizzate e militari. Due qualità sono a magazzino a Trzin, le altre vengono tessute su ordinazione.",
+"26 CORDURA®-Nylongewebe von 180 bis 485 g/m², in 500D- und 1000D-Garn. Leinwand-, Ripstop-, Köper-, Dobby- und Canvasbindungen, mit PU-beschichteten, Warnschutz-, Aramid-, Stretch- und Militärvarianten. Zwei Qualitäten sind in Trzin auf Lager, die übrigen werden auf Bestellung gewebt."
+],
+"2384": [
+"26<1>artiklov</1>",
+"26<1>artikala</1>",
+"26<1>cikk</1>",
+"26<1>articoli</1>",
+"26<1>Artikel</1>"
+],
+"2385": [
+"2<1>na zalogi</1>",
+"2<1>na skladištu</1>",
+"2<1>raktáron</1>",
+"2<1>in magazzino</1>",
+"2<1>auf Lager</1>"
+],
+"2386": [
+"50 % bombaž / 50 % 500D CORDURA®",
+"50 % pamuk / 50 % 500D CORDURA®",
+"50 % pamut / 50 % 500D CORDURA®",
+"50% cotone / 50% CORDURA® 500D",
+"50 % Baumwolle / 50 % 500D-CORDURA®"
+],
+"2387": [
+"50 % bombaž / 50 % CORDURA® · 260 g/m² · Platno 1/1 · 152 cm",
+"50 % pamuk / 50 % CORDURA® · 260 g/m² · Platno 1/1 · 152 cm",
+"50 % pamut / 50 % CORDURA® · 260 g/m² · Vászonkötés 1/1 · 152 cm",
+"50% cotone / 50% CORDURA® · 260 g/m² · Tela 1/1 · 152 cm",
+"50 % Baumwolle / 50 % CORDURA® · 260 g/m² · Leinwandbindung 1/1 · 152 cm"
+],
+"2388": [
+"500D ali 1000D?",
+"500D ili 1000D?",
+"500D vagy 1000D?",
+"500D o 1000D?",
+"500D oder 1000D?"
+],
+"2389": [
+"60 % 500D CORDURA® / 40 % para-aramid",
+"60 % 500D CORDURA® / 40 % para-aramid",
+"60 % 500D CORDURA® / 40 % para-aramid",
+"60% CORDURA® 500D / 40% para-aramide",
+"60 % 500D-CORDURA® / 40 % Para-Aramid"
+],
+"2390": [
+"86 % 500D CORDURA® / 14 % meta-aramid",
+"86 % 500D CORDURA® / 14 % meta-aramid",
+"86 % 500D CORDURA® / 14 % meta-aramid",
+"86% CORDURA® 500D / 14% meta-aramide",
+"86 % 500D-CORDURA® / 14 % Meta-Aramid"
+],
+"2391": [
+"99 % 500D CORDURA® / 1 % antistatik",
+"99 % 500D CORDURA® / 1 % antistatik",
+"99 % 500D CORDURA® / 1 % antisztatikus szál",
+"99% CORDURA® 500D / 1% antistatico",
+"99 % 500D-CORDURA® / 1 % Antistatik"
+],
+"2392": [
+"<1>10</1>CORDURA® osnovna <2>200–485 g/m²</2>",
+"<1>10</1>CORDURA® osnovna <2>200–485 g/m²</2>",
+"<1>10</1>CORDURA® alap <2>200–485 g/m²</2>",
+"<1>10</1>CORDURA® base <2>200–485 g/m²</2>",
+"<1>10</1>CORDURA® Basis <2>200–485 g/m²</2>"
+],
+"2393": [
+"<1>3</1>CORDURA® s PU premazom <2>210–335 g/m²</2>",
+"<1>3</1>CORDURA® s PU premazom <2>210–335 g/m²</2>",
+"<1>3</1>CORDURA® PU-bevonattal <2>210–335 g/m²</2>",
+"<1>3</1>CORDURA® spalmato PU <2>210–335 g/m²</2>",
+"<1>3</1>CORDURA® mit PU-Beschichtung <2>210–335 g/m²</2>"
+],
+"2394": [
+"<1>5</1>CORDURA® za vojsko <2>230–360 g/m²</2>",
+"<1>5</1>CORDURA® za vojsku <2>230–360 g/m²</2>",
+"<1>5</1>CORDURA® katonai célra <2>230–360 g/m²</2>",
+"<1>5</1>CORDURA® per uso militare <2>230–360 g/m²</2>",
+"<1>5</1>CORDURA® für das Militär <2>230–360 g/m²</2>"
+],
+"2395": [
+"<1>8</1>CORDURA® posebna <2>180–260 g/m²</2>",
+"<1>8</1>CORDURA® posebna <2>180–260 g/m²</2>",
+"<1>8</1>CORDURA® speciális <2>180–260 g/m²</2>",
+"<1>8</1>CORDURA® speciale <2>180–260 g/m²</2>",
+"<1>8</1>CORDURA® Spezial <2>180–260 g/m²</2>"
+],
+"2396": [
+"Tkanine <1>CORDURA®</1> za delovna oblačila in opremo",
+"Tkanine <1>CORDURA®</1> za radnu odjeću i opremu",
+"<1>CORDURA®</1> szövetek munkaruhákhoz és felszerelésekhez",
+"Tessuti <1>CORDURA®</1> per abbigliamento da lavoro e attrezzature",
+"<1>CORDURA®</1>-Stoffe für Arbeitskleidung und Ausrüstung"
+],
+"2397": [
+"Odporne proti obrabi in trganju, kjer delo uničuje oblačila.",
+"Otporne na habanje i kidanje tamo gdje rad uništava odjeću.",
+"Kopás- és szakadásálló ott, ahol a munka tönkreteszi a ruhát.",
+"Resistenti all'abrasione e allo strappo dove il lavoro consuma gli indumenti.",
+"Abrieb- und reißfest dort, wo die Arbeit Kleidung verschleißt."
+],
+"2398": [
+"Vsi artikli<1>26</1>",
+"Svi artikli<1>26</1>",
+"Minden cikk<1>26</1>",
+"Tutti gli articoli<1>26</1>",
+"Alle Artikel<1>26</1>"
+],
+"2399": [
+"Antistatična delovna oblačila in ojačitve",
+"Antistatična radna odjeća i ojačanja",
+"Antisztatikus munkaruhák és megerősítések",
+"Abbigliamento da lavoro antistatico e rinforzi",
+"Antistatische Arbeitskleidung und Verstärkungen"
+],
+"2400": [
+"Anti­statična",
+"Anti­statična",
+"Anti­sztatikus",
+"Anti­statico",
+"Anti­statisch"
+],
+"2401": [
+"Vse, kar mora biti močno in se ne sme prerabiti: ojačitve kolen, zadnjice in robov na delovnih hlačah, žepi za tulce in orodje, naramnice in komolčne ojačitve na jopičih, nahrbtniki, torbe za orodje in potovalne torbe, pasovi in torbice, taktični jopiči in oprema za policijo, vojsko in varovanje, gozdarska in vrtna oblačila, motoristična oblačila, gamaše in zgornji deli delovnih in planinskih čevljev.",
+"Sve što mora biti čvrsto i ne smije se proderati: ojačanja koljena, sjedala i porubova na radnim hlačama, džepovi za futrole i alat, ojačanja za laktove i ramena na jaknama, ruksaci, torbe za alat i putne torbe, remeni i futrole, taktički prsluci i oprema za policiju, vojsku i osiguranje, šumarska i vrtna odjeća, motociklistička odjeća, kamašne i gornji dijelovi radne i planinarske obuće.",
+"Minden, aminek erősnek kell lennie és nem szabad átkopnia: térd-, ülep- és szegélymegerősítések munkanadrágokon, tok- és szerszámzsebek, könyök- és vállbetétek kabátokon, hátizsákok, szerszámos- és utazótáskák, övek és tokok, taktikai mellények és felszerelések rendőrség, hadsereg és biztonsági szolgálatok számára, erdészeti és kerti ruházat, motoros ruházat, lábszárvédők, valamint munka- és túracipők felsőrésze.",
+"Tutto ciò che deve essere resistente e non consumarsi: rinforzi a ginocchia, fondo e orlo dei pantaloni da lavoro, tasche per fondine e utensili, rinforzi per gomiti e spalle sulle giacche, zaini, borse portautensili e da viaggio, cinture e marsupi, giubbotti tattici e attrezzature per polizia, esercito e sicurezza, abbigliamento forestale e da giardinaggio, abbigliamento per motociclisti, ghette e tomaie di scarpe da lavoro e da trekking.",
+"Alles, was stark sein muss und nicht durchscheuern darf: Verstärkungen an Knie, Gesäß und Saum von Arbeitshosen, Holster- und Werkzeugtaschen, Ellbogen- und Schulterpartien an Jacken, Rucksäcke, Werkzeug- und Reisetaschen, Gürtel und Taschen, taktische Westen und Ausrüstung für Polizei, Militär und Sicherheitsdienste, Forst- und Gartenbekleidung, Motorradbekleidung, Gamaschen sowie Obermaterial von Arbeits- und Wanderschuhen."
+],
+"2402": [
+"Aramid",
+"Aramid",
+"Aramid",
+"Aramidico",
+"Aramid"
+],
+"2403": [
+"Nahrbtniki, torbice, ovitki",
+"Ruksaci, futrole, navlake",
+"Hátizsákok, tokok, huzatok",
+"Zaini, marsupi, coperture",
+"Rucksäcke, Taschen, Planen"
+],
+"2404": [
+"Torbe in oprema<1>11</1>",
+"Torbe i oprema<1>11</1>",
+"Táskák és felszerelések<1>11</1>",
+"Borse e attrezzature<1>11</1>",
+"Taschen & Ausrüstung<1>11</1>"
+],
+"2405": [
+"Torbe, močne ojačitve za delovna oblačila",
+"Torbe, snažna ojačanja za radnu odjeću",
+"Táskák, nagy igénybevételű munkaruha-betétek",
+"Borse, pannelli per abbigliamento da lavoro intensivo",
+"Taschen, strapazierfähige Verstärkungen für Arbeitskleidung"
+],
+"2406": [
+"Osnovne, PU premazane, posebne in vojaške tkanine CORDURA®",
+"Osnovne, PU premazane, posebne i vojne tkanine CORDURA®",
+"Alap, PU-bevonatos, speciális és katonai CORDURA® szövetek",
+"Tessuti CORDURA® base, spalmati PU, speciali e militari",
+"CORDURA®-Stoffe: Basis, PU-beschichtet, Spezial und Militär"
+],
+"2407": [
+"Ustvarjene za mesta,<1/>kjer se oblačila obrabijo.",
+"Stvorene za mjesta<1/>gdje se odjeća haba.",
+"Ott kellenek, ahol<1/>a ruha elkopik.",
+"Pensati per i punti<1/>in cui gli indumenti si consumano.",
+"Gemacht für die Stellen,<1/>an denen Kleidung verschleißt."
+],
+"2408": [
+"Tkanine CORDURA®",
+"Tkanine CORDURA®",
+"CORDURA® szövetek",
+"Tessuti CORDURA®",
+"CORDURA®-Stoffe"
+],
+"2409": [
+"Tkanine CORDURA® podjetja Maximo Tekstil, licenčnega proizvajalca CORDURA®: 26 artiklov v 500D in 1000D, 180 do 485 g/m², platno, ripstop, kepr, dobby in canvas, z različicami s PU premazom, odsevnimi, aramidnimi in vojaškimi. Dve kakovosti na zalogi v Trzinu.",
+"Tkanine CORDURA® tvrtke Maximo Tekstil, licenciranog proizvođača CORDURA®: 26 artikala u 500D i 1000D, 180 do 485 g/m², platno, ripstop, keper, dobby i canvas, s inačicama s PU premazom, reflektirajućim, aramidnim i vojnim. Dvije kvalitete na skladištu u Trzinu.",
+"A Maximo Tekstil, licencelt CORDURA® gyártó CORDURA® szövetei: 26 cikk 500D és 1000D kivitelben, 180–485 g/m², vászon, ripstop, twill, dobby és canvas kötéssel, PU-bevonatos, jól láthatósági, aramid és katonai változatokban. Két minőség raktáron Trzinben.",
+"Tessuti CORDURA® di Maximo Tekstil, produttore con licenza CORDURA®: 26 articoli in 500D e 1000D, da 180 a 485 g/m², tela, ripstop, twill, dobby e canvas, con versioni spalmate PU, alta visibilità, aramidiche e militari. Due qualità a magazzino a Trzin.",
+"CORDURA®-Stoffe von Maximo Tekstil, lizenziertem CORDURA®-Hersteller: 26 Artikel in 500D und 1000D, 180 bis 485 g/m², Leinwand, Ripstop, Köper, Dobby und Canvas, mit PU-beschichteten, Warnschutz-, Aramid- und Militärvarianten. Zwei Qualitäten auf Lager in Trzin."
+],
+"2410": [
+"Tkanine CORDURA® | Maximo Tekstil",
+"Tkanine CORDURA® | Maximo Tekstil",
+"CORDURA® szövetek | Maximo Tekstil",
+"Tessuti CORDURA® | Maximo Tekstil",
+"CORDURA®-Stoffe | Maximo Tekstil"
+],
+"2411": [
+"Tkanine CORDURA® · Licenčni proizvajalec",
+"Tkanine CORDURA® · Licencirani proizvođač",
+"CORDURA® szövetek · Licencelt gyártó",
+"Tessuti CORDURA® · Produttore con licenza",
+"CORDURA®-Stoffe · Lizenzierter Hersteller"
+],
+"2412": [
+"CORDURA® je znamka trpežnih tkanin, v lasti podjetja INVISTA. Večina tkanin CORDURA® je stkanih iz visokotrdnostnega najlona 6.6. Znane so po tem, da se obrabi, trganju in drgnjenju upirajo precej dlje kot običajna tkanina za delovna oblačila.",
+"CORDURA® je marka izdržljivih tkanina u vlasništvu tvrtke INVISTA. Većina tkanina CORDURA® tka se od visokočvrstog najlona 6.6. Poznate su po tome što se habanju, kidanju i trenju opiru mnogo dulje od obične tkanine za radnu odjeću.",
+"A CORDURA® az INVISTA tulajdonában lévő, tartós szövetek márkája. A CORDURA® szövetek többsége nagy szakítószilárdságú 6.6-os nejlonból készül. Köztudottan sokkal tovább ellenállnak a kopásnak, szakadásnak és dörzsölődésnek, mint a hagyományos munkaruha-szövetek.",
+"CORDURA® è un marchio di tessuti resistenti, di proprietà di INVISTA. La maggior parte dei tessuti CORDURA® è tessuta in nylon 6.6 ad alta tenacità. Sono noti per resistere ad abrasione, strappi e sfregamenti molto più a lungo del normale tessuto per abbigliamento da lavoro.",
+"CORDURA® ist eine Marke für strapazierfähige Stoffe im Besitz von INVISTA. Die meisten CORDURA®-Stoffe werden aus hochfestem Nylon 6.6 gewebt. Sie sind dafür bekannt, Abrieb, Einreißen und Scheuern deutlich länger standzuhalten als gewöhnliche Arbeitskleidungsstoffe."
+],
+"2413": [
+"CORDURA® je registrirana blagovna znamka podjetja INVISTA.",
+"CORDURA® je registrirani zaštitni znak tvrtke INVISTA.",
+"A CORDURA® az INVISTA bejegyzett védjegye.",
+"CORDURA® è un marchio registrato di INVISTA.",
+"CORDURA® ist eine eingetragene Marke von INVISTA."
+],
+"2414": [
+"Ali lahko dobim tehnične liste in vzorce?",
+"Mogu li dobiti tehničke listove i uzorke?",
+"Kérhetek műszaki adatlapokat és mintákat?",
+"Posso ottenere le schede tecniche e i campioni?",
+"Kann ich technische Datenblätter und Muster erhalten?"
+],
+"2415": [
+"Canvas 2/2",
+"Canvas 2/2",
+"Canvas 2/2",
+"Canvas 2/2",
+"Canvas 2/2"
+],
+"2416": [
+"Ojačitve, odporne proti vrezom in vročini",
+"Ojačanja otporna na rezove i toplinu",
+"Vágás- és hőálló megerősítések",
+"Rinforzi resistenti al taglio e al calore",
+"Schnitt- und hitzebeständige Verstärkungen"
+],
+"2417": [
+"D pomeni denier, debelino preje. 500D je lažja in bolj prožna, običajna izbira za oblačila, ojačitve kolen in zadnjice ter lahke nahrbtnike. 1000D je težja in robustnejša, za torbe za orodje, taktično opremo in močne ojačitve.",
+"D znači denier, debljinu pređe. 500D je lakši i fleksibilniji, uobičajen izbor za odjeću, ojačanja koljena i sjedala te lagane ruksake. 1000D je teži i izdržljiviji, za torbe za alat, taktičku opremu i snažna ojačanja.",
+"A D a denier rövidítése, a fonal vastagságát jelöli. Az 500D könnyebb és rugalmasabb, a ruhadarabok, térd- és ülepbetétek, valamint könnyű hátizsákok szokásos választása. Az 1000D nehezebb és szívósabb, szerszámos táskákhoz, taktikai felszerelésekhez és nagy igénybevételű betétekhez.",
+"D sta per denier, lo spessore del filato. Il 500D è più leggero e flessibile, la scelta abituale per capi, rinforzi a ginocchia e fondo e zaini leggeri. Il 1000D è più pesante e resistente, per borse portautensili, attrezzatura tattica e pannelli per uso intensivo.",
+"D steht für Denier, die Garnstärke. 500D ist leichter und flexibler, die übliche Wahl für Bekleidung, Knie- und Gesäßverstärkungen sowie leichte Rucksäcke. 1000D ist schwerer und robuster, für Werkzeugtaschen, taktische Ausrüstung und stark beanspruchte Verstärkungen."
+],
+"2418": [
+"Globok počep",
+"Duboki čučanj",
+"Mély guggolás",
+"Squat profondo",
+"Tiefe Hocke"
+],
+"2419": [
+"Ali imate odsevne, ognjevarne ali antistatične različice?",
+"Imate li reflektirajuće, vatrootporne ili antistatičke inačice?",
+"Vannak jól láthatósági, lángálló vagy antisztatikus változatok?",
+"Avete versioni alta visibilità, ignifughe o antistatiche?",
+"Gibt es Warnschutz-, flammhemmende oder antistatische Varianten?"
+],
+"2420": [
+"Dobby",
+"Dobby",
+"Dobby",
+"Dobby",
+"Dobby"
+],
+"2421": [
+"Filtriraj po uporabi",
+"Filtriraj prema namjeni",
+"Szűrés felhasználás szerint",
+"Filtra per utilizzo",
+"Nach Verwendung filtern"
+],
+"2422": [
+"Od lahke tkanine za ojačitve do težkega canvasa",
+"Od lagane tkanine za ojačanja do teškog canvasa",
+"A könnyű megerősítő szövettől a nehéz canvasig",
+"Dal tessuto leggero per rinforzi al pesante canvas",
+"Vom leichten Verstärkungsstoff bis zum schweren Canvas"
+],
+"2423": [
+"Dobro je vedeti o CORDURA®.",
+"Dobro je znati o CORDURA®.",
+"Tudnivalók a CORDURA®-ról.",
+"Da sapere su CORDURA®.",
+"Wissenswertes über CORDURA®."
+],
+"2424": [
+"Siva, črna",
+"Siva, crna",
+"Szürke, fekete",
+"Grigio, nero",
+"Grau, Schwarz"
+],
+"2425": [
+"Trpežne delovne hlače in jope",
+"Izdržljive radne hlače i jakne",
+"Strapabíró munkanadrágok és kabátok",
+"Pantaloni e giacche da lavoro resistenti",
+"Strapazierfähige Arbeitshosen und -jacken"
+],
+"2426": [
+"Močne torbe, oprema za prenašanje tovora",
+"Snažne torbe, oprema za nošenje tereta",
+"Nagy igénybevételű táskák, teherhordó felszerelések",
+"Borse per uso intensivo, attrezzatura per il trasporto di carichi",
+"Strapazierfähige Taschen, Lastentragesysteme"
+],
+"2427": [
+"Ojačitve za odsevna delovna oblačila",
+"Ojačanja za reflektirajuću radnu odjeću",
+"Megerősítések jól láthatósági munkaruhákhoz",
+"Rinforzi per abbigliamento da lavoro ad alta visibilità",
+"Verstärkungen für Warnschutzkleidung"
+],
+"2428": [
+"Žepi za tulce",
+"Džepovi za futrole",
+"Tokzsebek",
+"Tasche per fondine",
+"Holstertaschen"
+],
+"2429": [
+"Tulci, torbice, močne ojačitve",
+"Futrole, torbice, snažna ojačanja",
+"Tokok, övtáskák, erős megerősítések",
+"Fondine, marsupi, rinforzi pesanti",
+"Holster, Taschen, starke Verstärkungen"
+],
+"2430": [
+"Ali je CORDURA® vodoodporna?",
+"Je li CORDURA® vodootporna?",
+"Vízálló a CORDURA®?",
+"CORDURA® è impermeabile?",
+"Ist CORDURA® wasserdicht?"
+],
+"2431": [
+"Ali obstaja elastična tkanina CORDURA®?",
+"Postoji li elastična tkanina CORDURA®?",
+"Van nyúlós CORDURA® szövet?",
+"Esiste un tessuto CORDURA® elasticizzato?",
+"Gibt es einen CORDURA®-Stretchstoff?"
+],
+"2432": [
+"Ali obstaja alternativa brez znamke CORDURA®?",
+"Postoji li alternativa bez marke CORDURA®?",
+"Van alternatíva CORDURA® márka nélkül?",
+"Esiste un'alternativa senza il marchio CORDURA®?",
+"Gibt es eine Alternative ohne die Marke CORDURA®?"
+],
+"2433": [
+"Ščitniki za kolena, žepi za orodje, torbe za orodje",
+"Štitnici za koljena, džepovi za alat, torbe za alat",
+"Térdvédők, szerszámzsebek, szerszámos táskák",
+"Ginocchiere, tasche portautensili, borse portautensili",
+"Knieschoner, Werkzeugtaschen, Werkzeugtragetaschen"
+],
+"2434": [
+"Maximo Tekstil je licenčni proizvajalec tkanin CORDURA®.",
+"Maximo Tekstil je licencirani proizvođač tkanina CORDURA®.",
+"A Maximo Tekstil licencelt CORDURA® szövetgyártó.",
+"Maximo Tekstil è un produttore di tessuti CORDURA® con licenza.",
+"Maximo Tekstil ist lizenzierter Hersteller von CORDURA®-Stoffen."
+],
+"2435": [
+"Vojaška spec.",
+"Vojna spec.",
+"Katonai spec.",
+"Spec. mil.",
+"Militärspez."
+],
+"2436": [
+"Vojaška oprema, ref. 11/P689/3",
+"Vojna oprema, ref. 11/P689/3",
+"Katonai felszerelés, ref. 11/P689/3",
+"Equipaggiamento militare, rif. 11/P689/3",
+"Militärausrüstung, Ref. 11/P689/3"
+],
+"2437": [
+"Vojaška oprema, ref. 15/P1419/6",
+"Vojna oprema, ref. 15/P1419/6",
+"Katonai felszerelés, ref. 15/P1419/6",
+"Equipaggiamento militare, rif. 15/P1419/6",
+"Militärausrüstung, Ref. 15/P1419/6"
+],
+"2438": [
+"Vojaška oprema, ref. 9/P1008/3",
+"Vojna oprema, ref. 9/P1008/3",
+"Katonai felszerelés, ref. 9/P1008/3",
+"Equipaggiamento militare, rif. 9/P1008/3",
+"Militärausrüstung, Ref. 9/P1008/3"
+],
+"2439": [
+"Vojaška oprema, ref. 9/P1233/5",
+"Vojna oprema, ref. 9/P1233/5",
+"Katonai felszerelés, ref. 9/P1233/5",
+"Equipaggiamento militare, rif. 9/P1233/5",
+"Militärausrüstung, Ref. 9/P1233/5"
+],
+"2440": [
+"Vojaška oprema, ref. 9/P523/2",
+"Vojna oprema, ref. 9/P523/2",
+"Katonai felszerelés, ref. 9/P523/2",
+"Equipaggiamento militare, rif. 9/P523/2",
+"Militärausrüstung, Ref. 9/P523/2"
+],
+"2441": [
+"Vojaške<1>5</1>",
+"Vojne<1>5</1>",
+"Katonai<1>5</1>",
+"Militari<1>5</1>",
+"Militär<1>5</1>"
+],
+"2442": [
+"Se premika z vami, ko klečite, plezate in počepate.",
+"Pokreće se s vama dok klečite, penjete se i čučite.",
+"Együtt mozog Önnel, amikor letérdel, mászik vagy guggol.",
+"Si muove con voi quando vi inginocchiate, salite e vi accovacciate.",
+"Bewegt sich mit Ihnen, wenn Sie knien, klettern und hocken."
+],
+"2443": [
+"Najlon 6.6 CORDURA® in mešanice CORDURA® · vse širine 152 cm",
+"Najlon 6.6 CORDURA® i mješavine CORDURA® · sve širine 152 cm",
+"6.6-os nejlon CORDURA® és CORDURA® keverékek · mind 152 cm széles",
+"CORDURA® nylon 6.6 e misti CORDURA® · tutti larghi 152 cm",
+"CORDURA® aus Nylon 6.6 und CORDURA®-Mischgewebe · alle 152 cm breit"
+],
+"2444": [
+"Na zalogi · Trzin",
+"Na skladištu · Trzin",
+"Raktáron · Trzin",
+"In magazzino · Trzin",
+"Auf Lager · Trzin"
+],
+"2445": [
+"Na zalogi<1>2</1>",
+"Na skladištu<1>2</1>",
+"Raktáron<1>2</1>",
+"In magazzino<1>2</1>",
+"Auf Lager<1>2</1>"
+],
+"2446": [
+"Na kolenih",
+"Na koljenima",
+"A térdnél",
+"Sulle ginocchia",
+"An den Knien"
+],
+"2447": [
+"Odpri v barvni kartici →",
+"Otvori u karti boja →",
+"Megnyitás a színkártyán →",
+"Apri nella cartella colori →",
+"In der Farbkarte öffnen →"
+],
+"2448": [
+"PU premaz",
+"PU premaz",
+"PU-bevonat",
+"Spalmatura PU",
+"PU-Beschichtung"
+],
+"2449": [
+"S PU premazom<1>3</1>",
+"S PU premazom<1>3</1>",
+"PU-bevonatos<1>3</1>",
+"Spalmati PU<1>3</1>",
+"PU-beschichtet<1>3</1>"
+],
+"2450": [
+"Ojačitve za zaščitna delovna oblačila",
+"Ojačanja za zaštitnu radnu odjeću",
+"Megerősítések védő munkaruhákhoz",
+"Rinforzi per abbigliamento da lavoro protettivo",
+"Verstärkungen für Schutzkleidung"
+],
+"2451": [
+"Zaščitne<1>5</1>",
+"Zaštitne<1>5</1>",
+"Védő<1>5</1>",
+"Protettivi<1>5</1>",
+"Schutz<1>5</1>"
+],
+"2452": [
+"Ojačitvene plošče, torbe in torbice",
+"Ojačanja, torbe i futrole",
+"Megerősítő betétek, táskák és övtáskák",
+"Pannelli di rinforzo, borse e marsupi",
+"Verstärkungspartien, Taschen und Beutel"
+],
+"2453": [
+"Ripstop mreža",
+"Ripstop mreža",
+"Ripstop rács",
+"Trama ripstop",
+"Ripstop-Raster"
+],
+"2454": [
+"Oglejte si 26 artiklov",
+"Pogledajte 26 artikala",
+"Tekintse meg a 26 cikket",
+"Scoprite i 26 articoli",
+"Alle 26 Artikel ansehen"
+]
+}

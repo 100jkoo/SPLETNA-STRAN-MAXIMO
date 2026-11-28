@@ -1,0 +1,891 @@
+{
+ "2455": [
+  "Elastične ojačitvene vstavke",
+  "Rastezljivi ojačani paneli",
+  "Rugalmas megerősítő panelek",
+  "Pannelli di rinforzo elastici",
+  "Elastische Verstärkungseinsätze"
+ ],
+ "2456": [
+  "Se razteza in vrača v obliko",
+  "Rasteže se i vraća oblik",
+  "Nyúlik és visszaalakul",
+  "Si allunga e recupera",
+  "Dehnt sich und erholt sich"
+ ],
+ "2457": [
+  "Taktična oprema, nahrbtniki",
+  "Taktička oprema, ruksaci",
+  "Taktikai felszerelés, hátizsákok",
+  "Equipaggiamento tattico, zaini",
+  "Taktische Ausrüstung, Rucksäcke"
+ ],
+ "2458": [
+  "Taktične hlače in jakne, lahki nahrbtniki",
+  "Taktičke hlače i jakne, lagani ruksaci",
+  "Taktikai nadrágok és dzsekik, könnyű hátizsákok",
+  "Pantaloni e giacche tattici, zaini leggeri",
+  "Taktische Hosen und Jacken, leichte Rucksäcke"
+ ],
+ "2459": [
+  "Taktične<1>10</1>",
+  "Taktičke<1>10</1>",
+  "Taktikai<1>10</1>",
+  "Tattici<1>10</1>",
+  "Taktisch<1>10</1>"
+ ],
+ "2460": [
+  "Teksturirane vstavke za delovna oblačila, torbe",
+  "Teksturirani paneli za radnu odjeću, torbe",
+  "Texturált munkaruha-panelek, táskák",
+  "Pannelli testurizzati per abbigliamento da lavoro, borse",
+  "Strukturierte Einsätze für Arbeitskleidung, Taschen"
+ ],
+ "2461": [
+  "Tkanina sama ni vodoodporna, lahko pa jo oplemenitimo z odbijanjem vode. Različice s PU prevleko na hrbtni strani so vodoodbojne in se uporabljajo za torbe in opremo.",
+  "Tkanina sama po sebi nije vodootporna, ali se može dorađivati za odbijanje vode. Izvedbe s PU premazom na poleđini otporne su na vodu i koriste se za torbe i opremu.",
+  "Maga az anyag nem vízálló, de vízlepergető kikészítéssel ellátható. A hátoldalon PU-bevonattal készült változatok vízállóak, táskákhoz és felszerelésekhez használják őket.",
+  "Il tessuto in sé non è impermeabile, ma può essere rifinito per respingere l'acqua. Le versioni con rivestimento in PU sul rovescio sono resistenti all'acqua e si usano per borse e attrezzature.",
+  "Das Gewebe selbst ist nicht wasserdicht, kann aber wasserabweisend ausgerüstet werden. Varianten mit PU-Beschichtung auf der Rückseite sind wasserbeständig und werden für Taschen und Ausrüstung verwendet."
+ ],
+ "2462": [
+  "Torbe za orodje, pasovi, ovitki za opremo",
+  "Torbe za alat, remeni, navlake za opremu",
+  "Szerszámtáskák, övek, felszerelés-tokok",
+  "Borse portautensili, cinture, custodie per attrezzature",
+  "Werkzeugtaschen, Gürtel, Ausrüstungshüllen"
+ ],
+ "2463": [
+  "Robustno",
+  "Izdržljivo",
+  "Strapabíró",
+  "Resistente",
+  "Robust"
+ ],
+ "2464": [
+  "Kepr 1/1",
+  "Keper 1/1",
+  "Twill 1/1",
+  "Twill 1/1",
+  "Köper 1/1"
+ ],
+ "2465": [
+  "Kepr 3/1 + 1/1",
+  "Keper 3/1 + 1/1",
+  "Twill 3/1 + 1/1",
+  "Twill 3/1 + 1/1",
+  "Köper 3/1 + 1/1"
+ ],
+ "2466": [
+  "V Trzinu imamo na zalogi dve kakovosti, {F} in CDR BLEND, pripravljeni za odpremo. Vsi ostali artikli se tkejo po naročilu, z barvami po meri od 300 m.",
+  "U Trzinu imamo na skladištu dvije kvalitete, {F} i CDR BLEND, spremne za isporuku. Svi ostali artikli tku se po narudžbi, s bojama po želji od 300 m.",
+  "Trzinben két minőség van raktáron, a {F} és a CDR BLEND, azonnal szállítható. Az összes többi cikket megrendelésre szőjük, egyedi színekben 300 m-től.",
+  "A Trzin sono disponibili a magazzino due qualità, {F} e CDR BLEND, pronte per la spedizione. Tutti gli altri articoli sono tessuti su ordinazione, con colori personalizzati da 300 m.",
+  "In Trzin sind zwei Qualitäten auf Lager, {F} und CDR BLEND, versandbereit. Alle anderen Artikel werden auf Bestellung gewebt, mit Wunschfarben ab 300 m."
+ ],
+ "2467": [
+  "Dve teži preje: prožna ali izjemno robustna",
+  "Dvije težine pređe: fleksibilna ili ekstra izdržljiva",
+  "Két fonalvastagság: rugalmas vagy extra strapabíró",
+  "Due titoli di filato: flessibile o extra resistente",
+  "Zwei Garnstärken: flexibel oder extra robust"
+ ],
+ "2468": [
+  "Za pisalno mizo",
+  "Za radnim stolom",
+  "Az íróasztal alatt",
+  "Sotto la scrivania",
+  "Unter dem Schreibtisch"
+ ],
+ "2469": [
+  "Po lestvi navzgor",
+  "Uz ljestve",
+  "Fel a létrán",
+  "Su per la scala",
+  "Die Leiter hinauf"
+ ],
+ "2470": [
+  "Voda se odbija",
+  "Voda se slijeva",
+  "A víz legördül",
+  "L'acqua scivola via",
+  "Wasser perlt ab"
+ ],
+ "2471": [
+  "Vodoodbojni nahrbtniki in vstavki za oblačila za dež",
+  "Vodootporni ruksaci i paneli za kišnu odjeću",
+  "Vízálló hátizsákok és esőruha-panelek",
+  "Zaini idrorepellenti e pannelli per abbigliamento antipioggia",
+  "Wasserbeständige Rucksäcke und Regenbekleidungseinsätze"
+ ],
+ "2472": [
+  "Kaj lahko izdelamo iz tkanin CORDURA®?",
+  "Što se može izraditi od tkanina CORDURA®?",
+  "Mi készíthető CORDURA®-ból?",
+  "Che cosa si può realizzare con CORDURA®?",
+  "Was lässt sich aus CORDURA® herstellen?"
+ ],
+ "2473": [
+  "Kaj je CORDURA®?",
+  "Što je CORDURA®?",
+  "Mi a CORDURA®?",
+  "Che cos'è CORDURA®?",
+  "Was ist CORDURA®?"
+ ],
+ "2474": [
+  "Kaj je na zalogi in kaj izdelujemo po naročilu?",
+  "Što je na skladištu, a što se izrađuje po narudžbi?",
+  "Mi van raktáron, és mit gyártunk egyedi megrendelésre?",
+  "Che cosa è in magazzino e che cosa è su ordinazione?",
+  "Was ist auf Lager und was wird auf Bestellung gefertigt?"
+ ],
+ "2475": [
+  "Kje se CORDURA obnese",
+  "Gdje se CORDURA dokazuje",
+  "Hol válik be a CORDURA",
+  "Dove funziona CORDURA",
+  "Wo CORDURA überzeugt"
+ ],
+ "2476": [
+  "Kje se CORDURA® obnese",
+  "Gdje se CORDURA® dokazuje",
+  "Hol válik be a CORDURA®",
+  "Dove funziona CORDURA®",
+  "Wo CORDURA® überzeugt"
+ ],
+ "2477": [
+  "Delovne hlače, ojačitve na kolenih in sedežu",
+  "Radne hlače, ojačanja na koljenima i sjedalu",
+  "Munkanadrágok, térd- és ülepmegerősítés",
+  "Pantaloni da lavoro, rinforzi su ginocchia e fondo",
+  "Arbeitshosen, Knie- und Gesäßverstärkung"
+ ],
+ "2478": [
+  "Tkanina za delovna oblačila, ki <1>zdrži vse zahteve dela.</1>",
+  "Tkanina za radnu odjeću koja <1>nadživi svaki posao.</1>",
+  "Munkaruha-anyag, amely <1>túléli a munkát.</1>",
+  "Tessuto per abbigliamento da lavoro che <1>dura più del lavoro stesso.</1>",
+  "Stoff für Arbeitskleidung, der <1>jeden Einsatz übersteht.</1>"
+ ],
+ "2479": [
+  "Ojačitve delovnih oblačil, lahke jakne, torbe",
+  "Ojačanja radne odjeće, lagane jakne, torbe",
+  "Munkaruha-megerősítések, könnyű dzsekik, táskák",
+  "Rinforzi per abbigliamento da lavoro, giacche leggere, borse",
+  "Verstärkungen für Arbeitskleidung, leichte Jacken, Taschen"
+ ],
+ "2480": [
+  "Delovna oblačila<1>15</1>",
+  "Radna odjeća<1>15</1>",
+  "Munkaruházat<1>15</1>",
+  "Abbigliamento da lavoro<1>15</1>",
+  "Arbeitskleidung<1>15</1>"
+ ],
+ "2481": [
+  "Da. CORDURA® v mešanici s T400 zagotavlja udoben mehanski raztezek, zato se hlače premikajo z vami pri klečanju, počepu in plezanju, hkrati pa ohranijo odpornost proti obrabi tam, kjer jo potrebujete.",
+  "Da. CORDURA® u kombinaciji s T400 daje ugodnu mehaničku rastezljivost, pa se hlače pomiču s vama pri klečanju, čučanju i penjanju, a zadržavaju otpornost na habanje tamo gdje je trebate.",
+  "Igen. A T400-zal kevert CORDURA® kényelmes mechanikus nyúlást ad, így a nadrág együtt mozog Önnel térdelésnél, guggolásnál és mászásnál, miközben a kopásállóságot is megtartja ott, ahol szükséges.",
+  "Sì. CORDURA® in mista con T400 offre un comodo stretch meccanico, così i pantaloni seguono i movimenti quando ci si inginocchia, ci si accovaccia o ci si arrampica, mantenendo la resistenza all'abrasione dove serve.",
+  "Ja. CORDURA® im Mix mit T400 bietet angenehmen mechanischen Stretch, sodass sich die Hose beim Knien, Hocken und Klettern mit Ihnen bewegt und dennoch die Abriebfestigkeit dort behält, wo Sie sie brauchen."
+ ],
+ "2482": [
+  "Da. Vse artikle iz te skupine lahko izdelamo iz visokotrdnostnega najlona 6.6, iste vrste vlakna, iz katerega je narejena večina tkanin CORDURA®, vendar brez licence in blagovne znamke CORDURA®. To je dobra izbira, kadar potrebujete močno najlonsko tkanino in imena znamke na oblačilu ne potrebujete, poleg tega je cenejša. Zahtevajte vzorec za primerjavo.",
+  "Da. Sve artikle iz ove skupine možemo izraditi od visokootpornog najlona 6.6, iste vrste vlakna od kojeg se izrađuje većina tkanina CORDURA®, ali bez licence i robne marke CORDURA®. To je dobar izbor kada vam treba jaka najlonska tkanina, a naziv marke na odjevnom predmetu nije potreban, uz nižu cijenu. Zatražite uzorak za usporedbu.",
+  "Igen. A kínálat minden cikkét elő tudjuk állítani nagy szakítószilárdságú 6.6-os nejlonból, abból a szálfajtából, amelyből a legtöbb CORDURA® szövet készül, de a CORDURA® licenc és márkanév nélkül. Jó választás, ha erős nejlon szövetre van szüksége, a márkanévre viszont nincs szüksége a ruhadarabon, és olcsóbb is. Kérjen mintát az összehasonlításhoz.",
+  "Sì. Possiamo produrre ogni articolo di questa gamma in nylon 6.6 ad alta tenacità, lo stesso tipo di fibra con cui è realizzata la maggior parte dei tessuti CORDURA®, ma senza licenza e marchio CORDURA®. È una buona scelta quando serve un tessuto in nylon resistente e non occorre il marchio sul capo, e costa meno. Richiedete un campione per il confronto.",
+  "Ja. Wir können jeden Artikel dieser Reihe aus hochfestem Nylon 6.6 fertigen, derselben Faserart, aus der die meisten CORDURA®-Gewebe bestehen, jedoch ohne CORDURA®-Lizenz und -Marke. Das ist eine gute Wahl, wenn Sie ein robustes Nylongewebe brauchen und den Markennamen am Kleidungsstück nicht benötigen, und es ist günstiger. Fordern Sie ein Muster zum Vergleich an."
+ ],
+ "2483": [
+  "Da. Imamo odsevne rumene in oranžne različice, mešanice z meta- ali para-aramidom za toplotno in vrezno odporne ojačitve ter različice s prevodno prejo, ki odvaja statični naboj.",
+  "Da. Imamo fluorescentne žute i narančaste hi-vis izvedbe, mješavine s meta- ili para-aramidom za ojačanja otporna na toplinu i rezove te izvedbe s vodljivom pređom koja odvodi statički naboj.",
+  "Igen. Kaphatók fluoreszkáló sárga és narancs jól láthatósági változatok, meta- vagy para-aramiddal kevert, hő- és vágásálló megerősítésre szolgáló anyagok, valamint a sztatikus töltést elvezető, vezetőszálas változatok.",
+  "Sì. Abbiamo versioni ad alta visibilità giallo fluo e arancione, misti con meta- o para-aramide per rinforzi resistenti a calore e taglio, e versioni con filo conduttivo che disperde la carica statica.",
+  "Ja. Wir haben Warnschutzvarianten in Neongelb und Orange, Mischungen mit Meta- oder Para-Aramid für hitze- und schnittfeste Verstärkungen sowie Varianten mit leitfähigem Garn, das statische Aufladung ableitet."
+ ],
+ "2484": [
+  "Da. Za vsak artikel pošljemo tehnične liste z izmerjenimi vrednostmi, na zahtevo pa tudi vzorce.",
+  "Da. Za svaki artikl šaljemo tehničke listove s izmjerenim vrijednostima, a na zahtjev i uzorke.",
+  "Igen. Minden cikkhez küldünk mért értékeket tartalmazó műszaki adatlapot, kérésre mintát is.",
+  "Sì. Per ogni articolo inviamo schede tecniche con i valori misurati e, su richiesta, campioni.",
+  "Ja. Zu jedem Artikel senden wir technische Datenblätter mit gemessenen Werten, auf Anfrage auch Muster."
+ ],
+ "2485": [
+  "{F} in {F}, pripravljeni za odpremo iz Trzina",
+  "{F} i {F}, spremni za isporuku iz Trzina",
+  "{F} és {F}, azonnal szállítható Trzinből",
+  "{F} e {F}, pronti per la spedizione da Trzin",
+  "{F} und {F}, versandbereit ab Trzin"
+ ],
+ "2486": [
+  "Ali lahko rezerviram večjo količino?",
+  "Mogu li rezervirati veću količinu?",
+  "Lefoglalhatok nagyobb mennyiséget?",
+  "Posso riservare una quantità maggiore?",
+  "Kann ich eine größere Menge reservieren?"
+ ],
+ "2487": [
+  "Pišite na <1>narocila@maximo-tekstil.com</1> ali pokličite prodajo na <2>+386 40 855 805</2>.",
+  "Pišite na <1>narocila@maximo-tekstil.com</1> ili nazovite prodaju na <2>+386 40 855 805</2>.",
+  "Írjon a <1>narocila@maximo-tekstil.com</1> címre, vagy hívja értékesítésünket a <2>+386 40 855 805</2> számon.",
+  "Scrivete a <1>narocila@maximo-tekstil.com</1> o chiamate l'ufficio vendite al <2>+386 40 855 805</2>.",
+  "Schreiben Sie an <1>narocila@maximo-tekstil.com</1> oder rufen Sie unseren Vertrieb unter <2>+386 40 855 805</2> an."
+ ],
+ "2488": [
+  "Kako oddam naročilo?",
+  "Kako mogu naručiti?",
+  "Hogyan adhatok le megrendelést?",
+  "Come posso effettuare un ordine?",
+  "Wie kann ich bestellen?"
+ ],
+ "2489": [
+  "Kako plačam?",
+  "Kako se plaća?",
+  "Hogyan fizetek?",
+  "Come si paga?",
+  "Wie bezahle ich?"
+ ],
+ "2490": [
+  "Kako poteka dostava?",
+  "Kako funkcionira isporuka?",
+  "Hogyan zajlik a szállítás?",
+  "Come funziona la consegna?",
+  "Wie läuft die Lieferung ab?"
+ ],
+ "2491": [
+  "Ali lahko zahtevam vzorce ali katalog?",
+  "Mogu li zatražiti uzorke ili katalog?",
+  "Kérhetek mintát vagy katalógust?",
+  "Posso richiedere campioni o un catalogo?",
+  "Kann ich Muster oder einen Katalog anfordern?"
+ ],
+ "2492": [
+  "Vprašanja o vzorcih, naročilih in dostavi | Maximo Tekstil",
+  "Pitanja o uzorcima, narudžbama i isporuci | Maximo Tekstil",
+  "Kérdések mintákról, megrendelésről és szállításról | Maximo Tekstil",
+  "Domande su campioni, ordini e consegna | Maximo Tekstil",
+  "Fragen zu Mustern, Bestellung und Lieferung | Maximo Tekstil"
+ ],
+ "2493": [
+  "Vzorci, minimalno naročilo, doplačilo za razrez, naročanje, plačilo in dostava tkanin za delovna oblačila Maximo Tekstil iz Trzina v Sloveniji.",
+  "Uzorci, minimalna narudžba, doplatak za rezanje, naručivanje, plaćanje i isporuka tkanina za radnu odjeću Maximo Tekstil iz Trzina u Sloveniji.",
+  "Minták, minimális rendelés, vágási felár, megrendelés, fizetés és szállítás a Maximo Tekstil munkaruha-anyagaihoz, Trzin, Szlovénia.",
+  "Campioni, ordine minimo, supplemento di taglio, ordinazione, pagamento e consegna dei tessuti da lavoro Maximo Tekstil da Trzin, Slovenia.",
+  "Muster, Mindestbestellmenge, Zuschnittzuschlag, Bestellung, Zahlung und Lieferung der Arbeitsstoffe von Maximo Tekstil aus Trzin, Slowenien."
+ ],
+ "2494": [
+  "Vzorci, naročila in dostava.",
+  "Uzorci, narudžbe i isporuka.",
+  "Minták, megrendelések és szállítás.",
+  "Campioni, ordini e consegna.",
+  "Muster, Bestellung und Lieferung."
+ ],
+ "2495": [
+  "Kratki odgovori na najpogostejša vprašanja kupcev. Za vse ostalo pišite na <1>narocila@maximo-tekstil.com</1>.",
+  "Kratki odgovori na ono što kupci najčešće pitaju. Za sve ostalo pišite na <1>narocila@maximo-tekstil.com</1>.",
+  "Rövid válaszok a vásárlók leggyakoribb kérdéseire. Minden másért írjon a <1>narocila@maximo-tekstil.com</1> címre.",
+  "Risposte brevi alle domande più frequenti dei clienti. Per tutto il resto scrivete a <1>narocila@maximo-tekstil.com</1>.",
+  "Kurze Antworten auf die häufigsten Kundenfragen. Für alles Weitere schreiben Sie an <1>narocila@maximo-tekstil.com</1>."
+ ],
+ "2496": [
+  "01 · Zdravstvo",
+  "01 · Zdravstvo",
+  "01 · Egészségügy",
+  "01 · Sanità",
+  "01 · Gesundheitswesen"
+ ],
+ "2497": [
+  "02 · Industrija",
+  "02 · Industrija",
+  "02 · Ipar",
+  "02 · Industria",
+  "02 · Industrie"
+ ],
+ "2498": [
+  "03 · Zaščita",
+  "03 · Zaštita",
+  "03 · Védelem",
+  "03 · Protezione",
+  "03 · Schutz"
+ ],
+ "2499": [
+  "04 · Gostinstvo",
+  "04 · Ugostiteljstvo",
+  "04 · Vendéglátás",
+  "04 · Ristorazione",
+  "04 · Gastronomie"
+ ],
+ "2500": [
+  "05 · Storitve",
+  "05 · Usluge",
+  "05 · Szolgáltatás",
+  "05 · Servizi",
+  "05 · Service"
+ ],
+ "2501": [
+  "100 % bombaž<1>8 tkanin · 29 barv</1>",
+  "100 % pamuk<1>8 tkanina · 29 boja</1>",
+  "100% pamut<1>8 anyag · 29 szín</1>",
+  "100% cotone<1>8 tessuti · 29 colori</1>",
+  "100 % Baumwolle<1>8 Stoffe · 29 Farben</1>"
+ ],
+ "2502": [
+  "27 tkanin v 100 barvah na zalogi. Izdelava po naročilu, trajnostne in negorljive tkanine ter šivanje po vašem vzorcu.",
+  "27 tkanina u 100 boja na skladištu. Izrada po narudžbi, održive i vatrootporne tkanine te šivanje prema vašem uzorku.",
+  "27 anyag 100 színben raktáron. Egyedi gyártás, fenntartható és lángálló anyagok, valamint varrás az Ön mintája szerint.",
+  "27 tessuti in 100 colori a magazzino. Produzione su ordinazione, tessuti sostenibili e ignifughi, e confezione su campione.",
+  "27 Stoffe in 100 Farben auf Lager. Auf Bestellung gefertigt, nachhaltige und flammhemmende Stoffe sowie Konfektion nach Ihrem Muster."
+ ],
+ "2503": [
+  "27 tkanin v 100 barvah, pripravljenih za odpremo iz Trzina. Ali izdelanih po vaši specifikaciji.",
+  "27 tkanina u 100 boja, spremnih za isporuku iz Trzina. Ili izrađenih prema vašoj specifikaciji.",
+  "27 anyag 100 színben, azonnal szállítható Trzinből. Vagy az Ön specifikációja szerint gyártva.",
+  "27 tessuti in 100 colori, pronti per la spedizione da Trzin. Oppure realizzati secondo le vostre specifiche.",
+  "27 Stoffe in 100 Farben, versandbereit ab Trzin. Oder nach Ihrer Spezifikation gefertigt."
+ ],
+ "2504": [
+  "Karo, črte in enostavno vzdrževan poliester-bombaž za kuhinje, restavracije in hotele. Izdelava po naročilu v vaših barvah.",
+  "Karo, pruge i polipamuk jednostavan za održavanje za kuhinje, restorane i hotele. Izrada po narudžbi u vašim bojama.",
+  "Kockák, csíkok és könnyen kezelhető poliészter-pamut konyhák, éttermek és szállodák számára. Egyedi gyártás az Ön színeiben.",
+  "Quadri, righe e policotone di facile manutenzione per cucine, ristoranti e hotel. Su ordinazione nei vostri colori.",
+  "Karos, Streifen und pflegeleichter Polycotton für Küchen, Restaurants und Hotels. Auf Bestellung in Ihren Farben."
+ ],
+ "2505": [
+  "Kuharske jope, predpasniki in natakarske srajce",
+  "Kuharske jakne, pregače i konobarske košulje",
+  "Szakácskabátok, kötények és pincéringek",
+  "Giacche da cuoco, grembiuli e camicie da cameriere",
+  "Kochjacken, Schürzen und Kellnerhemden"
+ ],
+ "2506": [
+  "Tkanina in šivanje na enem mestu: pošljite nam vzorec oblačila, mi ga izdelamo iz naše tkanine, v vaši barvi.",
+  "Tkanina i šivanje na jednom mjestu: pošaljite nam uzorak odjevnog predmeta, a mi ga izrađujemo od naše tkanine, u vašoj boji.",
+  "Anyag és varrás egy helyen: küldjön egy minta ruhadarabot, mi pedig elkészítjük a mi anyagunkból, az Ön színében.",
+  "Tessuto e confezione in un unico posto: inviateci un capo campione e lo realizziamo con il nostro tessuto, nel vostro colore.",
+  "Stoff und Konfektion aus einer Hand: Senden Sie uns ein Musterkleidungsstück, und wir fertigen es aus unserem Stoff in Ihrer Farbe."
+ ],
+ "2507": [
+  "Tkanine za ljudi, ki delajo.",
+  "Tkanine za ljude koji rade.",
+  "Anyag azoknak, akik dolgoznak.",
+  "Tessuti per chi lavora.",
+  "Stoffe für Menschen, die arbeiten."
+ ],
+ "2508": [
+  "Zdravstvo: poglejte tkanine",
+  "Zdravstvo: pogledajte tkanine",
+  "Egészségügy: az anyagok megtekintése",
+  "Sanità: scopri i tessuti",
+  "Gesundheitswesen: Stoffe ansehen"
+ ],
+ "2509": [
+  "Težji kepri, elastične tkanine in ojačitve CORDURA® za delavnice, gradbišča in skladišča.",
+  "Teži kepri, rastezljive tkanine i ojačanja CORDURA® za radionice, gradilišta i skladišta.",
+  "Nehezebb twillek, sztreccs anyagok és CORDURA® megerősítések műhelyekbe, építkezésekre és raktárakba.",
+  "Twill più pesanti, tessuti elasticizzati e rinforzi CORDURA® per officine, cantieri e magazzini.",
+  "Schwerere Köper, Stretch und CORDURA®-Verstärkung für Werkstätten, Baustellen und Lager."
+ ],
+ "2510": [
+  "Odsevne, negorljive in multinorm tkanine",
+  "Hi-vis, vatrootporne i multinorm tkanine",
+  "Jól láthatósági, lángálló és multinorm anyagok",
+  "Alta visibilità, ignifughi e multinorma",
+  "Warnschutz, flammhemmend und Multinorm"
+ ],
+ "2511": [
+  "Gostinstvo: poglejte tkanine",
+  "Ugostiteljstvo: pogledajte tkanine",
+  "Vendéglátás: az anyagok megtekintése",
+  "Ristorazione: scopri i tessuti",
+  "Gastronomie: Stoffe ansehen"
+ ],
+ "2512": [
+  "Bolnišnice, kuhinje, gradbišča in gasilske postaje. Izberite področje in poglejte tkanine, ki jih naše stranke šivajo zanj.",
+  "Bolnice, kuhinje, gradilišta i vatrogasne postaje. Odaberite područje i pogledajte tkanine koje naši kupci šivaju za njega.",
+  "Kórházak, konyhák, építkezések és tűzoltóállomások. Válasszon területet, és nézze meg, milyen anyagokból varrnak ügyfeleink.",
+  "Ospedali, cucine, cantieri e caserme dei vigili del fuoco. Scegliete un settore e scoprite i tessuti che i nostri clienti confezionano per esso.",
+  "Krankenhäuser, Küchen, Baustellen und Feuerwachen. Wählen Sie ein Gebiet und sehen Sie, welche Stoffe unsere Kunden dafür verarbeiten."
+ ],
+ "2513": [
+  "Industrija: poglejte tkanine",
+  "Industrija: pogledajte tkanine",
+  "Ipar: az anyagok megtekintése",
+  "Industria: scopri i tessuti",
+  "Industrie: Stoffe ansehen"
+ ],
+ "2514": [
+  "Medicinske tunike, hlače in kirurške obleke",
+  "Medicinske tunike, hlače i kirurške odore",
+  "Orvosi tunikák, nadrágok és műtős ruhák",
+  "Casacche, pantaloni e divise sanitarie",
+  "Medizinische Kasaks, Hosen und OP-Kleidung"
+ ],
+ "2515": [
+  "Multinorm in FR tkanine Proban® za varilce, gasilce, komunalce in cestarje, s certifikati na voljo.",
+  "Multinorm i FR tkanine Proban® za zavarivače, vatrogasce, komunalne radnike i cestare, s certifikatima u arhivi.",
+  "Multinorm és FR Proban® anyagok hegesztők, tűzoltók, közműszolgáltatók és útépítők számára, a tanúsítványokkal együtt.",
+  "Tessuti multinorma e FR Proban® per saldatori, vigili del fuoco, aziende di servizi e addetti stradali, con certificati disponibili.",
+  "Multinorm- und FR-Proban®-Stoffe für Schweißer, Feuerwehr, Versorgungsbetriebe und Straßendienste, Zertifikate liegen vor."
+ ],
+ "2516": [
+  "Zaščita",
+  "Zaštita",
+  "Védelem",
+  "Protezione",
+  "Schutz"
+ ],
+ "2517": [
+  "Zaščita: poglejte tkanine",
+  "Zaštita: pogledajte tkanine",
+  "Védelem: az anyagok megtekintése",
+  "Protezione: scopri i tessuti",
+  "Schutz: Stoffe ansehen"
+ ],
+ "2518": [
+  "Storitve",
+  "Usluge",
+  "Szolgáltatás",
+  "Servizi",
+  "Service"
+ ],
+ "2519": [
+  "Storitve: poglejte tkanine",
+  "Usluge: pogledajte tkanine",
+  "Szolgáltatás: az anyagok megtekintése",
+  "Servizi: scopri i tessuti",
+  "Service: Stoffe ansehen"
+ ],
+ "2520": [
+  "Prikaži zdravstvo",
+  "Prikaži zdravstvo",
+  "Egészségügy megjelenítése",
+  "Mostra Sanità",
+  "Gesundheitswesen anzeigen"
+ ],
+ "2521": [
+  "Prikaži gostinstvo",
+  "Prikaži ugostiteljstvo",
+  "Vendéglátás megjelenítése",
+  "Mostra Ristorazione",
+  "Gastronomie anzeigen"
+ ],
+ "2522": [
+  "Prikaži industrijo",
+  "Prikaži industriju",
+  "Ipar megjelenítése",
+  "Mostra Industria",
+  "Industrie anzeigen"
+ ],
+ "2523": [
+  "Prikaži zaščito",
+  "Prikaži zaštitu",
+  "Védelem megjelenítése",
+  "Mostra Protezione",
+  "Schutz anzeigen"
+ ],
+ "2524": [
+  "Prikaži storitve",
+  "Prikaži usluge",
+  "Szolgáltatás megjelenítése",
+  "Mostra Servizi",
+  "Service anzeigen"
+ ],
+ "2525": [
+  "Mehek poliester-bombaž 60/40 za pranje pri 60 °C in {F} s 4-smernim raztezkom v 27 barvah za barvno označevanje po oddelkih ali vlogah.",
+  "Mekani polipamuk 60/40 za pranje na 60 °C i {F} s 4-smjernom rastezljivošću u 27 boja za označavanje bojom po odjelima ili ulogama.",
+  "Puha 60/40 poliészter-pamut 60 °C-os mosáshoz, és 4 irányban nyúló {F} 27 színben, osztályok vagy beosztások szerinti színkódoláshoz.",
+  "Policotone morbido 60/40 per lavaggi a 60 °C e {F} con stretch a 4 vie in 27 colori per la codifica cromatica per reparto o ruolo.",
+  "Weicher Polycotton 60/40 für 60-°C-Wäsche und {F} mit 4-Wege-Stretch in 27 Farben zur Farbkodierung nach Station oder Funktion."
+ ],
+ "2526": [
+  "Elastične<1>5 tkanin · 38 barv</1>",
+  "Rastezljive<1>5 tkanina · 38 boja</1>",
+  "Sztreccs<1>5 anyag · 38 szín</1>",
+  "Elasticizzati<1>5 tessuti · 38 colori</1>",
+  "Stretch<1>5 Stoffe · 38 Farben</1>"
+ ],
+ "2527": [
+  "Uniforme za trgovine, čiščenje in pisarne",
+  "Uniforme za trgovine, čišćenje i urede",
+  "Egyenruhák boltokba, takarításhoz és irodákba",
+  "Divise per negozi, pulizie e uffici",
+  "Uniformen für Geschäfte, Reinigung und Büros"
+ ],
+ "2528": [
+  "Koga oblačimo",
+  "Koga odijevamo",
+  "Kiket öltöztetünk",
+  "Chi vestiamo",
+  "Wen wir einkleiden"
+ ],
+ "2529": [
+  "Delovne hlače, jakne in kombinezoni",
+  "Radne hlače, jakne i kombinezoni",
+  "Munkanadrágok, dzsekik és overallok",
+  "Pantaloni, giacche e tute da lavoro",
+  "Arbeitshosen, -jacken und Overalls"
+ ],
+ "2530": [
+  "Tkanine za delovna oblačila, tehnične in medicinske tkanine iz Trzina v Sloveniji. 27 tkanin v 100 barvah na zalogi, 211 artiklov po naročilu, kolekciji REPREVE® in Multinorm FR Proban® ter šivanje po vašem vzorcu.",
+  "Tkanine za radnu odjeću, tehničke i medicinske tkanine iz Trzina u Sloveniji. 27 tkanina u 100 boja na skladištu, 211 artikala po narudžbi, kolekcije REPREVE® i Multinorm FR Proban® te šivanje prema vašem uzorku.",
+  "Munkaruha-, műszaki és orvosi anyagok Trzinből, Szlovéniából. 27 anyag 100 színben raktáron, 211 cikk egyedi gyártásban, REPREVE® és Multinorm FR Proban® kollekciók, valamint varrás az Ön mintája szerint.",
+  "Tessuti da lavoro, tecnici e sanitari da Trzin, Slovenia. 27 tessuti in 100 colori a magazzino, 211 articoli su ordinazione, collezioni REPREVE® e Multinorm FR Proban® e confezione su campione.",
+  "Arbeits-, Technik- und Medizinstoffe aus Trzin, Slowenien. 27 Stoffe in 100 Farben auf Lager, 211 Artikel auf Bestellung, REPREVE®- und Multinorm-FR-Proban®-Kollektionen sowie Konfektion nach Ihrem Muster."
+ ],
+ "2531": [
+  "15 %, vračanje 97 %",
+  "15 %, povrat oblika 97 %",
+  "15%, visszaalakulás 97%",
+  "15%, recupero 97%",
+  "15 %, Rückstellung 97 %"
+ ],
+ "2532": [
+  "155 cm",
+  "155 cm",
+  "155 cm",
+  "155 cm",
+  "155 cm"
+ ],
+ "2533": [
+  "2 % XLA daje 15 % udobnega raztezka z 97 % vračanjem.",
+  "2 % XLA daje 15 % ugodne rastezljivosti s 97 % povrata oblika.",
+  "A 2% XLA 15% kényelmes nyúlást ad 97% visszaalakulással.",
+  "Il 2% di XLA offre il 15% di stretch confortevole con recupero del 97%.",
+  "2 % XLA ergeben 15 % Komfortstretch bei 97 % Rückstellung."
+ ],
+ "2534": [
+  "34 % bombaž / 62 % poliester / 4 % EOL · 210 g/m² · Kepr 2/1",
+  "34 % pamuk / 62 % poliester / 4 % EOL · 210 g/m² · Keper 2/1",
+  "34% pamut / 62% poliészter / 4% EOL · 210 g/m² · Twill 2/1",
+  "34% cotone / 62% poliestere / 4% EOL · 210 g/m² · Twill 2/1",
+  "34 % Baumwolle / 62 % Polyester / 4 % EOL · 210 g/m² · Köper 2/1"
+ ],
+ "2535": [
+  "Pranje pri 60 °C, krčenje največ 3 %, barvna obstojnost pri pranju razred 4.",
+  "Pranje na 60 °C, skupljanje najviše 3 %, postojanost boje na pranje razred 4.",
+  "60 °C-os mosás, legfeljebb 3% zsugorodás, mosásállóság: 4-es fokozat.",
+  "Lavaggio a 60 °C, restringimento max 3%, solidità del colore al lavaggio grado 4.",
+  "Waschen bei 60 °C, max. 3 % Schrumpfung, Farbechtheit beim Waschen Note 4."
+ ],
+ "2536": [
+  "64 % poliester / 34 % bombaž / 2 % XLA",
+  "64 % poliester / 34 % pamuk / 2 % XLA",
+  "64% poliészter / 34% pamut / 2% XLA",
+  "64% poliestere / 34% cotone / 2% XLA",
+  "64 % Polyester / 34 % Baumwolle / 2 % XLA"
+ ],
+ "2537": [
+  "900 N natezne trdnosti v osnovi pri samo 180 g/m².",
+  "900 N vlačne čvrstoće u osnovi pri samo 180 g/m².",
+  "900 N szakítószilárdság láncirányban mindössze 180 g/m² mellett.",
+  "900 N di resistenza a trazione in ordito con soli 180 g/m².",
+  "900 N Zugfestigkeit in Kettrichtung bei nur 180 g/m²."
+ ],
+ "2538": [
+  "<1></1>BAYRAM 180, črte iz barvane preje",
+  "<1></1>BAYRAM 180, pruge od obojene pređe",
+  "<1></1>BAYRAM 180, fonalfestett csíkos",
+  "<1></1>BAYRAM 180, righe a filo tinto",
+  "<1></1>BAYRAM 180, Streifen aus garngefärbtem Garn"
+ ],
+ "2539": [
+  "Lahek črno-bel črtast kepr, tkan iz barvane preje. 2 % XLA daje 15 % udobnega raztezka, apretura za lažje odstranjevanje madežev (razred 4) pa pomaga, da se maščoba in madeži hrane izperejo.",
+  "Lagani crno-bijeli prugasti keper, tkan od obojene pređe. 2 % XLA daje 15 % ugodne rastezljivosti, a završna obrada za lakše uklanjanje mrlja (razred 4) pomaže da se mast i mrlje od hrane isperu pri pranju.",
+  "Könnyű fekete-fehér csíkos twill, festett fonalból szőve. A 2% XLA 15% kényelmes nyúlást ad, a szennyeződéslevezető kikészítés (4-es fokozat) pedig segít, hogy a zsír- és ételfoltok kimosódjanak.",
+  "Twill leggero a righe bianche e nere, tessuto con filo tinto. Il 2% di XLA offre il 15% di stretch confortevole e la finitura soil release (grado 4) aiuta a eliminare nel lavaggio macchie di grasso e di cibo.",
+  "Leichter schwarz-weiß gestreifter Köper, aus gefärbtem Garn gewebt. 2 % XLA ergeben 15 % Komfortstretch, und die Soil-Release-Ausrüstung (Note 4) hilft, Fett- und Speiseflecken beim Waschen zu lösen."
+ ],
+ "2540": [
+  "Črno-bela črtasta tkanina BAYRAM 180",
+  "Crno-bijela prugasta tkanina BAYRAM 180",
+  "BAYRAM 180 fekete-fehér csíkos anyag",
+  "Tessuto a righe bianche e nere BAYRAM 180",
+  "Schwarz-weiß gestreifter Stoff BAYRAM 180"
+ ],
+ "2541": [
+  "Črno-beli črtasti kepr BAYRAM 180, drapiran",
+  "Crno-bijeli prugasti keper BAYRAM 180, drapiran",
+  "BAYRAM 180 fekete-fehér csíkos twill, redőzve",
+  "Twill a righe bianche e nere BAYRAM 180, drappeggiato",
+  "Schwarz-weiß gestreifter Köper BAYRAM 180, drapiert"
+ ],
+ "2542": [
+  "BAYRAM 180, črno-bel črtast kepr iz barvane preje, 180 g/m², 64 % poliester / 34 % bombaž / 2 % XLA, z udobnim raztezkom in apreturo za lažje odstranjevanje madežev. Izdelava po naročilu, 5,45 € za meter. Tehnični list za prenos.",
+  "BAYRAM 180, crno-bijeli prugasti keper od obojene pređe, 180 g/m², 64 % poliester / 34 % pamuk / 2 % XLA, s ugodnom rastezljivošću i završnom obradom za lakše uklanjanje mrlja. Izrada po narudžbi, 5,45 € po metru. Tehnički list za preuzimanje.",
+  "BAYRAM 180, 180 g/m²-es fekete-fehér csíkos, fonalfestett twill 64% poliészter / 34% pamut / 2% XLA összetételben, kényelmes nyúlással és szennyeződéslevezető kikészítéssel. Egyedi gyártás, 5,45 € méterenként. Műszaki adatlap letölthető.",
+  "BAYRAM 180, twill a righe bianche e nere con filo tinto da 180 g/m², 64% poliestere / 34% cotone / 2% XLA, con stretch confortevole e finitura soil release. Su ordinazione, 5,45 € al metro. Scheda tecnica da scaricare.",
+  "BAYRAM 180, garngefärbter schwarz-weiß gestreifter Köper mit 180 g/m² aus 64 % Polyester / 34 % Baumwolle / 2 % XLA, mit Komfortstretch und Soil-Release-Ausrüstung. Auf Bestellung, 5,45 € pro Meter. Technisches Datenblatt zum Download."
+ ],
+ "2543": [
+  "BAYRAM 180: črtast elastičen kepr z lažjim odstranjevanjem madežev za predpasnike in kuhinjska oblačila | Maximo Tekstil",
+  "BAYRAM 180: prugasti rastezljivi keper za lakše uklanjanje mrlja za pregače i kuhinjsku odjeću | Maximo Tekstil",
+  "BAYRAM 180: csíkos sztreccs twill szennyeződéslevezetéssel kötényekhez és konyhai ruházathoz | Maximo Tekstil",
+  "BAYRAM 180: twill elasticizzato a righe con soil release per grembiuli e abbigliamento da cucina | Maximo Tekstil",
+  "BAYRAM 180: gestreifter Stretch-Köper mit Soil Release für Schürzen und Küchenbekleidung | Maximo Tekstil"
+ ],
+ "2544": [
+  "BAYRAM 180<1>Črtast elastičen kepr z lažjim odstranjevanjem madežev za predpasnike in kuhinjska oblačila</1>",
+  "BAYRAM 180<1>Prugasti rastezljivi keper za lakše uklanjanje mrlja za pregače i kuhinjsku odjeću</1>",
+  "BAYRAM 180<1>Csíkos sztreccs twill szennyeződéslevezetéssel kötényekhez és konyhai ruházathoz</1>",
+  "BAYRAM 180<1>Twill elasticizzato a righe con soil release per grembiuli e abbigliamento da cucina</1>",
+  "BAYRAM 180<1>Gestreifter Stretch-Köper mit Soil Release für Schürzen und Küchenbekleidung</1>"
+ ],
+ "2545": [
+  "Pekarne in delikatese",
+  "Pekarnice i delikatesne trgovine",
+  "Pékségek és csemegeboltok",
+  "Panifici e gastronomie",
+  "Bäckereien und Feinkostgeschäfte"
+ ],
+ "2546": [
+  "Bar, bistro in kavarna",
+  "Bar, bistro i kafić",
+  "Bár, bisztró és kávézó",
+  "Bar, bistrot e caffè",
+  "Bar, Bistro und Café"
+ ],
+ "2547": [
+  "Črno-bela črta, druge barvne različice po povpraševanju",
+  "Crno-bijela pruga, druge boje na upit",
+  "Fekete-fehér csík, más színváltozatok kérésre",
+  "Righe bianche e nere, altre varianti colore su richiesta",
+  "Schwarz-weiß gestreift, weitere Farbvarianten auf Anfrage"
+ ],
+ "2548": [
+  "Črno-bela črta je klasičen videz mesarskih predpasnikov in kuhinjskih oblačil. BAYRAM 180 je tkan iz barvane preje, zato črta ostane ostra, apretura za lažje odstranjevanje madežev pa pomaga, da se maščoba in madeži hrane izperejo.",
+  "Crno-bijela pruga klasičan je izgled mesarskih pregača i kuhinjske odjeće. BAYRAM 180 tkan je od obojene pređe, pa pruga ostaje oštra, a završna obrada za lakše uklanjanje mrlja pomaže da se mast i mrlje od hrane isperu.",
+  "A fekete-fehér csík a hentesköpenyek és konyhai ruházat klasszikus megjelenése. A BAYRAM 180 festett fonalból készül, így a csík éles marad, a szennyeződéslevezető kikészítés pedig segít kimosni a zsír- és ételfoltokat.",
+  "Le righe bianche e nere sono l'aspetto classico dei grembiuli da macellaio e dell'abbigliamento da cucina. BAYRAM 180 è tessuto con filo tinto, quindi la rigatura resta netta, e la finitura soil release aiuta a eliminare nel lavaggio le macchie di grasso e di cibo.",
+  "Schwarz-weiße Streifen sind der klassische Look für Metzgerschürzen und Küchenbekleidung. BAYRAM 180 ist aus gefärbtem Garn gewebt, sodass der Streifen scharf bleibt, und die Soil-Release-Ausrüstung hilft, Fett- und Speiseflecken auszuwaschen."
+ ],
+ "2549": [
+  "Mesarski predpasniki in predpasniki z oprsnikom",
+  "Mesarske pregače i pregače s naprsnikom",
+  "Henteskötények és mellesleges kötények",
+  "Grembiuli da macellaio e con pettorina",
+  "Metzger- und Latzschürzen"
+ ],
+ "2550": [
+  "Mesarji in živilska proizvodnja",
+  "Mesari i proizvodnja hrane",
+  "Hentesek és élelmiszer-előállítás",
+  "Macellerie e produzione alimentare",
+  "Metzgereien und Lebensmittelproduktion"
+ ],
+ "2551": [
+  "Kuharske in kuhinjske hlače",
+  "Kuharske i kuhinjske hlače",
+  "Szakács- és konyhai nadrágok",
+  "Pantaloni da cuoco e da cucina",
+  "Koch- und Küchenhosen"
+ ],
+ "2552": [
+  "Barva: <1>črno-bela črta</1>",
+  "Boja: <1>crno-bijela pruga</1>",
+  "Szín: <1>fekete-fehér csík</1>",
+  "Colore: <1>righe bianche e nere</1>",
+  "Farbe: <1>schwarz-weiß gestreift</1>"
+ ],
+ "2553": [
+  "Strežba in bar",
+  "Poslužni prostor i bar",
+  "Vendégtér és bár",
+  "Sala e bar",
+  "Service und Bar"
+ ],
+ "2554": [
+  "Videz hickory črt",
+  "Izgled hickory pruga",
+  "Hickory-csíkos megjelenés",
+  "Aspetto a righe hickory",
+  "Hickory-Streifen-Optik"
+ ],
+ "2555": [
+  "Ali je BAYRAM 180 na zalogi?",
+  "Je li BAYRAM 180 na skladištu?",
+  "Raktáron van a BAYRAM 180?",
+  "BAYRAM 180 è disponibile a magazzino?",
+  "Ist BAYRAM 180 auf Lager?"
+ ],
+ "2556": [
+  "Lahko, a močno",
+  "Lagano, ali jako",
+  "Könnyű, de erős",
+  "Leggero ma resistente",
+  "Leicht, aber stark"
+ ],
+ "2557": [
+  "Lahko, z raztezkom",
+  "Lagano, s rastezljivošću",
+  "Könnyű, nyúlással",
+  "Leggero, con stretch",
+  "Leicht, mit Stretch"
+ ],
+ "2558": [
+  "Ne. BAYRAM 180 izdelujemo po naročilu. Sporočite nam količino in datum, ko ga potrebujete, mi pa potrdimo dobavni rok.",
+  "Ne. BAYRAM 180 izrađuje se po narudžbi. Javite nam količinu i datum kada vam treba, a mi potvrđujemo rok isporuke.",
+  "Nem. A BAYRAM 180 egyedi megrendelésre készül. Adja meg a mennyiséget és a kívánt időpontot, mi pedig visszaigazoljuk a szállítási időt.",
+  "No. BAYRAM 180 è prodotto su ordinazione. Indicateci la quantità e la data in cui vi serve e vi confermiamo i tempi di consegna.",
+  "Nein. BAYRAM 180 wird auf Bestellung gefertigt. Teilen Sie uns Menge und Wunschtermin mit, und wir bestätigen die Lieferzeit."
+ ],
+ "2559": [
+  "Fotografija 2, osnova in votek",
+  "Fotografija 2, osnova i potka",
+  "2. fotó, vetülék és láncfonal",
+  "Foto 2, ordito e trama",
+  "Foto 2, Kette und Schuss"
+ ],
+ "2560": [
+  "Fotografija 3, lice, od blizu",
+  "Fotografija 3, lice, izbliza",
+  "3. fotó, színoldal, közelről",
+  "Foto 3, dritto, primo piano",
+  "Foto 3, Oberseite, Nahaufnahme"
+ ],
+ "2561": [
+  "Fotografija 4, padanje",
+  "Fotografija 4, pad tkanine",
+  "4. fotó, esés",
+  "Foto 4, drappeggio",
+  "Foto 4, Fall"
+ ],
+ "2562": [
+  "Restavracije in bari",
+  "Restorani i barovi",
+  "Éttermek és bárok",
+  "Ristoranti e bar",
+  "Restaurants und Bars"
+ ],
+ "2563": [
+  "Apretura za lažje odstranjevanje madežev, razred 4 po AATCC 130. Maščoba in madeži hrane se laže izperejo.",
+  "Završna obrada za lakše uklanjanje mrlja, razred 4 prema AATCC 130. Mast i mrlje od hrane lakše se peru.",
+  "Szennyeződéslevezető kikészítés, 4-es fokozat az AATCC 130 szerint. A zsír- és ételfoltok könnyebben kimosódnak.",
+  "Finitura soil release, grado 4 secondo AATCC 130. Le macchie di grasso e di cibo si eliminano più facilmente.",
+  "Soil-Release-Ausrüstung, Note 4 nach AATCC 130. Fett- und Speiseflecken lassen sich leichter auswaschen."
+ ],
+ "2564": [
+  "Lažje odstranjevanje madežev, udoben raztezek",
+  "Lakše uklanjanje mrlja, ugodna rastezljivost",
+  "Szennyeződéslevezetés, kényelmes nyúlás",
+  "Soil release, stretch confortevole",
+  "Soil Release, Komfortstretch"
+ ],
+ "2565": [
+  "Črtaste srajce za strežbo in delikatese",
+  "Prugaste košulje za usluživanje i delikatesne trgovine",
+  "Csíkos kiszolgáló- és csemegeinget",
+  "Camicie a righe per servizio e gastronomia",
+  "Gestreifte Service- und Feinkosthemden"
+ ],
+ "2566": [
+  "Klasični črtasti predpasnik",
+  "Klasična prugasta pregača",
+  "A klasszikus csíkos kötény",
+  "Il classico grembiule a righe",
+  "Die klassische gestreifte Schürze"
+ ],
+ "2567": [
+  "Črtast predpasnik, narejen za razgibano kuhinjo.",
+  "Prugasta pregača, stvorena za užurbanu kuhinju.",
+  "A csíkos kötény, forgalmas konyhára tervezve.",
+  "Il grembiule a righe, pensato per una cucina frenetica.",
+  "Die gestreifte Schürze für die hektische Küche."
+ ],
+ "2568": [
+  "Pranje do 60 °C brez belila, sušenje v sušilnem stroju na srednji temperaturi in likanje pri srednji temperaturi. Krčenje je približno 3 % v osnovi in votku. Vsi rezultati so v tehničnem listu.",
+  "Pranje do 60 °C bez izbjeljivača, sušenje u sušilici na srednjoj temperaturi i glačanje na srednjoj temperaturi. Skupljanje je oko 3 % u osnovi i potki. Svi rezultati nalaze se u tehničkom listu.",
+  "Bő 60 °C-ig mosható fehérítő nélkül, közepes hőfokon szárítógépben szárítható, közepes hőfokon vasalható. A zsugorodás kb. 3% lánc- és vetülékirányban. Az összes eredmény a műszaki adatlapon található.",
+  "Lavaggio fino a 60 °C senza candeggina, asciugatura in asciugatrice a temperatura media e stiratura a temperatura media. Il restringimento è di circa il 3% in ordito e trama. Tutti i risultati sono nella scheda tecnica.",
+  "Waschen bis 60 °C ohne Bleichmittel, im Trockner bei mittlerer Hitze trocknen und bei mittlerer Temperatur bügeln. Die Schrumpfung beträgt etwa 3 % in Kette und Schuss. Alle Ergebnisse finden Sie im technischen Datenblatt."
+ ],
+ "2569": [
+  "Prikazujemo ga v črno-beli črti. Druge barvne različice črte so možne po povpraševanju, pošljite nam svojo barvno referenco.",
+  "Prikazujemo ga u crno-bijeloj pruzi. Druge boje pruge moguće su na upit, pošaljite nam svoju referencu boje.",
+  "Fekete-fehér csíkkal mutatjuk be. A csík más színváltozatai kérésre lehetségesek, küldje el a színmintát.",
+  "Lo mostriamo a righe bianche e nere. Altre varianti colore della rigatura sono possibili su richiesta, inviateci il vostro riferimento colore.",
+  "Wir zeigen ihn im schwarz-weißen Streifen. Weitere Farbvarianten des Streifens sind auf Anfrage möglich, senden Sie uns Ihre Farbreferenz."
+ ],
+ "2570": [
+  "Delovne srajce",
+  "Radne košulje",
+  "Munkainget",
+  "Camicie da lavoro",
+  "Arbeitshemden"
+ ],
+ "2571": [
+  "100 % bombaž · 200 g/m² · Kepr 3/1",
+  "100 % pamuk · 200 g/m² · Keper 3/1",
+  "100% pamut · 200 g/m² · Twill 3/1",
+  "100% cotone · 200 g/m² · Twill 3/1",
+  "100 % Baumwolle · 200 g/m² · Köper 3/1"
+ ],
+ "2572": [
+  "15 %, vračanje 96 %",
+  "15 %, povrat oblika 96 %",
+  "15%, visszaalakulás 96%",
+  "15%, recupero 96%",
+  "15 %, Rückstellung 96 %"
+ ],
+ "2573": [
+  "500 N natezne trdnosti v osnovi in votku, krčenje največ 3 % pri 60 °C.",
+  "500 N vlačne čvrstoće u osnovi i potki, skupljanje najviše 3 % na 60 °C.",
+  "500 N szakítószilárdság lánc- és vetülékirányban, legfeljebb 3% zsugorodás 60 °C-on.",
+  "500 N di resistenza a trazione in ordito e trama, restringimento max 3% a 60 °C.",
+  "500 N Zugfestigkeit in Kette und Schuss, max. 3 % Schrumpfung bei 60 °C."
+ ],
+ "2574": [
+  "85 % bombaž / 13 % poliester / 2 % XLA",
+  "85 % pamuk / 13 % poliester / 2 % XLA",
+  "85% pamut / 13% poliészter / 2% XLA",
+  "85% cotone / 13% poliestere / 2% XLA",
+  "85 % Baumwolle / 13 % Polyester / 2 % XLA"
+ ],
+ "2575": [
+  "<1></1>DRACO 215, karo iz barvane preje",
+  "<1></1>DRACO 215, karo od obojene pređe",
+  "<1></1>DRACO 215, fonalfestett kockás",
+  "<1></1>DRACO 215, quadri a filo tinto",
+  "<1></1>DRACO 215, Karo aus garngefärbtem Garn"
+ ],
+ "2576": [
+  "Pekarne in slaščičarne",
+  "Pekarnice i slastičarnice",
+  "Pékségek és cukrászdák",
+  "Panifici e pasticcerie",
+  "Bäckereien und Konditoreien"
+ ],
+ "2577": [
+  "Bar, bistro in strežba",
+  "Bar, bistro i poslužni prostor",
+  "Bár, bisztró és vendégtér",
+  "Bar, bistrot e sala",
+  "Bar, Bistro und Service"
+ ],
+ "2578": [
+  "Črno-belo, druge barvne različice po povpraševanju",
+  "Crno-bijelo, druge boje na upit",
+  "Fekete-fehér, más színváltozatok kérésre",
+  "Bianco e nero, altre varianti colore su richiesta",
+  "Schwarz-weiß, weitere Farbvarianten auf Anfrage"
+ ],
+ "2579": [
+  "Črno-belo karo je klasičen vzorec za kuharske hlače. DRACO 215 je tkan iz barvane preje, zato karo ostane ostro po vsakem pranju, elastičnost in vodoodbojna apretura pa olajšata delo ves dan.",
+  "Crno-bijelo karo klasičan je uzorak za kuharske hlače. DRACO 215 tkan je od obojene pređe, pa karo ostaje oštar nakon svakog pranja, a rastezljivost i vodoodbojna završna obrada olakšavaju rad tijekom cijelog dana.",
+  "A fekete-fehér kocka a szakácsnadrágok klasszikus mintája. A DRACO 215 festett fonalból készül, így a kocka mosásról mosásra éles marad, a nyúlás és a vízlepergető kikészítés pedig egész napos kényelmes munkát tesz lehetővé.",
+  "Il quadro bianco e nero è il disegno classico per i pantaloni da cuoco. DRACO 215 è tessuto con filo tinto, quindi il disegno resta nitido lavaggio dopo lavaggio, e lo stretch e la finitura idrorepellente rendono comodo lavorare tutto il giorno.",
+  "Schwarz-weißes Karo ist das klassische Muster für Kochhosen. DRACO 215 ist aus gefärbtem Garn gewebt, sodass das Karo Wäsche für Wäsche scharf bleibt, und Stretch und wasserabweisende Ausrüstung machen die Arbeit den ganzen Tag über angenehm."
+ ],
+ "2580": [
+  "Catering",
+  "Catering",
+  "Catering",
+  "Catering",
+  "Catering"
+ ],
+ "2581": [
+  "Podrobnosti kuharske jope",
+  "Detalji kuharske jakne",
+  "A szakácskabát részletei",
+  "Dettagli della giacca da cuoco",
+  "Details der Kochjacke"
+ ]
+}

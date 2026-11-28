@@ -1,0 +1,25 @@
+/* Accessibility fixes (contrast, legibility). Loaded last on every page. */
+:root{--mx-strong:#b3531d;--mx-on-dark:#f3a77a}
+[data-mx-theme="green"]{--mx-strong:#3f6a25;--mx-on-dark:#a9d77a}
+
+/* White text on orange: darker orange background (5:1) */
+.mx-nl-row button,.mx-feat:hover .mx-go,.mx-cnt-o,.qbtn,.drop .ic,
+.c-mto .arrow,.c-sor .arrow,.c-fr .tags span:first-child,
+.mx-sp--sor .mx-sp-ar,.mx-sp--fr .mx-sp-tags span:first-child,
+.tags-top span,.fin .btn,.fin a.btn{background-color:var(--mx-strong)!important}
+.mx-nl-row button:hover{filter:brightness(.92)}
+
+/* Small orange text on light backgrounds */
+.nf .big,h1 span.o,h2 span.o,h3 span.o,.glh,.mw-eb,.fh,.rec b,.pw-ben b,.navlinks a:hover,.job:hover h3,
+.tbody:hover .linkbtn,.gl dl>div:hover dt{color:var(--mx-strong)!important}
+
+/* Rainbow 'any colour' button: deepen gradient so white text reads */
+.rb-btn{box-shadow:inset 0 0 0 999px rgba(20,24,48,.28),0 10px 24px -12px rgba(58,91,217,.7)!important}
+.rb-btn>span:not(.rb-ic){text-shadow:0 1px 3px rgba(0,0,0,.5)}
+
+/* Skip link on navy */
+.mx-skip:hover,.mx-skip:focus{color:var(--mx-on-dark)!important}
+
+/* Line height */
+.mx-ft-claim,.pd-doc{line-height:1.35!important}
+.glh{font-size:12px!important}
